@@ -1,256 +1,256 @@
 {
-  "lastSync": "2026-11-30T14:58:35.863003",
-  "totalProducts": 4453,
+  "lastSync": "2026-12-01T22:19:03.279040",
+  "totalProducts": 4451,
   "newProductsCount": 6,
   "newProducts": [
     {
-      "id": "34262",
-      "name": "Pistacho natural Hacendado pelado",
-      "category": "Aperitivos",
-      "subcategory": "Frutos secos",
-      "photo": "https://prod-mercadona.imgix.net/images/5740098664ca15815a61602e60578561.jpg?fit=crop&h=300&w=300",
-      "price": "2.95",
-      "unit_size": 0.1,
-      "size_format": "kg",
-      "packaging": "Paquete"
-    },
-    {
-      "id": "5778",
-      "name": "Surtido especial de patés La Cuina",
+      "id": "18696",
+      "name": "Jamón de bellota ibérico 100% Iberibérico",
       "category": "Charcutería y quesos",
-      "subcategory": "Paté",
-      "photo": "https://prod-mercadona.imgix.net/images/fb491ad1ae1323e776f102b50fdb6d88.jpg?fit=crop&h=300&w=300",
-      "price": "2.95",
-      "unit_size": 0.2,
-      "size_format": "kg",
-      "packaging": "Paquete"
-    },
-    {
-      "id": "50613",
-      "name": "Queso gorgonzola de vaca Hacendado",
-      "category": "Charcutería y quesos",
-      "subcategory": "Queso especialidades",
-      "photo": "https://prod-mercadona.imgix.net/images/351bb005af78cbd5d4cbae3adc36ba24.jpg?fit=crop&h=300&w=300",
-      "price": "2.09",
-      "unit_size": 0.17,
+      "subcategory": "Jamón serrano",
+      "photo": "https://prod-mercadona.imgix.net/images/9fca9a8f8482d8cd26293d8125d23b32.jpg?fit=crop&h=300&w=300",
+      "price": "275.00",
+      "unit_size": 7.5,
       "size_format": "kg",
       "packaging": "Pieza"
     },
     {
-      "id": "11664",
-      "name": "Detergente ropa Frescura Bosque Verde líquido",
+      "id": "11561",
+      "name": "Queso viejo de oveja Hacendado",
+      "category": "Charcutería y quesos",
+      "subcategory": "Queso curado",
+      "photo": "https://prod-mercadona.imgix.net/images/13ae262d67329f028a77ef78bce03e33.jpg?fit=crop&h=300&w=300",
+      "price": "23.00",
+      "unit_size": 2.8,
+      "size_format": "kg",
+      "packaging": "Pieza"
+    },
+    {
+      "id": "17946",
+      "name": "Queso gorgonzola de vaca Hacendado",
+      "category": "Charcutería y quesos",
+      "subcategory": "Queso especialidades",
+      "photo": "https://prod-mercadona.imgix.net/images/b7055e4b0acc9c8487377962bbdbae2a.jpg?fit=crop&h=300&w=300",
+      "price": "2.40",
+      "unit_size": 0.2,
+      "size_format": "kg",
+      "packaging": "Pieza"
+    },
+    {
+      "id": "64509",
+      "name": "Helado sorbete con limón Hacendado",
+      "category": "Congelados",
+      "subcategory": "Tarrinas",
+      "photo": "https://prod-mercadona.imgix.net/images/63e1d780e3c7a051acb25f3e70b2d0a8.jpg?fit=crop&h=300&w=300",
+      "price": "2.35",
+      "unit_size": 1.0,
+      "size_format": "l",
+      "packaging": "Tarrina"
+    },
+    {
+      "id": "18794",
+      "name": "Detergente ropa Colonia Hipoalergénico Bosque Verde líquido",
       "category": "Limpieza y hogar",
       "subcategory": "Detergente líquido y gel",
-      "photo": "https://prod-mercadona.imgix.net/images/c07f239cc2c76fea1f2c71b1b6a60367.jpg?fit=crop&h=300&w=300",
+      "photo": "https://prod-mercadona.imgix.net/images/d8f87224bcea55b968928184e2725ef8.jpg?fit=crop&h=300&w=300",
       "price": "3.50",
       "unit_size": 3.0,
       "size_format": "l",
       "packaging": "Botella"
     },
     {
-      "id": "71398",
-      "name": "Guantes 100% nitrilo Bosque Verde talla mediana",
+      "id": "18793",
+      "name": "Detergente ropa Frescura Bosque Verde líquido",
       "category": "Limpieza y hogar",
-      "subcategory": "Guantes",
-      "photo": "https://prod-mercadona.imgix.net/images/9611024dad30c9bb631e164c9285865e.jpg?fit=crop&h=300&w=300",
-      "price": "1.95",
-      "unit_size": 1.0,
-      "size_format": "ud",
-      "packaging": "Paquete"
-    },
-    {
-      "id": "18239",
-      "name": "Kit Makeup Rainbow Deliplus",
-      "category": "Maquillaje",
-      "subcategory": "Polvos",
-      "photo": "https://prod-mercadona.imgix.net/images/c61748b56c8ef06ccfd96757a446cef2.jpg?fit=crop&h=300&w=300",
-      "price": "14.50",
-      "unit_size": 1.0,
-      "size_format": "ud",
-      "packaging": null
+      "subcategory": "Detergente líquido y gel",
+      "photo": "https://prod-mercadona.imgix.net/images/daf5bc7421a112daf74eb192891d9012.jpg?fit=crop&h=300&w=300",
+      "price": "3.50",
+      "unit_size": 3.0,
+      "size_format": "l",
+      "packaging": "Botella"
     }
   ],
-  "priceChangesCount": 52,
+  "priceChangesCount": 82,
   "priceChanges": [
     {
-      "id": "4241",
-      "name": "Aceite de oliva 0,4º Hacendado",
-      "oldPrice": "16.75",
-      "newPrice": "16.25"
+      "id": "27314",
+      "name": "Agua mineral grande Bezoya",
+      "oldPrice": "4.50",
+      "newPrice": "4.62"
     },
     {
-      "id": "4240",
-      "name": "Aceite de oliva 0,4º Hacendado",
-      "oldPrice": "3.60",
-      "newPrice": "3.50"
+      "id": "27230",
+      "name": "Agua mineral grande Bezoya",
+      "oldPrice": "0.75",
+      "newPrice": "0.77"
     },
     {
-      "id": "4717",
-      "name": "Aceite de oliva virgen extra Hacendado",
-      "oldPrice": "11.25",
-      "newPrice": "11.00"
+      "id": "26997",
+      "name": "Refresco Coca-Cola zero azúcar zero cafeína",
+      "oldPrice": "9.36",
+      "newPrice": "11.64"
     },
     {
-      "id": "4740",
-      "name": "Aceite de oliva virgen extra Hacendado",
-      "oldPrice": "4.10",
-      "newPrice": "4.00"
-    },
-    {
-      "id": "4641",
-      "name": "Aceite de oliva 1º Hacendado",
-      "oldPrice": "16.75",
-      "newPrice": "16.25"
-    },
-    {
-      "id": "4640",
-      "name": "Aceite de oliva 1º Hacendado",
-      "oldPrice": "3.80",
-      "newPrice": "3.70"
-    },
-    {
-      "id": "4711",
-      "name": "Aceite de oliva virgen Hacendado",
-      "oldPrice": "10.75",
-      "newPrice": "10.45"
-    },
-    {
-      "id": "4749",
-      "name": "Aceite de oliva virgen Hacendado",
+      "id": "17542",
+      "name": "Refresco Fanta naranja",
       "oldPrice": "3.90",
-      "newPrice": "3.80"
+      "newPrice": "3.40"
     },
     {
-      "id": "27759",
-      "name": "Bebida Florida Sunny Delight",
-      "oldPrice": "1.65",
-      "newPrice": "1.99"
-    },
-    {
-      "id": "5940",
-      "name": "Castañas",
-      "oldPrice": "3.75",
-      "newPrice": "4.00"
-    },
-    {
-      "id": "12526",
-      "name": "Barritas de barquillo Huesitos bañadas de chocolate con leche",
-      "oldPrice": "1.95",
-      "newPrice": "2.50"
-    },
-    {
-      "id": "16285",
-      "name": "Barritas de barquillo Kit-Kat bañadas de chocolate con leche",
-      "oldPrice": "1.95",
-      "newPrice": "2.15"
-    },
-    {
-      "id": "86496",
-      "name": "Bombones de chocolate con leche Lindor Lindt",
-      "oldPrice": "9.95",
-      "newPrice": "7.95"
-    },
-    {
-      "id": "9049",
-      "name": "Preparado lácteo crecimiento Peques 3 Puleva",
-      "oldPrice": "10.74",
-      "newPrice": "12.00"
-    },
-    {
-      "id": "9040",
-      "name": "Preparado lácteo crecimiento Peques 3 Puleva",
-      "oldPrice": "1.79",
-      "newPrice": "2.00"
-    },
-    {
-      "id": "9057",
-      "name": "Preparado lácteo con cereales crecimiento Peques 3 Puleva",
-      "oldPrice": "10.74",
-      "newPrice": "12.00"
-    },
-    {
-      "id": "9034",
-      "name": "Preparado lácteo con cereales crecimiento Peques 3 Puleva",
-      "oldPrice": "1.79",
-      "newPrice": "2.00"
-    },
-    {
-      "id": "20321",
-      "name": "Preparado lácteo con cereales y frutas Peques 3 Puleva",
-      "oldPrice": "1.79",
-      "newPrice": "2.00"
-    },
-    {
-      "id": "9407",
-      "name": "Leche de continuación en polvo 2 Nativa Nestlé",
-      "oldPrice": "10.75",
-      "newPrice": "12.95"
-    },
-    {
-      "id": "9826",
-      "name": "Cerveza especial Mahou",
-      "oldPrice": "8.40",
-      "newPrice": "8.90"
-    },
-    {
-      "id": "27136",
-      "name": "Cerveza especial Mahou",
-      "oldPrice": "0.89",
-      "newPrice": "0.91"
-    },
-    {
-      "id": "86046",
-      "name": "Cerveza Amstel",
-      "oldPrice": "7.74",
-      "newPrice": "9.60"
-    },
-    {
-      "id": "28069",
-      "name": "Cerveza Amstel",
-      "oldPrice": "1.29",
-      "newPrice": "1.60"
-    },
-    {
-      "id": "66587",
-      "name": "Cerveza especial Estrella Galicia",
-      "oldPrice": "7.32",
-      "newPrice": "8.16"
-    },
-    {
-      "id": "21985",
-      "name": "Cacao soluble instantáneo Nesquik",
-      "oldPrice": "16.15",
-      "newPrice": "12.95"
-    },
-    {
-      "id": "11847",
-      "name": "Café molido mezcla Marcilla gran aroma",
-      "oldPrice": "4.45",
+      "id": "34606",
+      "name": "Nuez natural Hacendado",
+      "oldPrice": "3.70",
       "newPrice": "3.50"
     },
     {
-      "id": "2872",
-      "name": "Burger de vacuno y cerdo",
+      "id": "21928",
+      "name": "Cocktail frutos secos tostados con sal Hacendado",
+      "oldPrice": "2.80",
+      "newPrice": "2.60"
+    },
+    {
+      "id": "33555",
+      "name": "Aperitivo de patata sabor original Pringles",
+      "oldPrice": "2.65",
+      "newPrice": "1.90"
+    },
+    {
+      "id": "33556",
+      "name": "Aperitivo de patata sabor crema agria y cebolla Pringles",
+      "oldPrice": "2.65",
+      "newPrice": "1.90"
+    },
+    {
+      "id": "66026",
+      "name": "Cerveza especial San Miguel",
+      "oldPrice": "5.40",
+      "newPrice": "9.00"
+    },
+    {
+      "id": "27103",
+      "name": "Cerveza especial San Miguel",
+      "oldPrice": "0.50",
+      "newPrice": "0.75"
+    },
+    {
+      "id": "27150",
+      "name": "Cerveza reserva 1925 Alhambra",
+      "oldPrice": "7.98",
+      "newPrice": "8.10"
+    },
+    {
+      "id": "27114",
+      "name": "Cerveza Heineken",
+      "oldPrice": "3.72",
+      "newPrice": "3.84"
+    },
+    {
+      "id": "70745",
+      "name": "Cerveza Heineken",
+      "oldPrice": "0.70",
+      "newPrice": "0.65"
+    },
+    {
+      "id": "86867",
+      "name": "Cerveza especial mini Mahou",
+      "oldPrice": "0.62",
+      "newPrice": "0.64"
+    },
+    {
+      "id": "52723",
+      "name": "Cerveza Corona",
+      "oldPrice": "7.32",
+      "newPrice": "7.50"
+    },
+    {
+      "id": "52724",
+      "name": "Cerveza Corona",
+      "oldPrice": "1.39",
+      "newPrice": "1.42"
+    },
+    {
+      "id": "28246",
+      "name": "Bebida espirituosa centenario Terry",
+      "oldPrice": "9.75",
+      "newPrice": "8.75"
+    },
+    {
+      "id": "6040",
+      "name": "Longaniza magro fresca",
+      "oldPrice": "3.00",
+      "newPrice": "2.94"
+    },
+    {
+      "id": "35707",
+      "name": "Cereales copos de trigo integral y arroz Special K Classic",
+      "oldPrice": "3.25",
+      "newPrice": "2.40"
+    },
+    {
+      "id": "23145",
+      "name": "Chorizo sarta dulce extra de León Hacendado",
       "oldPrice": "4.20",
       "newPrice": "4.00"
     },
     {
-      "id": "14713",
-      "name": "Barritas de avena y chocolate negro Crunchy Nature Valley",
-      "oldPrice": "1.95",
+      "id": "23146",
+      "name": "Chorizo sarta picante extra de León Hacendado",
+      "oldPrice": "4.20",
+      "newPrice": "4.00"
+    },
+    {
+      "id": "86442",
+      "name": "Cabecero de lomo Hacendado lonchas",
+      "oldPrice": "2.70",
       "newPrice": "2.60"
     },
     {
-      "id": "21646",
-      "name": "Pechuga pavo cocida extrafino Hacendado lonchas",
-      "oldPrice": "2.85",
-      "newPrice": "2.75"
+      "id": "60874",
+      "name": "Almeja Hacendado congelada",
+      "oldPrice": "1.90",
+      "newPrice": "1.75"
     },
     {
-      "id": "7024",
-      "name": "Caldo de pollo casero Gallina Blanca",
-      "oldPrice": "2.30",
-      "newPrice": "1.90"
+      "id": "62228",
+      "name": "Filetes de merluza del Cabo sin piel Hacendado ultracongelados",
+      "oldPrice": "5.30",
+      "newPrice": "5.15"
+    },
+    {
+      "id": "62049",
+      "name": "Porciones de bacalao sin piel MareDeus ultracongeladas",
+      "oldPrice": "7.70",
+      "newPrice": "6.90"
+    },
+    {
+      "id": "18729",
+      "name": "Tacos de pota al ajillo Hacendado",
+      "oldPrice": "3.20",
+      "newPrice": "3.05"
+    },
+    {
+      "id": "7313",
+      "name": "Caldo de pollo Hacendado",
+      "oldPrice": "0.75",
+      "newPrice": "0.70"
+    },
+    {
+      "id": "22081",
+      "name": "Fumet caldo de pescado Hacendado",
+      "oldPrice": "3.00",
+      "newPrice": "2.90"
+    },
+    {
+      "id": "73006",
+      "name": "Maquinillas de afeitar desechables Gillette Blue Plus 2 hojas",
+      "oldPrice": "3.40",
+      "newPrice": "3.00"
+    },
+    {
+      "id": "73002",
+      "name": "Maquinillas de afeitar desechables Gillette Sensor Comfort 3 hojas",
+      "oldPrice": "4.85",
+      "newPrice": "5.60"
     }
   ]
 }
