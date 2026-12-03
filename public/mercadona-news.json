@@ -1,289 +1,174 @@
 {
-  "lastSync": "2026-12-03T03:31:02.763648",
-  "totalProducts": 4451,
-  "newProductsCount": 9,
+  "lastSync": "2026-12-03T13:27:52.342136",
+  "totalProducts": 4463,
+  "newProductsCount": 15,
   "newProducts": [
     {
-      "id": "18835",
-      "name": "Salsa fresca Pimienta Hacendado",
-      "category": "Aceite, especias y salsas",
-      "subcategory": "Salsas para carnes",
-      "photo": "https://prod-mercadona.imgix.net/images/ac6a17fa45bff25266294cfdf71bf061.jpg?fit=crop&h=300&w=300",
-      "price": "1.60",
-      "unit_size": 0.16,
+      "id": "18787",
+      "name": "Crema de galleta caramelizada Lotus Biscoff",
+      "category": "Azúcar, caramelos y chocolate",
+      "subcategory": "Cremas de untar",
+      "photo": "https://prod-mercadona.imgix.net/images/55420c90e459fca270328179f39508b3.jpg?fit=crop&h=300&w=300",
+      "price": "2.50",
+      "unit_size": 0.4,
       "size_format": "kg",
-      "packaging": "Tarrina"
+      "packaging": "Tarro"
     },
     {
-      "id": "23107",
-      "name": "Bebida 0,0% sin alcohol Tanqueray",
+      "id": "17952",
+      "name": "Bebida cider con gas Ladrón de manzanas",
       "category": "Bodega",
-      "subcategory": "Ginebra",
-      "photo": "https://prod-mercadona.imgix.net/images/ca1044bbe70c46196f32f43d9b346183.jpg?fit=crop&h=300&w=300",
-      "price": "12.50",
-      "unit_size": 0.7,
+      "subcategory": "Combinado de cerveza",
+      "photo": "https://prod-mercadona.imgix.net/images/b21ec7e5c32e76b67aa15ac44c2e2b9a.jpg?fit=crop&h=300&w=300",
+      "price": "5.70",
+      "unit_size": 1.5,
       "size_format": "l",
-      "packaging": "Botella"
+      "packaging": null
     },
     {
-      "id": "17923",
-      "name": "Helado sorbete con limón Hacendado",
-      "category": "Congelados",
-      "subcategory": "Tarrinas",
-      "photo": "https://prod-mercadona.imgix.net/images/7c79c60ce812cc1075cb032c2a0bb07c.jpg?fit=crop&h=300&w=300",
-      "price": "2.35",
+      "id": "17953",
+      "name": "Bebida cider con gas Ladrón de manzanas",
+      "category": "Bodega",
+      "subcategory": "Combinado de cerveza",
+      "photo": "https://prod-mercadona.imgix.net/images/9bfd589f2a6af951a4aee8a9a4566e92.jpg?fit=crop&h=300&w=300",
+      "price": "0.99",
+      "unit_size": 0.25,
+      "size_format": "l",
+      "packaging": "Botellín"
+    },
+    {
+      "id": "7031",
+      "name": "Caldo de pollo Hacendado bajo en sal",
+      "category": "Conservas, caldos y cremas",
+      "subcategory": "Caldo líquido",
+      "photo": "https://prod-mercadona.imgix.net/images/42add0a8d4db36dfc601f6150309664c.jpg?fit=crop&h=300&w=300",
+      "price": "1.20",
       "unit_size": 1.0,
       "size_format": "l",
-      "packaging": "Tarrina"
+      "packaging": "Brik"
     },
     {
-      "id": "60389",
-      "name": "Alistado grande Hacendado congelado",
-      "category": "Congelados",
-      "subcategory": "Marisco",
-      "photo": "https://prod-mercadona.imgix.net/images/84b5afe59c4c9510ddd64983e9cdf476.jpg?fit=crop&h=300&w=300",
-      "price": "29.50",
-      "unit_size": 0.5,
-      "size_format": "kg",
-      "packaging": "Caja"
-    },
-    {
-      "id": "16382",
-      "name": "Mousse facial limpiadora y purificante Oil Free piel grasa y acneica",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Limpieza de cara",
-      "photo": "https://prod-mercadona.imgix.net/images/61df592d7018b47af494eba44754956d.jpg?fit=crop&h=300&w=300",
-      "price": "4.00",
-      "unit_size": 0.2,
-      "size_format": "l",
-      "packaging": "Bote"
-    },
-    {
-      "id": "18389",
-      "name": "Serum uñas & cutículas Double Action Deliplus suaviza e hidrata",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Cuidado de uñas y complementos",
-      "photo": "https://prod-mercadona.imgix.net/images/a285f73ad4baa966444799a79bf4ac72.jpg?fit=crop&h=300&w=300",
-      "price": "3.50",
-      "unit_size": 0.0145,
-      "size_format": "l",
-      "packaging": null
-    },
-    {
-      "id": "69632",
-      "name": "Ajo tierno",
-      "category": "Fruta y verdura",
-      "subcategory": "Cebolla y ajo",
-      "photo": "https://prod-mercadona.imgix.net/images/4bef6d2a978a4932c9ce337cc6da08c9.jpg?fit=crop&h=300&w=300",
-      "price": "2.65",
-      "unit_size": 0.2,
-      "size_format": "kg",
-      "packaging": "Manojo"
-    },
-    {
-      "id": "12196",
-      "name": "Paleta sombras de ojos Deliplus 12 grises",
+      "id": "18139",
+      "name": "Pintalabios Creamy Deliplus 204 rosa pétalo",
       "category": "Maquillaje",
-      "subcategory": "Sombra de ojos",
-      "photo": "https://prod-mercadona.imgix.net/images/48a1836a89fd938e35f36569616022f4.jpg?fit=crop&h=300&w=300",
-      "price": "4.00",
-      "unit_size": 0.004,
-      "size_format": "kg",
+      "subcategory": "Pintalabios cremoso y brillos",
+      "photo": "https://prod-mercadona.imgix.net/images/a6736451badb04ea8e5aa63221af6bb1.jpg?fit=crop&h=300&w=300",
+      "price": "4.65",
+      "unit_size": 1.0,
+      "size_format": "ud",
       "packaging": null
     },
     {
-      "id": "23643",
-      "name": "Pan de molde 100% integral sin corteza Hacendado",
+      "id": "18276",
+      "name": "Brillo de labios Volumizer gloss Deliplus 01 transparente con ácido hialurónico",
+      "category": "Maquillaje",
+      "subcategory": "Pintalabios cremoso y brillos",
+      "photo": "https://prod-mercadona.imgix.net/images/cd367c8499f5c23d94915e82ecc81e5b.jpg?fit=crop&h=300&w=300",
+      "price": "5.00",
+      "unit_size": 0.004,
+      "size_format": "l",
+      "packaging": null
+    },
+    {
+      "id": "18277",
+      "name": "Brillo de labios Volumizer gloss Deliplus 02 transparente perlado con ácido hialurónico",
+      "category": "Maquillaje",
+      "subcategory": "Pintalabios cremoso y brillos",
+      "photo": "https://prod-mercadona.imgix.net/images/f3facf0956a6b5ab8c8a485e235e3929.jpg?fit=crop&h=300&w=300",
+      "price": "5.00",
+      "unit_size": 0.004,
+      "size_format": "l",
+      "packaging": null
+    },
+    {
+      "id": "18278",
+      "name": "Brillo de labios Volumizer gloss Deliplus 03 nude con ácido hialurónico",
+      "category": "Maquillaje",
+      "subcategory": "Pintalabios cremoso y brillos",
+      "photo": "https://prod-mercadona.imgix.net/images/53b15ca261edfa6023dca3cc0953c0fe.jpg?fit=crop&h=300&w=300",
+      "price": "5.00",
+      "unit_size": 0.004,
+      "size_format": "l",
+      "packaging": null
+    },
+    {
+      "id": "18279",
+      "name": "Brillo de labios Volumizer gloss Deliplus 04 nude rosado con ácido hialurónico",
+      "category": "Maquillaje",
+      "subcategory": "Pintalabios cremoso y brillos",
+      "photo": "https://prod-mercadona.imgix.net/images/05b0dbc95ba1e557d5ae3002c7a26306.jpg?fit=crop&h=300&w=300",
+      "price": "5.00",
+      "unit_size": 0.004,
+      "size_format": "l",
+      "packaging": null
+    },
+    {
+      "id": "18280",
+      "name": "Brillo de labios Volumizer gloss Deliplus 05 nude perlado con ácido hialurónico",
+      "category": "Maquillaje",
+      "subcategory": "Pintalabios cremoso y brillos",
+      "photo": "https://prod-mercadona.imgix.net/images/1fde893cbc853a918e4de20aa58d543c.jpg?fit=crop&h=300&w=300",
+      "price": "5.00",
+      "unit_size": 0.004,
+      "size_format": "l",
+      "packaging": null
+    },
+    {
+      "id": "18281",
+      "name": "Brillo de labios Volumizer gloss Deliplus 06 coral perlado con ácido hialurónico",
+      "category": "Maquillaje",
+      "subcategory": "Pintalabios cremoso y brillos",
+      "photo": "https://prod-mercadona.imgix.net/images/2cd850f4f149d2aeec340d179d1a1314.jpg?fit=crop&h=300&w=300",
+      "price": "5.00",
+      "unit_size": 0.004,
+      "size_format": "l",
+      "packaging": null
+    },
+    {
+      "id": "18282",
+      "name": "Brillo de labios Volumizer gloss Deliplus 07 rosa con ácido hialurónico",
+      "category": "Maquillaje",
+      "subcategory": "Pintalabios cremoso y brillos",
+      "photo": "https://prod-mercadona.imgix.net/images/c08f48a94f3b2a082fd4f3f2b22a19c2.jpg?fit=crop&h=300&w=300",
+      "price": "5.00",
+      "unit_size": 0.004,
+      "size_format": "l",
+      "packaging": null
+    },
+    {
+      "id": "18283",
+      "name": "Brillo de labios Volumizer gloss Deliplus 08 rosa perlado con ácido hialurónico",
+      "category": "Maquillaje",
+      "subcategory": "Pintalabios cremoso y brillos",
+      "photo": "https://prod-mercadona.imgix.net/images/09c0d917e7455699ae78c475ec4abdd1.jpg?fit=crop&h=300&w=300",
+      "price": "5.00",
+      "unit_size": 0.004,
+      "size_format": "l",
+      "packaging": null
+    },
+    {
+      "id": "67721",
+      "name": "Perfilador de cejas micro Deliplus 01 claro",
+      "category": "Maquillaje",
+      "subcategory": "Cejas",
+      "photo": "https://prod-mercadona.imgix.net/images/5fe7beb9c84e09f307e5bbaa30f4bf26.jpg?fit=crop&h=300&w=300",
+      "price": "3.50",
+      "unit_size": 1.0,
+      "size_format": "ud",
+      "packaging": null
+    },
+    {
+      "id": "17713",
+      "name": "Berlina rellena de crema de galleta con cobertura blanca y trozos de galleta",
       "category": "Panadería y pastelería",
-      "subcategory": "Pan de molde",
-      "photo": "https://prod-mercadona.imgix.net/images/3c3a0ceabc49c8022b255bb92751d3d5.jpeg?fit=crop&h=300&w=300",
-      "price": "1.10",
-      "unit_size": 0.45,
+      "subcategory": "Bollería dulce",
+      "photo": "https://prod-mercadona.imgix.net/images/e8a0fcb0fe647d05c3f298f81c8bf4d6.jpg?fit=crop&h=300&w=300",
+      "price": "1.00",
+      "unit_size": 0.1,
       "size_format": "kg",
-      "packaging": "Paquete"
+      "packaging": "Pieza"
     }
   ],
-  "priceChangesCount": 92,
-  "priceChanges": [
-    {
-      "id": "12764",
-      "name": "Aceitunas verdes rellenas de anchoa Hacendado",
-      "oldPrice": "3.35",
-      "newPrice": "3.25"
-    },
-    {
-      "id": "33641",
-      "name": "Nachos tex-mex sabor queso Hacendado",
-      "oldPrice": "0.95",
-      "newPrice": "1.00"
-    },
-    {
-      "id": "16387",
-      "name": "Nachos Padrísimos Hacendado sabor guacamole",
-      "oldPrice": "0.95",
-      "newPrice": "1.00"
-    },
-    {
-      "id": "14352",
-      "name": "Calendario de Adviento Navidad Hacendado con chocolatinas de chocolate con leche",
-      "oldPrice": "1.75",
-      "newPrice": "1.40"
-    },
-    {
-      "id": "17705",
-      "name": "Barritas crujientes Crunchy Milk Hacendado con relleno de cereales y chocolate con leche",
-      "oldPrice": "1.80",
-      "newPrice": "1.60"
-    },
-    {
-      "id": "21744",
-      "name": "Cerveza especial sin gluten Falke",
-      "oldPrice": "3.84",
-      "newPrice": "4.08"
-    },
-    {
-      "id": "21745",
-      "name": "Cerveza especial sin gluten Falke",
-      "oldPrice": "0.48",
-      "newPrice": "0.51"
-    },
-    {
-      "id": "21738",
-      "name": "Cerveza Radler Falke 0,0% sin alcohol",
-      "oldPrice": "3.60",
-      "newPrice": "3.76"
-    },
-    {
-      "id": "21739",
-      "name": "Cerveza Radler Falke 0,0% sin alcohol",
-      "oldPrice": "0.45",
-      "newPrice": "0.47"
-    },
-    {
-      "id": "21509",
-      "name": "Cerveza 0,0% sin alcohol Falke",
-      "oldPrice": "2.34",
-      "newPrice": "2.40"
-    },
-    {
-      "id": "21510",
-      "name": "Cerveza 0,0% sin alcohol Falke",
-      "oldPrice": "0.39",
-      "newPrice": "0.40"
-    },
-    {
-      "id": "21736",
-      "name": "Cerveza 0,0% sin alcohol tostada Falke",
-      "oldPrice": "3.68",
-      "newPrice": "3.84"
-    },
-    {
-      "id": "21737",
-      "name": "Cerveza 0,0% sin alcohol tostada Falke",
-      "oldPrice": "0.46",
-      "newPrice": "0.48"
-    },
-    {
-      "id": "21746",
-      "name": "Cerveza 0,0% sin alcohol Falke",
-      "oldPrice": "3.60",
-      "newPrice": "3.72"
-    },
-    {
-      "id": "21747",
-      "name": "Cerveza 0,0% sin alcohol Falke",
-      "oldPrice": "0.30",
-      "newPrice": "0.31"
-    },
-    {
-      "id": "52170",
-      "name": "Foie gras entero de pato Hacendado",
-      "oldPrice": "8.00",
-      "newPrice": "7.60"
-    },
-    {
-      "id": "52171",
-      "name": "Bloc foie gras de pato Hacendado",
-      "oldPrice": "5.00",
-      "newPrice": "4.60"
-    },
-    {
-      "id": "12846",
-      "name": "Queso lonchas sin lactosa de vaca Hacendado",
-      "oldPrice": "2.60",
-      "newPrice": "2.45"
-    },
-    {
-      "id": "51072",
-      "name": "Queso fresco mascarpone de vaca Hacendado",
-      "oldPrice": "2.75",
-      "newPrice": "2.55"
-    },
-    {
-      "id": "61371",
-      "name": "Pimientos del piquillo rellenos de bacalao Hacendado ultracongelados",
-      "oldPrice": "2.10",
-      "newPrice": "2.40"
-    },
-    {
-      "id": "61416",
-      "name": "Patatas prefritas gajo Hacendado ultracongeladas",
-      "oldPrice": "1.65",
-      "newPrice": "1.60"
-    },
-    {
-      "id": "7879",
-      "name": "Patatas fritas horno y air fryer Hacendado ultracongeladas",
-      "oldPrice": "1.90",
-      "newPrice": "1.80"
-    },
-    {
-      "id": "63435",
-      "name": "Albóndigas de bacalao Camós congeladas",
-      "oldPrice": "2.10",
-      "newPrice": "2.55"
-    },
-    {
-      "id": "15220",
-      "name": "Piña en su jugo Hacendado rodajas",
-      "oldPrice": "2.10",
-      "newPrice": "1.90"
-    },
-    {
-      "id": "60918",
-      "name": "Melocotón en almíbar Hacendado",
-      "oldPrice": "1.95",
-      "newPrice": "1.85"
-    },
-    {
-      "id": "21545",
-      "name": "Mascarilla Hydra revitaliza Pantene cabello muy seco",
-      "oldPrice": "2.85",
-      "newPrice": "2.45"
-    },
-    {
-      "id": "44365",
-      "name": "Mascarilla Silver Blond Deliplus cabello rubio, decolorado y grises,",
-      "oldPrice": "3.95",
-      "newPrice": "3.55"
-    },
-    {
-      "id": "67701",
-      "name": "Mascarilla Ultra Platinum Deliplus cabello gris, rubio y decolorado",
-      "oldPrice": "3.95",
-      "newPrice": "3.55"
-    },
-    {
-      "id": "73252",
-      "name": "Coloración permanente 0% amoníaco 1 negro Colorcor",
-      "oldPrice": "3.90",
-      "newPrice": "3.60"
-    },
-    {
-      "id": "73253",
-      "name": "Coloración permanente 0% amoníaco 1.88 negro azulado intenso Colorcor",
-      "oldPrice": "3.90",
-      "newPrice": "3.60"
-    }
-  ]
+  "priceChangesCount": 0,
+  "priceChanges": []
 }
