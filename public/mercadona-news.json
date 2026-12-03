@@ -1,256 +1,289 @@
 {
-  "lastSync": "2026-12-01T22:19:03.279040",
+  "lastSync": "2026-12-03T03:31:02.763648",
   "totalProducts": 4451,
-  "newProductsCount": 6,
+  "newProductsCount": 9,
   "newProducts": [
     {
-      "id": "18696",
-      "name": "Jamón de bellota ibérico 100% Iberibérico",
-      "category": "Charcutería y quesos",
-      "subcategory": "Jamón serrano",
-      "photo": "https://prod-mercadona.imgix.net/images/9fca9a8f8482d8cd26293d8125d23b32.jpg?fit=crop&h=300&w=300",
-      "price": "275.00",
-      "unit_size": 7.5,
+      "id": "18835",
+      "name": "Salsa fresca Pimienta Hacendado",
+      "category": "Aceite, especias y salsas",
+      "subcategory": "Salsas para carnes",
+      "photo": "https://prod-mercadona.imgix.net/images/ac6a17fa45bff25266294cfdf71bf061.jpg?fit=crop&h=300&w=300",
+      "price": "1.60",
+      "unit_size": 0.16,
       "size_format": "kg",
-      "packaging": "Pieza"
+      "packaging": "Tarrina"
     },
     {
-      "id": "11561",
-      "name": "Queso viejo de oveja Hacendado",
-      "category": "Charcutería y quesos",
-      "subcategory": "Queso curado",
-      "photo": "https://prod-mercadona.imgix.net/images/13ae262d67329f028a77ef78bce03e33.jpg?fit=crop&h=300&w=300",
-      "price": "23.00",
-      "unit_size": 2.8,
-      "size_format": "kg",
-      "packaging": "Pieza"
+      "id": "23107",
+      "name": "Bebida 0,0% sin alcohol Tanqueray",
+      "category": "Bodega",
+      "subcategory": "Ginebra",
+      "photo": "https://prod-mercadona.imgix.net/images/ca1044bbe70c46196f32f43d9b346183.jpg?fit=crop&h=300&w=300",
+      "price": "12.50",
+      "unit_size": 0.7,
+      "size_format": "l",
+      "packaging": "Botella"
     },
     {
-      "id": "17946",
-      "name": "Queso gorgonzola de vaca Hacendado",
-      "category": "Charcutería y quesos",
-      "subcategory": "Queso especialidades",
-      "photo": "https://prod-mercadona.imgix.net/images/b7055e4b0acc9c8487377962bbdbae2a.jpg?fit=crop&h=300&w=300",
-      "price": "2.40",
-      "unit_size": 0.2,
-      "size_format": "kg",
-      "packaging": "Pieza"
-    },
-    {
-      "id": "64509",
+      "id": "17923",
       "name": "Helado sorbete con limón Hacendado",
       "category": "Congelados",
       "subcategory": "Tarrinas",
-      "photo": "https://prod-mercadona.imgix.net/images/63e1d780e3c7a051acb25f3e70b2d0a8.jpg?fit=crop&h=300&w=300",
+      "photo": "https://prod-mercadona.imgix.net/images/7c79c60ce812cc1075cb032c2a0bb07c.jpg?fit=crop&h=300&w=300",
       "price": "2.35",
       "unit_size": 1.0,
       "size_format": "l",
       "packaging": "Tarrina"
     },
     {
-      "id": "18794",
-      "name": "Detergente ropa Colonia Hipoalergénico Bosque Verde líquido",
-      "category": "Limpieza y hogar",
-      "subcategory": "Detergente líquido y gel",
-      "photo": "https://prod-mercadona.imgix.net/images/d8f87224bcea55b968928184e2725ef8.jpg?fit=crop&h=300&w=300",
-      "price": "3.50",
-      "unit_size": 3.0,
-      "size_format": "l",
-      "packaging": "Botella"
+      "id": "60389",
+      "name": "Alistado grande Hacendado congelado",
+      "category": "Congelados",
+      "subcategory": "Marisco",
+      "photo": "https://prod-mercadona.imgix.net/images/84b5afe59c4c9510ddd64983e9cdf476.jpg?fit=crop&h=300&w=300",
+      "price": "29.50",
+      "unit_size": 0.5,
+      "size_format": "kg",
+      "packaging": "Caja"
     },
     {
-      "id": "18793",
-      "name": "Detergente ropa Frescura Bosque Verde líquido",
-      "category": "Limpieza y hogar",
-      "subcategory": "Detergente líquido y gel",
-      "photo": "https://prod-mercadona.imgix.net/images/daf5bc7421a112daf74eb192891d9012.jpg?fit=crop&h=300&w=300",
-      "price": "3.50",
-      "unit_size": 3.0,
+      "id": "16382",
+      "name": "Mousse facial limpiadora y purificante Oil Free piel grasa y acneica",
+      "category": "Cuidado facial y corporal",
+      "subcategory": "Limpieza de cara",
+      "photo": "https://prod-mercadona.imgix.net/images/61df592d7018b47af494eba44754956d.jpg?fit=crop&h=300&w=300",
+      "price": "4.00",
+      "unit_size": 0.2,
       "size_format": "l",
-      "packaging": "Botella"
+      "packaging": "Bote"
+    },
+    {
+      "id": "18389",
+      "name": "Serum uñas & cutículas Double Action Deliplus suaviza e hidrata",
+      "category": "Cuidado facial y corporal",
+      "subcategory": "Cuidado de uñas y complementos",
+      "photo": "https://prod-mercadona.imgix.net/images/a285f73ad4baa966444799a79bf4ac72.jpg?fit=crop&h=300&w=300",
+      "price": "3.50",
+      "unit_size": 0.0145,
+      "size_format": "l",
+      "packaging": null
+    },
+    {
+      "id": "69632",
+      "name": "Ajo tierno",
+      "category": "Fruta y verdura",
+      "subcategory": "Cebolla y ajo",
+      "photo": "https://prod-mercadona.imgix.net/images/4bef6d2a978a4932c9ce337cc6da08c9.jpg?fit=crop&h=300&w=300",
+      "price": "2.65",
+      "unit_size": 0.2,
+      "size_format": "kg",
+      "packaging": "Manojo"
+    },
+    {
+      "id": "12196",
+      "name": "Paleta sombras de ojos Deliplus 12 grises",
+      "category": "Maquillaje",
+      "subcategory": "Sombra de ojos",
+      "photo": "https://prod-mercadona.imgix.net/images/48a1836a89fd938e35f36569616022f4.jpg?fit=crop&h=300&w=300",
+      "price": "4.00",
+      "unit_size": 0.004,
+      "size_format": "kg",
+      "packaging": null
+    },
+    {
+      "id": "23643",
+      "name": "Pan de molde 100% integral sin corteza Hacendado",
+      "category": "Panadería y pastelería",
+      "subcategory": "Pan de molde",
+      "photo": "https://prod-mercadona.imgix.net/images/3c3a0ceabc49c8022b255bb92751d3d5.jpeg?fit=crop&h=300&w=300",
+      "price": "1.10",
+      "unit_size": 0.45,
+      "size_format": "kg",
+      "packaging": "Paquete"
     }
   ],
-  "priceChangesCount": 82,
+  "priceChangesCount": 92,
   "priceChanges": [
     {
-      "id": "27314",
-      "name": "Agua mineral grande Bezoya",
-      "oldPrice": "4.50",
-      "newPrice": "4.62"
+      "id": "12764",
+      "name": "Aceitunas verdes rellenas de anchoa Hacendado",
+      "oldPrice": "3.35",
+      "newPrice": "3.25"
     },
     {
-      "id": "27230",
-      "name": "Agua mineral grande Bezoya",
-      "oldPrice": "0.75",
-      "newPrice": "0.77"
+      "id": "33641",
+      "name": "Nachos tex-mex sabor queso Hacendado",
+      "oldPrice": "0.95",
+      "newPrice": "1.00"
     },
     {
-      "id": "26997",
-      "name": "Refresco Coca-Cola zero azúcar zero cafeína",
-      "oldPrice": "9.36",
-      "newPrice": "11.64"
+      "id": "16387",
+      "name": "Nachos Padrísimos Hacendado sabor guacamole",
+      "oldPrice": "0.95",
+      "newPrice": "1.00"
     },
     {
-      "id": "17542",
-      "name": "Refresco Fanta naranja",
-      "oldPrice": "3.90",
-      "newPrice": "3.40"
+      "id": "14352",
+      "name": "Calendario de Adviento Navidad Hacendado con chocolatinas de chocolate con leche",
+      "oldPrice": "1.75",
+      "newPrice": "1.40"
     },
     {
-      "id": "34606",
-      "name": "Nuez natural Hacendado",
-      "oldPrice": "3.70",
-      "newPrice": "3.50"
+      "id": "17705",
+      "name": "Barritas crujientes Crunchy Milk Hacendado con relleno de cereales y chocolate con leche",
+      "oldPrice": "1.80",
+      "newPrice": "1.60"
     },
     {
-      "id": "21928",
-      "name": "Cocktail frutos secos tostados con sal Hacendado",
-      "oldPrice": "2.80",
-      "newPrice": "2.60"
+      "id": "21744",
+      "name": "Cerveza especial sin gluten Falke",
+      "oldPrice": "3.84",
+      "newPrice": "4.08"
     },
     {
-      "id": "33555",
-      "name": "Aperitivo de patata sabor original Pringles",
-      "oldPrice": "2.65",
-      "newPrice": "1.90"
+      "id": "21745",
+      "name": "Cerveza especial sin gluten Falke",
+      "oldPrice": "0.48",
+      "newPrice": "0.51"
     },
     {
-      "id": "33556",
-      "name": "Aperitivo de patata sabor crema agria y cebolla Pringles",
-      "oldPrice": "2.65",
-      "newPrice": "1.90"
+      "id": "21738",
+      "name": "Cerveza Radler Falke 0,0% sin alcohol",
+      "oldPrice": "3.60",
+      "newPrice": "3.76"
     },
     {
-      "id": "66026",
-      "name": "Cerveza especial San Miguel",
-      "oldPrice": "5.40",
-      "newPrice": "9.00"
+      "id": "21739",
+      "name": "Cerveza Radler Falke 0,0% sin alcohol",
+      "oldPrice": "0.45",
+      "newPrice": "0.47"
     },
     {
-      "id": "27103",
-      "name": "Cerveza especial San Miguel",
-      "oldPrice": "0.50",
-      "newPrice": "0.75"
-    },
-    {
-      "id": "27150",
-      "name": "Cerveza reserva 1925 Alhambra",
-      "oldPrice": "7.98",
-      "newPrice": "8.10"
-    },
-    {
-      "id": "27114",
-      "name": "Cerveza Heineken",
-      "oldPrice": "3.72",
-      "newPrice": "3.84"
-    },
-    {
-      "id": "70745",
-      "name": "Cerveza Heineken",
-      "oldPrice": "0.70",
-      "newPrice": "0.65"
-    },
-    {
-      "id": "86867",
-      "name": "Cerveza especial mini Mahou",
-      "oldPrice": "0.62",
-      "newPrice": "0.64"
-    },
-    {
-      "id": "52723",
-      "name": "Cerveza Corona",
-      "oldPrice": "7.32",
-      "newPrice": "7.50"
-    },
-    {
-      "id": "52724",
-      "name": "Cerveza Corona",
-      "oldPrice": "1.39",
-      "newPrice": "1.42"
-    },
-    {
-      "id": "28246",
-      "name": "Bebida espirituosa centenario Terry",
-      "oldPrice": "9.75",
-      "newPrice": "8.75"
-    },
-    {
-      "id": "6040",
-      "name": "Longaniza magro fresca",
-      "oldPrice": "3.00",
-      "newPrice": "2.94"
-    },
-    {
-      "id": "35707",
-      "name": "Cereales copos de trigo integral y arroz Special K Classic",
-      "oldPrice": "3.25",
+      "id": "21509",
+      "name": "Cerveza 0,0% sin alcohol Falke",
+      "oldPrice": "2.34",
       "newPrice": "2.40"
     },
     {
-      "id": "23145",
-      "name": "Chorizo sarta dulce extra de León Hacendado",
-      "oldPrice": "4.20",
-      "newPrice": "4.00"
+      "id": "21510",
+      "name": "Cerveza 0,0% sin alcohol Falke",
+      "oldPrice": "0.39",
+      "newPrice": "0.40"
     },
     {
-      "id": "23146",
-      "name": "Chorizo sarta picante extra de León Hacendado",
-      "oldPrice": "4.20",
-      "newPrice": "4.00"
+      "id": "21736",
+      "name": "Cerveza 0,0% sin alcohol tostada Falke",
+      "oldPrice": "3.68",
+      "newPrice": "3.84"
     },
     {
-      "id": "86442",
-      "name": "Cabecero de lomo Hacendado lonchas",
-      "oldPrice": "2.70",
-      "newPrice": "2.60"
+      "id": "21737",
+      "name": "Cerveza 0,0% sin alcohol tostada Falke",
+      "oldPrice": "0.46",
+      "newPrice": "0.48"
     },
     {
-      "id": "60874",
-      "name": "Almeja Hacendado congelada",
+      "id": "21746",
+      "name": "Cerveza 0,0% sin alcohol Falke",
+      "oldPrice": "3.60",
+      "newPrice": "3.72"
+    },
+    {
+      "id": "21747",
+      "name": "Cerveza 0,0% sin alcohol Falke",
+      "oldPrice": "0.30",
+      "newPrice": "0.31"
+    },
+    {
+      "id": "52170",
+      "name": "Foie gras entero de pato Hacendado",
+      "oldPrice": "8.00",
+      "newPrice": "7.60"
+    },
+    {
+      "id": "52171",
+      "name": "Bloc foie gras de pato Hacendado",
+      "oldPrice": "5.00",
+      "newPrice": "4.60"
+    },
+    {
+      "id": "12846",
+      "name": "Queso lonchas sin lactosa de vaca Hacendado",
+      "oldPrice": "2.60",
+      "newPrice": "2.45"
+    },
+    {
+      "id": "51072",
+      "name": "Queso fresco mascarpone de vaca Hacendado",
+      "oldPrice": "2.75",
+      "newPrice": "2.55"
+    },
+    {
+      "id": "61371",
+      "name": "Pimientos del piquillo rellenos de bacalao Hacendado ultracongelados",
+      "oldPrice": "2.10",
+      "newPrice": "2.40"
+    },
+    {
+      "id": "61416",
+      "name": "Patatas prefritas gajo Hacendado ultracongeladas",
+      "oldPrice": "1.65",
+      "newPrice": "1.60"
+    },
+    {
+      "id": "7879",
+      "name": "Patatas fritas horno y air fryer Hacendado ultracongeladas",
       "oldPrice": "1.90",
-      "newPrice": "1.75"
+      "newPrice": "1.80"
     },
     {
-      "id": "62228",
-      "name": "Filetes de merluza del Cabo sin piel Hacendado ultracongelados",
-      "oldPrice": "5.30",
-      "newPrice": "5.15"
+      "id": "63435",
+      "name": "Albóndigas de bacalao Camós congeladas",
+      "oldPrice": "2.10",
+      "newPrice": "2.55"
     },
     {
-      "id": "62049",
-      "name": "Porciones de bacalao sin piel MareDeus ultracongeladas",
-      "oldPrice": "7.70",
-      "newPrice": "6.90"
+      "id": "15220",
+      "name": "Piña en su jugo Hacendado rodajas",
+      "oldPrice": "2.10",
+      "newPrice": "1.90"
     },
     {
-      "id": "18729",
-      "name": "Tacos de pota al ajillo Hacendado",
-      "oldPrice": "3.20",
-      "newPrice": "3.05"
+      "id": "60918",
+      "name": "Melocotón en almíbar Hacendado",
+      "oldPrice": "1.95",
+      "newPrice": "1.85"
     },
     {
-      "id": "7313",
-      "name": "Caldo de pollo Hacendado",
-      "oldPrice": "0.75",
-      "newPrice": "0.70"
+      "id": "21545",
+      "name": "Mascarilla Hydra revitaliza Pantene cabello muy seco",
+      "oldPrice": "2.85",
+      "newPrice": "2.45"
     },
     {
-      "id": "22081",
-      "name": "Fumet caldo de pescado Hacendado",
-      "oldPrice": "3.00",
-      "newPrice": "2.90"
+      "id": "44365",
+      "name": "Mascarilla Silver Blond Deliplus cabello rubio, decolorado y grises,",
+      "oldPrice": "3.95",
+      "newPrice": "3.55"
     },
     {
-      "id": "73006",
-      "name": "Maquinillas de afeitar desechables Gillette Blue Plus 2 hojas",
-      "oldPrice": "3.40",
-      "newPrice": "3.00"
+      "id": "67701",
+      "name": "Mascarilla Ultra Platinum Deliplus cabello gris, rubio y decolorado",
+      "oldPrice": "3.95",
+      "newPrice": "3.55"
     },
     {
-      "id": "73002",
-      "name": "Maquinillas de afeitar desechables Gillette Sensor Comfort 3 hojas",
-      "oldPrice": "4.85",
-      "newPrice": "5.60"
+      "id": "73252",
+      "name": "Coloración permanente 0% amoníaco 1 negro Colorcor",
+      "oldPrice": "3.90",
+      "newPrice": "3.60"
+    },
+    {
+      "id": "73253",
+      "name": "Coloración permanente 0% amoníaco 1.88 negro azulado intenso Colorcor",
+      "oldPrice": "3.90",
+      "newPrice": "3.60"
     }
   ]
 }
