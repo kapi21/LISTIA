@@ -34,6 +34,11 @@
 4. **Catálogo de Mercadona completo (4.316+ productos)**:
    - Corregido el problema de categorías vacías (como *Desodorante* con 43 productos o *Ambientador* con 49 productos).
    - Se implementaron 4 reintentos automáticos con espera progresiva y concurrencia controlada (6 workers) en `sync_mercadona.py` para evitar los bloqueos por rate-limit de la API de Mercadona.
+5. **Sync pareja (PIN) estable**:
+   - Causa: al unirse o al reabrir, un móvil empujaba `localStorage` y pisaba la nube; create/join compartían el mismo push.
+   - Fix: hidratar Firestore antes de cualquier push; `onCreatePin` vs `onJoinPin`; LWW por `updatedAt`; no subir fotos `data:`; error visible en el chip PIN.
+   - Archivos: `src/data/notebookSync.ts`, `src/components/NotebookApp.tsx`, `src/components/SyncPinModal.tsx`.
+   - Tras desplegar: ambos móviles deben recargar o reinstalar la PWA.
 
 ---
 
@@ -44,7 +49,7 @@ abrir.bat
 # o bien:
 npm run dev -- --host 0.0.0.0 --port 5174
 
-# Ejecutar tests unitarios (10 suites, 26 tests)
+# Ejecutar tests unitarios
 npm test
 
 # Compilar para producción (validación de build PWA)

@@ -5,7 +5,8 @@ type Props = {
   isOpen: boolean
   currentPin: string
   onClose: () => void
-  onSetPin: (newPin: string) => void
+  onCreatePin: (newPin: string) => void
+  onJoinPin: (pin: string) => void
   onDisconnect: () => void
 }
 
@@ -13,7 +14,8 @@ export default function SyncPinModal({
   isOpen,
   currentPin,
   onClose,
-  onSetPin,
+  onCreatePin,
+  onJoinPin,
   onDisconnect,
 }: Props) {
   const [inputPin, setInputPin] = useState('')
@@ -52,14 +54,14 @@ export default function SyncPinModal({
       setErrorMsg('El PIN debe tener exactamente 6 números (ej: 123456)')
       return
     }
-    onSetPin(clean)
+    onJoinPin(clean)
     setInputPin('')
   }
 
   const handleGenerateRandomPin = () => {
     setErrorMsg('')
     const random = Math.floor(100000 + Math.random() * 900000).toString()
-    onSetPin(random)
+    onCreatePin(random)
   }
 
   const handleCopyLink = () => {

@@ -56,7 +56,12 @@ export default function NotebookApp() {
     return localStorage.getItem('listia-sync-pin') || ''
   })
   const [isSyncModalOpen, setIsSyncModalOpen] = useState(false)
+  const [syncError, setSyncError] = useState<string | null>(null)
   const isSyncingFromRemote = useRef(false)
+  const cloudHydrated = useRef(false)
+  const lastCloudUpdatedAt = useRef(0)
+  const listsRef = useRef(lists)
+  listsRef.current = lists
 
   // Detección de pulsación larga sobre el nombre de la lista (con cancelación si hay scroll)
   const listTouchTimer = useRef<number | null>(null)
@@ -108,66 +113,126 @@ export default function NotebookApp() {
       .catch(() => undefined)
   }, [])
 
-  // Capturar PIN desde enlace compartido / QR (?pin=123456)
+  // Capturar PIN desde enlace compartido / QR (?pin=123456) → unirse (sin pisar nube)
   useEffect(() => {
     const urlParams = new URLSearchParams(window.location.search)
     const pinParam = urlParams.get('pin')
     if (pinParam && /^\d{6}$/.test(pinParam)) {
+      cloudHydrated.current = false
+      lastCloudUpdatedAt.current = 0
+      setSyncError(null)
       setSyncPin(pinParam)
       localStorage.setItem('listia-sync-pin', pinParam)
       window.history.replaceState({}, document.title, window.location.pathname)
     }
   }, [])
 
-  // Suscribirse a Firebase Firestore en tiempo real cuando hay PIN activo
+  // Hidratar desde Firestore y suscribirse; no empujar hasta completar el fetch
   useEffect(() => {
-    if (!syncPin || !/^\d{6}$/.test(syncPin)) return
+    if (!syncPin || !/^\d{6}$/.test(syncPin)) {
+      cloudHydrated.current = false
+      return
+    }
 
-    // Cargar listas remotas existentes
-    fetchHouseholdNotebook(syncPin).then((remoteLists) => {
-      if (remoteLists && remoteLists.length > 0) {
-        isSyncingFromRemote.current = true
-        setLists(remoteLists)
-      } else if (lists.length > 0) {
-        pushHouseholdNotebook(syncPin, lists).catch(() => undefined)
-      }
-    })
-
-    // Escuchar cambios de la pareja en tiempo real
+    let cancelled = false
+    cloudHydrated.current = false
     const myDeviceId = getDeviceId()
-    const unsubscribe = subscribeHouseholdNotebook(syncPin, (remoteLists, updatedBy) => {
-      if (updatedBy !== myDeviceId && Array.isArray(remoteLists) && remoteLists.length > 0) {
+
+    void (async () => {
+      try {
+        const remote = await fetchHouseholdNotebook(syncPin)
+        if (cancelled) return
+
+        if (remote && remote.lists.length > 0) {
+          isSyncingFromRemote.current = true
+          lastCloudUpdatedAt.current = remote.updatedAt
+          setLists(remote.lists)
+          if (remote.lists[0]) setActiveId(remote.lists[0].id)
+        } else if (listsRef.current.length > 0) {
+          const updatedAt = await pushHouseholdNotebook(syncPin, listsRef.current)
+          if (cancelled) return
+          lastCloudUpdatedAt.current = updatedAt
+        }
+        setSyncError(null)
+      } catch (err) {
+        console.warn('Error hidratando sync:', err)
+        if (!cancelled) setSyncError('No se pudo sincronizar')
+      } finally {
+        if (!cancelled) cloudHydrated.current = true
+      }
+    })()
+
+    const unsubscribe = subscribeHouseholdNotebook(syncPin, (snapshot) => {
+      if (snapshot.updatedBy === myDeviceId) {
+        if (snapshot.updatedAt >= lastCloudUpdatedAt.current) {
+          lastCloudUpdatedAt.current = snapshot.updatedAt
+        }
+        return
+      }
+      if (
+        Array.isArray(snapshot.lists) &&
+        snapshot.lists.length > 0 &&
+        snapshot.updatedAt >= lastCloudUpdatedAt.current
+      ) {
         isSyncingFromRemote.current = true
-        setLists(remoteLists)
+        lastCloudUpdatedAt.current = snapshot.updatedAt
+        setLists(snapshot.lists)
+        setSyncError(null)
       }
     })
 
-    return () => unsubscribe()
+    return () => {
+      cancelled = true
+      cloudHydrated.current = false
+      unsubscribe()
+    }
   }, [syncPin])
 
-  // Publicar cambios locales a la pareja en Firebase
+  // Publicar cambios locales solo tras hidratar la nube
   useEffect(() => {
     if (isSyncingFromRemote.current) {
       isSyncingFromRemote.current = false
       return
     }
-    if (syncPin && /^\d{6}$/.test(syncPin) && lists.length > 0) {
-      const timer = setTimeout(() => {
-        pushHouseholdNotebook(syncPin, lists).catch(() => undefined)
-      }, 350)
-      return () => clearTimeout(timer)
-    }
+    if (!cloudHydrated.current) return
+    if (!syncPin || !/^\d{6}$/.test(syncPin) || lists.length === 0) return
+
+    const timer = setTimeout(() => {
+      void pushHouseholdNotebook(syncPin, lists)
+        .then((updatedAt) => {
+          lastCloudUpdatedAt.current = updatedAt
+          setSyncError(null)
+        })
+        .catch((err) => {
+          console.warn('Error publicando sync:', err)
+          setSyncError('No se pudo sincronizar')
+        })
+    }, 350)
+    return () => clearTimeout(timer)
   }, [lists, syncPin])
 
-  const handleSetSyncPin = (newPin: string) => {
+  const handleCreateSyncPin = (newPin: string) => {
+    cloudHydrated.current = false
+    lastCloudUpdatedAt.current = 0
+    setSyncError(null)
     setSyncPin(newPin)
     localStorage.setItem('listia-sync-pin', newPin)
-    if (lists.length > 0) {
-      pushHouseholdNotebook(newPin, lists).catch(() => undefined)
-    }
+    // El efecto de hidratación empujará lo local si la nube está vacía
+  }
+
+  const handleJoinSyncPin = (pin: string) => {
+    cloudHydrated.current = false
+    lastCloudUpdatedAt.current = 0
+    setSyncError(null)
+    setSyncPin(pin)
+    localStorage.setItem('listia-sync-pin', pin)
+    // No push: el efecto adopta lo remoto (o sube local solo si la nube está vacía)
   }
 
   const handleDisconnectSync = () => {
+    cloudHydrated.current = false
+    lastCloudUpdatedAt.current = 0
+    setSyncError(null)
     setSyncPin('')
     localStorage.removeItem('listia-sync-pin')
   }
@@ -643,11 +708,15 @@ export default function NotebookApp() {
                 <button
                   type="button"
                   onClick={() => setIsSyncModalOpen(true)}
-                  title="Sincronizar libreta con tu pareja por PIN o QR"
+                  title={
+                    syncError
+                      ? syncError
+                      : 'Sincronizar libreta con tu pareja por PIN o QR'
+                  }
                   style={{
-                    background: syncPin ? '#dcfce7' : '#f4ede0',
-                    color: syncPin ? '#166534' : '#5a544c',
-                    border: `1px solid ${syncPin ? '#86efac' : '#dcd3bf'}`,
+                    background: syncError ? '#fee2e2' : syncPin ? '#dcfce7' : '#f4ede0',
+                    color: syncError ? '#991b1b' : syncPin ? '#166534' : '#5a544c',
+                    border: `1px solid ${syncError ? '#fca5a5' : syncPin ? '#86efac' : '#dcd3bf'}`,
                     borderRadius: '16px',
                     padding: '3px 10px',
                     fontFamily: 'var(--font-note)',
@@ -659,8 +728,14 @@ export default function NotebookApp() {
                     gap: '4px',
                   }}
                 >
-                  <span>{syncPin ? '🟢' : '📲'}</span>
-                  <span>{syncPin ? `PIN: ${syncPin}` : 'Sincronizar'}</span>
+                  <span>{syncError ? '⚠️' : syncPin ? '🟢' : '📲'}</span>
+                  <span>
+                    {syncError
+                      ? 'No se pudo sincronizar'
+                      : syncPin
+                        ? `PIN: ${syncPin}`
+                        : 'Sincronizar'}
+                  </span>
                 </button>
                 <span className="notebook-date">{todayStr}</span>
               </div>
@@ -1171,7 +1246,8 @@ export default function NotebookApp() {
         isOpen={isSyncModalOpen}
         currentPin={syncPin}
         onClose={() => setIsSyncModalOpen(false)}
-        onSetPin={handleSetSyncPin}
+        onCreatePin={handleCreateSyncPin}
+        onJoinPin={handleJoinSyncPin}
         onDisconnect={handleDisconnectSync}
       />
     </div>

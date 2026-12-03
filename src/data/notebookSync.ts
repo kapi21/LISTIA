@@ -7,7 +7,7 @@ import {
   onSnapshot,
   type Unsubscribe,
 } from 'firebase/firestore'
-import type { NotebookList } from '../domain/notebookTypes'
+import type { NotebookItem, NotebookList } from '../domain/notebookTypes'
 
 const firebaseConfig = {
   apiKey: import.meta.env.VITE_FIREBASE_API_KEY || 'AIzaSyCgCCYXD8Uahfl614xaVvzKjzBkt9A4CyY',
@@ -21,6 +21,12 @@ const firebaseConfig = {
 const app = getApps().length > 0 ? getApp() : initializeApp(firebaseConfig)
 const db = getFirestore(app)
 
+export type HouseholdNotebookSnapshot = {
+  lists: NotebookList[]
+  updatedAt: number
+  updatedBy: string
+}
+
 export function getDeviceId(): string {
   let id = localStorage.getItem('listia-device-id')
   if (!id) {
@@ -30,20 +36,46 @@ export function getDeviceId(): string {
   return id
 }
 
+/** Quita fotos base64 (data:) para no superar el límite de 1 MiB de Firestore. Las URLs se mantienen. */
+export function sanitizeListsForCloud(lists: NotebookList[]): NotebookList[] {
+  return lists.map((list) => ({
+    ...list,
+    items: list.items.map((item: NotebookItem) => {
+      const photo = item.photo
+      if (typeof photo === 'string' && photo.startsWith('data:')) {
+        return { ...item, photo: null }
+      }
+      return item
+    }),
+  }))
+}
+
+export function isRemoteNewer(remoteUpdatedAt: number, localUpdatedAt: number): boolean {
+  return remoteUpdatedAt > localUpdatedAt
+}
+
+function parseSnapshot(data: Record<string, unknown>): HouseholdNotebookSnapshot | null {
+  if (!Array.isArray(data.lists)) return null
+  const updatedAt = typeof data.updatedAt === 'number' ? data.updatedAt : 0
+  const updatedBy = typeof data.updatedBy === 'string' ? data.updatedBy : ''
+  return {
+    lists: data.lists as NotebookList[],
+    updatedAt,
+    updatedBy,
+  }
+}
+
 export function subscribeHouseholdNotebook(
   pin: string,
-  onUpdate: (lists: NotebookList[], updatedBy: string) => void
+  onUpdate: (snapshot: HouseholdNotebookSnapshot) => void
 ): Unsubscribe {
   const docRef = doc(db, 'households', pin)
   return onSnapshot(
     docRef,
     (snapshot) => {
-      if (snapshot.exists()) {
-        const data = snapshot.data()
-        if (Array.isArray(data.lists)) {
-          onUpdate(data.lists as NotebookList[], data.updatedBy || '')
-        }
-      }
+      if (!snapshot.exists()) return
+      const parsed = parseSnapshot(snapshot.data() as Record<string, unknown>)
+      if (parsed) onUpdate(parsed)
     },
     (error) => {
       console.warn('Error en suscripción Firestore:', error)
@@ -54,30 +86,32 @@ export function subscribeHouseholdNotebook(
 export async function pushHouseholdNotebook(
   pin: string,
   lists: NotebookList[]
-): Promise<void> {
-  if (!pin || !/^\d{6}$/.test(pin)) return
+): Promise<number> {
+  if (!pin || !/^\d{6}$/.test(pin)) {
+    throw new Error('PIN inválido')
+  }
   const myDeviceId = getDeviceId()
+  const updatedAt = Date.now()
   const docRef = doc(db, 'households', pin)
   await setDoc(
     docRef,
     {
       pin,
-      lists,
-      updatedAt: Date.now(),
+      lists: sanitizeListsForCloud(lists),
+      updatedAt,
       updatedBy: myDeviceId,
     },
     { merge: true }
   )
+  return updatedAt
 }
 
 export async function fetchHouseholdNotebook(
   pin: string
-): Promise<NotebookList[] | null> {
+): Promise<HouseholdNotebookSnapshot | null> {
   if (!pin || !/^\d{6}$/.test(pin)) return null
   const docRef = doc(db, 'households', pin)
   const snap = await getDoc(docRef)
-  if (snap.exists() && Array.isArray(snap.data().lists)) {
-    return snap.data().lists as NotebookList[]
-  }
-  return null
+  if (!snap.exists()) return null
+  return parseSnapshot(snap.data() as Record<string, unknown>)
 }
