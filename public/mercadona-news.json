@@ -1,478 +1,520 @@
 {
-  "lastSync": "2026-12-08T15:14:45.772143",
-  "totalProducts": 4428,
-  "newProductsCount": 50,
+  "lastSync": "2026-12-09T17:42:47.535843",
+  "totalProducts": 4457,
+  "newProductsCount": 33,
   "newProducts": [
     {
-      "id": "18794",
-      "name": "Detergente ropa Colonia Hipoalergénico Bosque Verde líquido",
-      "category": "Limpieza y hogar",
-      "subcategory": "Detergente líquido y gel",
-      "photo": "https://prod-mercadona.imgix.net/images/d8f87224bcea55b968928184e2725ef8.jpg?fit=crop&h=300&w=300",
-      "price": "3.50",
-      "unit_size": 3.0,
+      "id": "17952",
+      "name": "Bebida cider con gas Ladrón de manzanas",
+      "category": "Bodega",
+      "subcategory": "Combinado de cerveza",
+      "photo": "https://prod-mercadona.imgix.net/images/b21ec7e5c32e76b67aa15ac44c2e2b9a.jpg?fit=crop&h=300&w=300",
+      "price": "5.70",
+      "unit_size": 1.5,
+      "size_format": "l",
+      "packaging": null
+    },
+    {
+      "id": "12958",
+      "name": "Vino tinto dulce de aguja frizzante Rosso Dolce Cueva peccato",
+      "category": "Bodega",
+      "subcategory": "Vino lambrusco y espumoso",
+      "photo": "https://prod-mercadona.imgix.net/images/ec67bb392349b880ae4fc04ccae1df51.jpg?fit=crop&h=300&w=300",
+      "price": "2.60",
+      "unit_size": 0.75,
       "size_format": "l",
       "packaging": "Botella"
     },
     {
-      "id": "17938",
-      "name": "Set de rostro Felin Deliplus",
-      "category": "Maquillaje",
-      "subcategory": "Colorete",
-      "photo": "https://prod-mercadona.imgix.net/images/c8d0980e3a224eadc76b1c308fe2d696.jpg?fit=crop&h=300&w=300",
-      "price": "7.50",
+      "id": "18696",
+      "name": "Jamón de bellota ibérico 100% Iberibérico",
+      "category": "Charcutería y quesos",
+      "subcategory": "Jamón serrano",
+      "photo": "https://prod-mercadona.imgix.net/images/9fca9a8f8482d8cd26293d8125d23b32.jpg?fit=crop&h=300&w=300",
+      "price": "275.00",
+      "unit_size": 7.5,
+      "size_format": "kg",
+      "packaging": "Pieza"
+    },
+    {
+      "id": "13499",
+      "name": "Crema de calabaza Hacendado",
+      "category": "Conservas, caldos y cremas",
+      "subcategory": "Cremas y puré",
+      "photo": "https://prod-mercadona.imgix.net/images/bac2668c48c9709038fd8723a17488c9.jpg?fit=crop&h=300&w=300",
+      "price": "1.00",
+      "unit_size": 0.5,
+      "size_format": "l",
+      "packaging": "Brik"
+    },
+    {
+      "id": "43914",
+      "name": "Quitagrasas Bosque Verde perfume Marsella",
+      "category": "Limpieza y hogar",
+      "subcategory": "Limpieza cocina",
+      "photo": "https://prod-mercadona.imgix.net/images/6a855e64ebdb0f85dfd88939bb43c336.jpg?fit=crop&h=300&w=300",
+      "price": "1.50",
+      "unit_size": 0.75,
+      "size_format": "l",
+      "packaging": "Botella"
+    },
+    {
+      "id": "43906",
+      "name": "Quitagrasas Bosque Verde perfumado",
+      "category": "Limpieza y hogar",
+      "subcategory": "Limpieza cocina",
+      "photo": "https://prod-mercadona.imgix.net/images/70b150b41a22d17fe973fae4f0ca9fe6.jpg?fit=crop&h=300&w=300",
+      "price": "1.50",
+      "unit_size": 0.75,
+      "size_format": "l",
+      "packaging": "Botella"
+    },
+    {
+      "id": "23801",
+      "name": "Quitagrasas KH-7",
+      "category": "Limpieza y hogar",
+      "subcategory": "Limpieza cocina",
+      "photo": "https://prod-mercadona.imgix.net/images/afe472e40a5cdce8cd51b3db3ecdf15d.jpeg?fit=crop&h=300&w=300",
+      "price": "3.70",
+      "unit_size": 0.78,
+      "size_format": "l",
+      "packaging": "Botella"
+    },
+    {
+      "id": "43935",
+      "name": "Toallitas limpiadoras desengrasantes de Cocina Bosque Verde",
+      "category": "Limpieza y hogar",
+      "subcategory": "Limpieza cocina",
+      "photo": "https://prod-mercadona.imgix.net/images/92d5bc169085d0f92660ed0cb56ea37a.jpg?fit=crop&h=300&w=300",
+      "price": "1.30",
+      "unit_size": 50.0,
+      "size_format": "ud",
+      "packaging": "Paquete"
+    },
+    {
+      "id": "44210",
+      "name": "Limpiador de Hornos Bosque Verde",
+      "category": "Limpieza y hogar",
+      "subcategory": "Limpieza cocina",
+      "photo": "https://prod-mercadona.imgix.net/images/42293eab86a10cf7a6f468e4a2f4b6ec.jpg?fit=crop&h=300&w=300",
+      "price": "1.35",
+      "unit_size": 0.3,
+      "size_format": "l",
+      "packaging": "Spray"
+    },
+    {
+      "id": "44000",
+      "name": "Limpiador Vitrocerámicas Bosque Verde 3 en 1",
+      "category": "Limpieza y hogar",
+      "subcategory": "Limpieza cocina",
+      "photo": "https://prod-mercadona.imgix.net/images/3c713ff77bf63de895463d7ab8c9f9d7.jpg?fit=crop&h=300&w=300",
+      "price": "1.70",
+      "unit_size": 0.5,
+      "size_format": "l",
+      "packaging": "Botella"
+    },
+    {
+      "id": "44215",
+      "name": "Limpiador Placas de Inducción Bosque Verde líquido",
+      "category": "Limpieza y hogar",
+      "subcategory": "Limpieza cocina",
+      "photo": "https://prod-mercadona.imgix.net/images/5ef5166d6b6cf3d2c86386150c942737.jpg?fit=crop&h=300&w=300",
+      "price": "1.75",
+      "unit_size": 0.5,
+      "size_format": "l",
+      "packaging": "Botella"
+    },
+    {
+      "id": "13633",
+      "name": "Crema limpiadora Vitrocerámicas Vitroclen 5 en 1",
+      "category": "Limpieza y hogar",
+      "subcategory": "Limpieza cocina",
+      "photo": "https://prod-mercadona.imgix.net/images/ddd76867325a12438e3ad6a68fb0e143.jpg?fit=crop&h=300&w=300",
+      "price": "4.90",
+      "unit_size": 0.42,
+      "size_format": "l",
+      "packaging": "Botella"
+    },
+    {
+      "id": "9795",
+      "name": "Rasqueta Vitrocerámicas Bosque Verde",
+      "category": "Limpieza y hogar",
+      "subcategory": "Limpieza cocina",
+      "photo": "https://prod-mercadona.imgix.net/images/b34c3e6afdfb8079c6fa910f76dfb697.jpg?fit=crop&h=300&w=300",
+      "price": "3.25",
       "unit_size": 1.0,
       "size_format": "ud",
+      "packaging": "Paquete"
+    },
+    {
+      "id": "19914",
+      "name": "Multiusos cocina Bosque Verde",
+      "category": "Limpieza y hogar",
+      "subcategory": "Limpieza cocina",
+      "photo": "https://prod-mercadona.imgix.net/images/701fd31002cbccb6da98047bb26c5ef6.jpeg?fit=crop&h=300&w=300",
+      "price": "1.70",
+      "unit_size": 0.75,
+      "size_format": "l",
+      "packaging": "Botella"
+    },
+    {
+      "id": "44232",
+      "name": "Limpiador desincrustante y chimeneas Bosque Verde",
+      "category": "Limpieza y hogar",
+      "subcategory": "Limpieza cocina",
+      "photo": "https://prod-mercadona.imgix.net/images/37eed54529d21e97fa80b439505c6527.jpg?fit=crop&h=300&w=300",
+      "price": "3.55",
+      "unit_size": 0.75,
+      "size_format": "l",
+      "packaging": "Botella"
+    },
+    {
+      "id": "18736",
+      "name": "Lavavajillas Classic limón Finish en pastillas",
+      "category": "Limpieza y hogar",
+      "subcategory": "Limpiavajilla a máquina",
+      "photo": "https://prod-mercadona.imgix.net/images/aa591ceb214d8f27c875c77bc7c83619.jpg?fit=crop&h=300&w=300",
+      "price": "3.75",
+      "unit_size": 0.39,
+      "size_format": "kg",
       "packaging": "Caja"
     },
     {
-      "id": "80395",
-      "name": "Colorete compacto Blush Mate Deliplus 02 coral",
+      "id": "12087",
+      "name": "Paleta sombras de ojos Deliplus 07 marrones",
       "category": "Maquillaje",
-      "subcategory": "Colorete",
-      "photo": "https://prod-mercadona.imgix.net/images/4d86c4f3c6e6ad86888cc5764d512f14.jpg?fit=crop&h=300&w=300",
-      "price": "5.00",
-      "unit_size": 0.005,
-      "size_format": "kg",
-      "packaging": null
-    },
-    {
-      "id": "80396",
-      "name": "Colorete compacto Blush Mate Deliplus 03 rojo",
-      "category": "Maquillaje",
-      "subcategory": "Colorete",
-      "photo": "https://prod-mercadona.imgix.net/images/ea60b4f4abd5f82ab09a74b7750d66db.jpg?fit=crop&h=300&w=300",
-      "price": "5.00",
-      "unit_size": 0.005,
-      "size_format": "kg",
-      "packaging": null
-    },
-    {
-      "id": "80399",
-      "name": "Colorete compacto Blush Luminoso Deliplus 01 rosa",
-      "category": "Maquillaje",
-      "subcategory": "Colorete",
-      "photo": "https://prod-mercadona.imgix.net/images/e462d508fcae400f8ed133a6bd2a3c43.jpg?fit=crop&h=300&w=300",
-      "price": "5.00",
-      "unit_size": 1.0,
-      "size_format": "ud",
-      "packaging": null
-    },
-    {
-      "id": "80421",
-      "name": "Colorete compacto Blush Luminoso Deliplus 02 coral",
-      "category": "Maquillaje",
-      "subcategory": "Colorete",
-      "photo": "https://prod-mercadona.imgix.net/images/de8e2e67c81c0320ba5bf5f2e164dddf.jpg?fit=crop&h=300&w=300",
-      "price": "5.00",
-      "unit_size": 1.0,
-      "size_format": "ud",
-      "packaging": null
-    },
-    {
-      "id": "80422",
-      "name": "Colorete compacto Blush Luminoso Deliplus 03 dorado",
-      "category": "Maquillaje",
-      "subcategory": "Colorete",
-      "photo": "https://prod-mercadona.imgix.net/images/5163bceca365b88bff5c81020af0c5a5.jpg?fit=crop&h=300&w=300",
-      "price": "5.00",
-      "unit_size": 1.0,
-      "size_format": "ud",
-      "packaging": null
-    },
-    {
-      "id": "80398",
-      "name": "Colorete compacto Blush Satin Deliplus 02 natural",
-      "category": "Maquillaje",
-      "subcategory": "Colorete",
-      "photo": "https://prod-mercadona.imgix.net/images/b51a508ed787f22e6f04fdf15ff699da.jpg?fit=crop&h=300&w=300",
-      "price": "5.00",
-      "unit_size": 1.0,
-      "size_format": "ud",
-      "packaging": null
-    },
-    {
-      "id": "12906",
-      "name": "Colorete compacto Blush Satin Deliplus 04 multicolor coral",
-      "category": "Maquillaje",
-      "subcategory": "Colorete",
-      "photo": "https://prod-mercadona.imgix.net/images/fb02a8f63b9bfced8b025b041a6908e5.jpg?fit=crop&h=300&w=300",
-      "price": "5.00",
-      "unit_size": 1.0,
-      "size_format": "ud",
-      "packaging": null
-    },
-    {
-      "id": "8317",
-      "name": "Colorete fluido Blush luminoso Deliplus 01",
-      "category": "Maquillaje",
-      "subcategory": "Colorete",
-      "photo": "https://prod-mercadona.imgix.net/images/bfa6f7aa3f9a128af666ce2897fd56e9.jpeg?fit=crop&h=300&w=300",
-      "price": "4.75",
-      "unit_size": 0.012,
-      "size_format": "l",
-      "packaging": null
-    },
-    {
-      "id": "8318",
-      "name": "Colorete fluido Blush luminoso Deliplus 02",
-      "category": "Maquillaje",
-      "subcategory": "Colorete",
-      "photo": "https://prod-mercadona.imgix.net/images/0ff462a2993d289365ac5a3eb953f688.jpg?fit=crop&h=300&w=300",
-      "price": "4.75",
-      "unit_size": 0.012,
-      "size_format": "l",
-      "packaging": null
-    },
-    {
-      "id": "12819",
-      "name": "Colorete fluido Blush mate Deliplus 01 rosa amarronado",
-      "category": "Maquillaje",
-      "subcategory": "Colorete",
-      "photo": "https://prod-mercadona.imgix.net/images/a5737208a20e4ace5c47b1e315b0e959.jpg?fit=crop&h=300&w=300",
-      "price": "4.75",
-      "unit_size": 0.012,
-      "size_format": "l",
-      "packaging": null
-    },
-    {
-      "id": "12825",
-      "name": "Colorete fluido Blush mate Deliplus 02 coral",
-      "category": "Maquillaje",
-      "subcategory": "Colorete",
-      "photo": "https://prod-mercadona.imgix.net/images/0b25219e6de37416af32e4ddec938266.jpg?fit=crop&h=300&w=300",
-      "price": "4.75",
-      "unit_size": 0.012,
-      "size_format": "l",
-      "packaging": null
-    },
-    {
-      "id": "12832",
-      "name": "Colorete fluido Blush mate Deliplus 03 rosa",
-      "category": "Maquillaje",
-      "subcategory": "Colorete",
-      "photo": "https://prod-mercadona.imgix.net/images/f28035dafe501d3f54708535a6ab191b.jpg?fit=crop&h=300&w=300",
-      "price": "4.75",
-      "unit_size": 0.012,
-      "size_format": "l",
-      "packaging": null
-    },
-    {
-      "id": "12833",
-      "name": "Colorete fluido Blush mate Deliplus 04 rojo",
-      "category": "Maquillaje",
-      "subcategory": "Colorete",
-      "photo": "https://prod-mercadona.imgix.net/images/bc370ccad9823f2d64abda6e60073520.jpg?fit=crop&h=300&w=300",
-      "price": "4.75",
-      "unit_size": 0.012,
-      "size_format": "l",
-      "packaging": null
-    },
-    {
-      "id": "17783",
-      "name": "Polvo compacto Sol Deliplus claro",
-      "category": "Maquillaje",
-      "subcategory": "Polvos",
-      "photo": "https://prod-mercadona.imgix.net/images/af9d94c7610426ee75f8964bd6337638.jpg?fit=crop&h=300&w=300",
-      "price": "7.50",
-      "unit_size": 0.018,
-      "size_format": "kg",
-      "packaging": null
-    },
-    {
-      "id": "17784",
-      "name": "Polvo compacto Sol Deliplus oscuro",
-      "category": "Maquillaje",
-      "subcategory": "Polvos",
-      "photo": "https://prod-mercadona.imgix.net/images/be6623ced7207f4f0d049cb6d789f15f.jpg?fit=crop&h=300&w=300",
-      "price": "7.50",
-      "unit_size": 0.018,
-      "size_format": "kg",
-      "packaging": null
-    },
-    {
-      "id": "52974",
-      "name": "Polvo Compacto 24H Long Lasting Deliplus 02 beige rosado",
-      "category": "Maquillaje",
-      "subcategory": "Polvos",
-      "photo": "https://prod-mercadona.imgix.net/images/8e62570d35a0a4cdd392110059f64d60.jpeg?fit=crop&h=300&w=300",
-      "price": "6.00",
-      "unit_size": 0.01,
-      "size_format": "kg",
-      "packaging": null
-    },
-    {
-      "id": "52975",
-      "name": "Polvo Compacto 24H Long Lasting Deliplus 03 dorado",
-      "category": "Maquillaje",
-      "subcategory": "Polvos",
-      "photo": "https://prod-mercadona.imgix.net/images/8b58bd73d1365821f53094835c877d92.jpeg?fit=crop&h=300&w=300",
-      "price": "6.00",
-      "unit_size": 0.01,
-      "size_format": "kg",
-      "packaging": null
-    },
-    {
-      "id": "52976",
-      "name": "Polvo Compacto 24H Long Lasting Deliplus 04 dorado oscuro",
-      "category": "Maquillaje",
-      "subcategory": "Polvos",
-      "photo": "https://prod-mercadona.imgix.net/images/4d9bb5205fb50aec40f7e7545e1e774b.jpeg?fit=crop&h=300&w=300",
-      "price": "6.00",
-      "unit_size": 0.01,
-      "size_format": "kg",
-      "packaging": null
-    },
-    {
-      "id": "8315",
-      "name": "Polvo Compacto 24H Long Lasting Deliplus 05 bronceado",
-      "category": "Maquillaje",
-      "subcategory": "Polvos",
-      "photo": "https://prod-mercadona.imgix.net/images/ae59e0b59d18712b93494249bd137978.jpg?fit=crop&h=300&w=300",
-      "price": "6.00",
-      "unit_size": 0.01,
-      "size_format": "kg",
-      "packaging": null
-    },
-    {
-      "id": "13026",
-      "name": "Polvo compacto perfeccionador efecto seda Deliplus 100 beige claro",
-      "category": "Maquillaje",
-      "subcategory": "Polvos",
-      "photo": "https://prod-mercadona.imgix.net/images/5cc1417025e3b50fd70f5557c597f6ab.jpg?fit=crop&h=300&w=300",
-      "price": "6.00",
-      "unit_size": 0.01,
-      "size_format": "kg",
-      "packaging": null
-    },
-    {
-      "id": "13029",
-      "name": "Polvo compacto perfeccionador efecto seda Deliplus 200 beige rosado",
-      "category": "Maquillaje",
-      "subcategory": "Polvos",
-      "photo": "https://prod-mercadona.imgix.net/images/611ca0d287ea423814e1e6620abcf9d2.jpg?fit=crop&h=300&w=300",
-      "price": "6.00",
-      "unit_size": 0.01,
-      "size_format": "kg",
-      "packaging": null
-    },
-    {
-      "id": "17573",
-      "name": "Polvo compacto perfeccionador efecto seda Deliplus 250 marrón medio",
-      "category": "Maquillaje",
-      "subcategory": "Polvos",
-      "photo": "https://prod-mercadona.imgix.net/images/adb92af1701d7e522d7883955f9c20a9.jpg?fit=crop&h=300&w=300",
-      "price": "6.00",
-      "unit_size": 0.01,
-      "size_format": "kg",
-      "packaging": null
-    },
-    {
-      "id": "21637",
-      "name": "Polvo compacto matificante efecto seda Deliplus",
-      "category": "Maquillaje",
-      "subcategory": "Polvos",
-      "photo": "https://prod-mercadona.imgix.net/images/4608772735482522784724fc1ffe7a2d.jpg?fit=crop&h=300&w=300",
-      "price": "6.00",
-      "unit_size": 0.009,
-      "size_format": "kg",
-      "packaging": null
-    },
-    {
-      "id": "21638",
-      "name": "Polvo suelto translúcido Deliplus ácido hialurónico",
-      "category": "Maquillaje",
-      "subcategory": "Polvos",
-      "photo": "https://prod-mercadona.imgix.net/images/4414d3b170a3989903e4bb5a59373d00.jpg?fit=crop&h=300&w=300",
-      "price": "6.00",
-      "unit_size": 0.006,
-      "size_format": "kg",
-      "packaging": null
-    },
-    {
-      "id": "17555",
-      "name": "Kit esponjas de maquillaje Deliplus",
-      "category": "Maquillaje",
-      "subcategory": "Pinceles y brochas",
-      "photo": "https://prod-mercadona.imgix.net/images/ac086b44b889b0c6be1c49b3683c72aa.jpg?fit=crop&h=300&w=300",
+      "subcategory": "Sombra de ojos",
+      "photo": "https://prod-mercadona.imgix.net/images/8dae7888d76ebff152e034c25fb551c3.jpg?fit=crop&h=300&w=300",
       "price": "4.00",
-      "unit_size": 2.0,
-      "size_format": "ud",
-      "packaging": "Caja"
-    },
-    {
-      "id": "77467",
-      "name": "Sacapuntas doble Deliplus lápiz fino y grueso",
-      "category": "Maquillaje",
-      "subcategory": "Pinceles y brochas",
-      "photo": "https://prod-mercadona.imgix.net/images/ad765d74f1157f38a3109a4a4394de7b.jpg?fit=crop&h=300&w=300",
-      "price": "2.50",
-      "unit_size": 1.0,
-      "size_format": "ud",
+      "unit_size": 0.004,
+      "size_format": "kg",
       "packaging": null
     },
     {
-      "id": "21441",
-      "name": "Kit de pinceles rostro Deliplus",
-      "category": "Maquillaje",
-      "subcategory": "Pinceles y brochas",
-      "photo": "https://prod-mercadona.imgix.net/images/1fccd2f8fceaa6c4bec837ed56c8fb5a.jpg?fit=crop&h=300&w=300",
-      "price": "6.50",
-      "unit_size": 3.0,
-      "size_format": "ud",
-      "packaging": "Caja"
+      "id": "24579",
+      "name": "Postre lácteo sabor plátano açaí +Proteínas con mezcla de cereales, semillas y coco",
+      "category": "Postres y yogures",
+      "subcategory": "Yogures desnatados",
+      "photo": "https://prod-mercadona.imgix.net/images/fd3f41c113e68a96562bd824df2eb445.jpg?fit=crop&h=300&w=300",
+      "price": "1.25",
+      "unit_size": 0.175,
+      "size_format": "kg",
+      "packaging": "Tarrina"
     },
     {
-      "id": "21442",
-      "name": "Kit de pinceles ojos Deliplus",
-      "category": "Maquillaje",
-      "subcategory": "Pinceles y brochas",
-      "photo": "https://prod-mercadona.imgix.net/images/4ac2a6bbafebdd880cc51b8be8ce3a74.jpg?fit=crop&h=300&w=300",
-      "price": "5.00",
-      "unit_size": 4.0,
-      "size_format": "ud",
-      "packaging": "Caja"
+      "id": "24578",
+      "name": "Yogur con mango +Proteínas con mezcla de cereales, semillas y coco",
+      "category": "Postres y yogures",
+      "subcategory": "Yogures desnatados",
+      "photo": "https://prod-mercadona.imgix.net/images/c190bfd86b0fa3c622e539948daaef08.jpg?fit=crop&h=300&w=300",
+      "price": "1.25",
+      "unit_size": 0.175,
+      "size_format": "kg",
+      "packaging": "Tarrina"
+    },
+    {
+      "id": "20221",
+      "name": "Yogur natural edulcorado Hacendado 0% MG 0% azúcares añadidos",
+      "category": "Postres y yogures",
+      "subcategory": "Yogures desnatados",
+      "photo": "https://prod-mercadona.imgix.net/images/0894bc2be116a1d00a8b7a070a97cd62.jpg?fit=crop&h=300&w=300",
+      "price": "1.05",
+      "unit_size": 0.75,
+      "size_format": "kg",
+      "packaging": null
+    },
+    {
+      "id": "20830",
+      "name": "Postre lácteo cremoso natural edulcorado Hacendado 0% MG 0% azúcares añadidos",
+      "category": "Postres y yogures",
+      "subcategory": "Yogures desnatados",
+      "photo": "https://prod-mercadona.imgix.net/images/1fcaf49fa0503bf7a2cc364395b47e6d.jpg?fit=crop&h=300&w=300",
+      "price": "1.40",
+      "unit_size": 0.75,
+      "size_format": "kg",
+      "packaging": null
+    },
+    {
+      "id": "20996",
+      "name": "Postre lácteo con fresa +Proteínas 10 g 0% MG",
+      "category": "Postres y yogures",
+      "subcategory": "Yogures desnatados",
+      "photo": "https://prod-mercadona.imgix.net/images/07f80bc46f0ec301f417a057280bedd7.jpg?fit=crop&h=300&w=300",
+      "price": "1.50",
+      "unit_size": 0.48,
+      "size_format": "kg",
+      "packaging": null
+    },
+    {
+      "id": "20210",
+      "name": "Yogur natural Hacendado 0% MG 0% azúcares añadidos",
+      "category": "Postres y yogures",
+      "subcategory": "Yogures desnatados",
+      "photo": "https://prod-mercadona.imgix.net/images/099ff343424be9697224fa076e7b2c87.jpg?fit=crop&h=300&w=300",
+      "price": "1.05",
+      "unit_size": 0.75,
+      "size_format": "kg",
+      "packaging": null
+    },
+    {
+      "id": "21073",
+      "name": "Postre lácteo con arándanos +Proteínas 10 g 0% MG",
+      "category": "Postres y yogures",
+      "subcategory": "Yogures desnatados",
+      "photo": "https://prod-mercadona.imgix.net/images/43a9e33b7744d75707831d5318a8bd19.jpg?fit=crop&h=300&w=300",
+      "price": "1.50",
+      "unit_size": 0.48,
+      "size_format": "kg",
+      "packaging": null
+    },
+    {
+      "id": "86087",
+      "name": "Postre lácteo con fruta Hacendado 0% MG 0% azúcares añadidos",
+      "category": "Postres y yogures",
+      "subcategory": "Yogures desnatados",
+      "photo": "https://prod-mercadona.imgix.net/images/01ef76f0c2b6dbdf1c6ccf8384805fdf.jpg?fit=crop&h=300&w=300",
+      "price": "2.00",
+      "unit_size": 1.0,
+      "size_format": "kg",
+      "packaging": null
+    },
+    {
+      "id": "13951",
+      "name": "Yogur sabores Hacendado 0% MG 0% azúcares añadidos",
+      "category": "Postres y yogures",
+      "subcategory": "Yogures desnatados",
+      "photo": "https://prod-mercadona.imgix.net/images/825a1ef2590ef1090f182d3ed4e4d0be.jpg?fit=crop&h=300&w=300",
+      "price": "1.60",
+      "unit_size": 1.0,
+      "size_format": "kg",
+      "packaging": null
+    },
+    {
+      "id": "21199",
+      "name": "Yogur sabor fresa Hacendado 0% MG 0% azúcares añadidos",
+      "category": "Postres y yogures",
+      "subcategory": "Yogures desnatados",
+      "photo": "https://prod-mercadona.imgix.net/images/74f5f3ab792cf8ebb8ea07b96278808c.jpg?fit=crop&h=300&w=300",
+      "price": "0.90",
+      "unit_size": 0.5,
+      "size_format": "kg",
+      "packaging": null
+    },
+    {
+      "id": "21362",
+      "name": "Yogur sabor limón Hacendado 0% MG 0% azúcares añadidos",
+      "category": "Postres y yogures",
+      "subcategory": "Yogures desnatados",
+      "photo": "https://prod-mercadona.imgix.net/images/7156435aed6adde101c5ea71a4e59456.jpg?fit=crop&h=300&w=300",
+      "price": "0.90",
+      "unit_size": 0.5,
+      "size_format": "kg",
+      "packaging": null
+    },
+    {
+      "id": "20164",
+      "name": "Postre lácteo natural sin lactosa Hacendado 0% MG 0% azúcares añadidos",
+      "category": "Postres y yogures",
+      "subcategory": "Yogures desnatados",
+      "photo": "https://prod-mercadona.imgix.net/images/22cc58cf30c4d92a2c0c2a20406305f3.jpg?fit=crop&h=300&w=300",
+      "price": "1.35",
+      "unit_size": 0.5,
+      "size_format": "kg",
+      "packaging": null
+    },
+    {
+      "id": "21151",
+      "name": "Postre lácteo con puré mango y maracuya +Proteínas 10 g 0% MG",
+      "category": "Postres y yogures",
+      "subcategory": "Yogures desnatados",
+      "photo": "https://prod-mercadona.imgix.net/images/8624e87a5dc56269bdd124345b2ec5a5.jpg?fit=crop&h=300&w=300",
+      "price": "1.50",
+      "unit_size": 0.48,
+      "size_format": "kg",
+      "packaging": null
     }
   ],
-  "priceChangesCount": 23,
+  "priceChangesCount": 36,
   "priceChanges": [
     {
-      "id": "3132",
-      "name": "Plátano macho",
-      "oldPrice": "0.84",
-      "newPrice": "0.81"
+      "id": "19897",
+      "name": "Azúcar blanco Hacendado",
+      "oldPrice": "0.90",
+      "newPrice": "0.85"
     },
     {
-      "id": "3028",
-      "name": "Manzana Golden",
-      "oldPrice": "0.42",
+      "id": "22349",
+      "name": "Azúcar moreno de caña Hacendado",
+      "oldPrice": "1.90",
+      "newPrice": "1.80"
+    },
+    {
+      "id": "60600",
+      "name": "Cerveza tostada Turia",
+      "oldPrice": "8.28",
+      "newPrice": "10.20"
+    },
+    {
+      "id": "60980",
+      "name": "Cerveza tostada Turia",
+      "oldPrice": "0.72",
+      "newPrice": "0.87"
+    },
+    {
+      "id": "8966",
+      "name": "Helado de vainilla Hacendado",
+      "oldPrice": "2.40",
+      "newPrice": "2.05"
+    },
+    {
+      "id": "70711",
+      "name": "Tarta helada sabor nata y chocolate Hacendado",
+      "oldPrice": "2.00",
+      "newPrice": "1.80"
+    },
+    {
+      "id": "74817",
+      "name": "Cuidado hidratante Hydra energetic L'Oréal men expert anti-fatiga 24h",
+      "oldPrice": "6.95",
+      "newPrice": "8.95"
+    },
+    {
+      "id": "3819",
+      "name": "Plátano de Canarias IGP",
+      "oldPrice": "0.47",
       "newPrice": "0.44"
     },
     {
-      "id": "8177",
-      "name": "Manzana roja dulce",
-      "oldPrice": "0.38",
-      "newPrice": "0.40"
+      "id": "3021",
+      "name": "Manzana Granny Smith",
+      "oldPrice": "0.48",
+      "newPrice": "0.50"
     },
     {
       "id": "3172",
       "name": "Pera Limonera",
-      "oldPrice": "0.59",
-      "newPrice": "0.62"
-    },
-    {
-      "id": "3515",
-      "name": "Medio melón piel de sapo",
-      "oldPrice": "4.24",
-      "newPrice": "4.21"
+      "oldPrice": "0.62",
+      "newPrice": "0.59"
     },
     {
       "id": "3506",
       "name": "Melón piel de sapo",
-      "oldPrice": "6.71",
-      "newPrice": "7.08"
+      "oldPrice": "7.08",
+      "newPrice": "7.30"
     },
     {
-      "id": "3235",
-      "name": "Naranja de mesa",
-      "oldPrice": "0.60",
-      "newPrice": "0.59"
+      "id": "3210",
+      "name": "Limón",
+      "oldPrice": "0.50",
+      "newPrice": "0.53"
     },
     {
       "id": "3897",
       "name": "Lima",
-      "oldPrice": "0.38",
-      "newPrice": "0.34"
+      "oldPrice": "0.34",
+      "newPrice": "0.29"
+    },
+    {
+      "id": "3830",
+      "name": "Aguacate",
+      "oldPrice": "1.12",
+      "newPrice": "1.01"
     },
     {
       "id": "3076",
       "name": "Piña",
-      "oldPrice": "3.65",
-      "newPrice": "3.63"
+      "oldPrice": "3.63",
+      "newPrice": "3.65"
     },
     {
       "id": "3050",
       "name": "Mango",
-      "oldPrice": "1.68",
-      "newPrice": "1.65"
+      "oldPrice": "1.65",
+      "newPrice": "1.80"
     },
     {
       "id": "3026",
       "name": "Papaya",
-      "oldPrice": "2.99",
-      "newPrice": "2.89"
+      "oldPrice": "2.89",
+      "newPrice": "3.04"
     },
     {
       "id": "3915",
       "name": "Granada",
-      "oldPrice": "1.32",
-      "newPrice": "1.44"
+      "oldPrice": "1.44",
+      "newPrice": "1.56"
     },
     {
-      "id": "69066",
-      "name": "Patata",
-      "oldPrice": "0.48",
-      "newPrice": "0.46"
+      "id": "3914",
+      "name": "Kaki",
+      "oldPrice": "0.60",
+      "newPrice": "0.68"
     },
     {
-      "id": "69239",
-      "name": "Batata",
-      "oldPrice": "0.99",
-      "newPrice": "0.97"
+      "id": "3928",
+      "name": "Kakis",
+      "oldPrice": "2.15",
+      "newPrice": "2.50"
     },
     {
       "id": "69173",
       "name": "Yuca",
-      "oldPrice": "2.08",
-      "newPrice": "2.21"
+      "oldPrice": "2.21",
+      "newPrice": "2.48"
     },
     {
       "id": "69487",
       "name": "Rama de Tomates",
-      "oldPrice": "1.72",
-      "newPrice": "1.74"
+      "oldPrice": "1.74",
+      "newPrice": "1.87"
     },
     {
       "id": "69444",
       "name": "Tomate rosa",
-      "oldPrice": "1.46",
-      "newPrice": "1.70"
+      "oldPrice": "1.70",
+      "newPrice": "1.56"
     },
     {
-      "id": "69338",
-      "name": "Calabacín verde",
-      "oldPrice": "0.76",
-      "newPrice": "0.78"
+      "id": "69310",
+      "name": "Pimiento rojo",
+      "oldPrice": "0.99",
+      "newPrice": "1.02"
+    },
+    {
+      "id": "69320",
+      "name": "Pimiento verde freír",
+      "oldPrice": "0.25",
+      "newPrice": "0.28"
     },
     {
       "id": "69339",
       "name": "Calabacín blanco",
-      "oldPrice": "0.84",
-      "newPrice": "0.81"
+      "oldPrice": "0.81",
+      "newPrice": "0.84"
     },
     {
       "id": "69220",
       "name": "Coliflor",
-      "oldPrice": "2.23",
-      "newPrice": "2.32"
+      "oldPrice": "2.32",
+      "newPrice": "2.42"
     },
     {
       "id": "69251",
       "name": "Col lombarda",
-      "oldPrice": "2.10",
-      "newPrice": "2.12"
+      "oldPrice": "2.12",
+      "newPrice": "2.06"
     },
     {
       "id": "69580",
       "name": "Brócoli",
-      "oldPrice": "1.27",
-      "newPrice": "1.24"
+      "oldPrice": "1.24",
+      "newPrice": "1.27"
     },
     {
-      "id": "69347",
-      "name": "Berenjena rayada",
-      "oldPrice": "0.83",
-      "newPrice": "0.85"
+      "id": "69326",
+      "name": "Berenjena",
+      "oldPrice": "0.57",
+      "newPrice": "0.60"
     }
   ]
 }
