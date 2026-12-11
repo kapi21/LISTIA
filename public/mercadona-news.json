@@ -1,289 +1,520 @@
 {
-  "lastSync": "2026-12-10T19:19:44.107208",
-  "totalProducts": 4111,
-  "newProductsCount": 9,
+  "lastSync": "2026-12-11T20:32:53.492971",
+  "totalProducts": 4428,
+  "newProductsCount": 356,
   "newProducts": [
     {
-      "id": "18792",
-      "name": "Cheesecake con turrón muy cremoso Hacendado congelado",
-      "category": "Congelados",
-      "subcategory": "Tartas",
-      "photo": "https://prod-mercadona.imgix.net/images/21ef04dfce14833379ed7af5e30496df.jpg?fit=crop&h=300&w=300",
-      "price": "5.70",
-      "unit_size": 0.35,
+      "id": "19021",
+      "name": "Aceitunas verdes de sosa Guerra enteras aderezadas",
+      "category": "Aperitivos",
+      "subcategory": "Aceitunas verdes",
+      "photo": "https://prod-mercadona.imgix.net/images/14317835f7649db7cf71d7dde1a6aff7.jpg?fit=crop&h=300&w=300",
+      "price": "3.90",
+      "unit_size": 0.76,
       "size_format": "kg",
-      "packaging": "Tarrina"
-    },
-    {
-      "id": "18911",
-      "name": "Bálsamo facial limpiador Facial Clean desmaquilla y limpia poros",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Limpieza de cara",
-      "photo": "https://prod-mercadona.imgix.net/images/e46ab1422026b15d5d77a2758d07435c.jpg?fit=crop&h=300&w=300",
-      "price": "4.50",
-      "unit_size": 0.05,
-      "size_format": "kg",
-      "packaging": "Bote"
-    },
-    {
-      "id": "50170",
-      "name": "Crema facial revitaliza y reestructura Sisbela Reafirm con ácido ribonucleico RNA, ácido desoxirribonucleico DNA y silicio",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Crema de cara",
-      "photo": "https://prod-mercadona.imgix.net/images/79f5bb087b88910be59da03691454e9c.jpg?fit=crop&h=300&w=300",
-      "price": "5.00",
-      "unit_size": 0.05,
-      "size_format": "l",
       "packaging": "Tarro"
     },
     {
-      "id": "69446",
-      "name": "Tomates Anhel",
-      "category": "Fruta y verdura",
-      "subcategory": "Tomate",
-      "photo": "https://prod-mercadona.imgix.net/images/626ba7141f74a36e97aac6f5bf034623.jpg?fit=crop&h=300&w=300",
-      "price": "2.52",
+      "id": "14474",
+      "name": "Pepinillos agridulces Hacendado",
+      "category": "Aperitivos",
+      "subcategory": "Pepinillos y otros encurtidos",
+      "photo": "https://prod-mercadona.imgix.net/images/e1db86b80a746f1f0d91b3e09cb54c49.jpg?fit=crop&h=300&w=300",
+      "price": "1.70",
+      "unit_size": 0.4,
+      "size_format": "kg",
+      "packaging": "Tarro"
+    },
+    {
+      "id": "17702",
+      "name": "Barritas de chocolate con leche Hacendado rellenas de leche",
+      "category": "Azúcar, caramelos y chocolate",
+      "subcategory": "Chocolatinas",
+      "photo": "https://prod-mercadona.imgix.net/images/80ed20278bfdf737f42b6c581d92bc8a.jpg?fit=crop&h=300&w=300",
+      "price": "2.20",
+      "unit_size": 0.2,
+      "size_format": "kg",
+      "packaging": "Paquete"
+    },
+    {
+      "id": "17953",
+      "name": "Bebida cider con gas Ladrón de manzanas",
+      "category": "Bodega",
+      "subcategory": "Combinado de cerveza",
+      "photo": "https://prod-mercadona.imgix.net/images/9bfd589f2a6af951a4aee8a9a4566e92.jpg?fit=crop&h=300&w=300",
+      "price": "0.99",
+      "unit_size": 0.25,
+      "size_format": "l",
+      "packaging": "Botellín"
+    },
+    {
+      "id": "86786",
+      "name": "Pechuga de pavo reducido en sal Hacendado finas lonchas",
+      "category": "Charcutería y quesos",
+      "subcategory": "Pavo y otros",
+      "photo": "https://prod-mercadona.imgix.net/images/0743c4f754d2155a541a9363a5bf373c.jpg?fit=crop&h=300&w=300",
+      "price": "3.95",
       "unit_size": 0.4,
       "size_format": "kg",
       "packaging": null
     },
     {
-      "id": "17476",
-      "name": "Perfilador de ojos Eyeliner Multicromático Long Lasting Deliplus 02 verde",
-      "category": "Maquillaje",
-      "subcategory": "Perfilador de ojos",
-      "photo": "https://prod-mercadona.imgix.net/images/b0eb7a83003788f3f579776d5cf6fc5e.jpg?fit=crop&h=300&w=300",
-      "price": "4.00",
-      "unit_size": 1.0,
-      "size_format": "ud",
-      "packaging": null
-    },
-    {
-      "id": "18492",
-      "name": "Perfilador de ojos Eyeliner Multicromático Long Lasting Deliplus 03 rojo",
-      "category": "Maquillaje",
-      "subcategory": "Perfilador de ojos",
-      "photo": "https://prod-mercadona.imgix.net/images/d99ec74a26999d413e5ec119b0ebfa01.jpg?fit=crop&h=300&w=300",
-      "price": "4.00",
-      "unit_size": 1.0,
-      "size_format": "ud",
-      "packaging": null
-    },
-    {
-      "id": "18493",
-      "name": "Perfilador de ojos Eyeliner Multicromático Long Lasting Deliplus 04 azul",
-      "category": "Maquillaje",
-      "subcategory": "Perfilador de ojos",
-      "photo": "https://prod-mercadona.imgix.net/images/f170081618df6ee4b38a64793adcaf86.jpg?fit=crop&h=300&w=300",
-      "price": "4.00",
-      "unit_size": 1.0,
-      "size_format": "ud",
-      "packaging": null
-    },
-    {
-      "id": "67722",
-      "name": "Perfilador de cejas micro Deliplus 02 oscuro",
-      "category": "Maquillaje",
-      "subcategory": "Cejas",
-      "photo": "https://prod-mercadona.imgix.net/images/af08ad008dac77fe571d7901bd9253a9.jpg?fit=crop&h=300&w=300",
-      "price": "3.50",
-      "unit_size": 1.0,
-      "size_format": "ud",
-      "packaging": null
-    },
-    {
-      "id": "18905",
-      "name": "Manitas de cerdo guisadas en salsa Hacendado",
-      "category": "Pizzas y platos preparados",
-      "subcategory": "Carne",
-      "photo": "https://prod-mercadona.imgix.net/images/0bd9091e47f138722bfefd3a2628a268.jpg?fit=crop&h=300&w=300",
-      "price": "4.00",
-      "unit_size": 0.37,
+      "id": "60243",
+      "name": "Pechuga de pavo reducido en sal Hacendado finas lonchas",
+      "category": "Charcutería y quesos",
+      "subcategory": "Pavo y otros",
+      "photo": "https://prod-mercadona.imgix.net/images/49d21ca3fcddbcc679eb677e61337d1b.jpg?fit=crop&h=300&w=300",
+      "price": "2.50",
+      "unit_size": 0.225,
       "size_format": "kg",
-      "packaging": "Caja"
+      "packaging": "Paquete"
+    },
+    {
+      "id": "67972",
+      "name": "Pechuga de pavo Hacendado finas lonchas",
+      "category": "Charcutería y quesos",
+      "subcategory": "Pavo y otros",
+      "photo": "https://prod-mercadona.imgix.net/images/2458f24e9a065c2a16a09cae37257260.jpg?fit=crop&h=300&w=300",
+      "price": "3.95",
+      "unit_size": 0.4,
+      "size_format": "kg",
+      "packaging": "Pack-2"
+    },
+    {
+      "id": "17775",
+      "name": "Pechuga de pavo Hacendado finas lonchas",
+      "category": "Charcutería y quesos",
+      "subcategory": "Pavo y otros",
+      "photo": "https://prod-mercadona.imgix.net/images/95fd68946c67b47e452b5b3537ec89c5.jpg?fit=crop&h=300&w=300",
+      "price": "2.30",
+      "unit_size": 0.225,
+      "size_format": "kg",
+      "packaging": "Paquete"
+    },
+    {
+      "id": "59159",
+      "name": "Salchichón de pavo extra Hacendado lonchas",
+      "category": "Charcutería y quesos",
+      "subcategory": "Pavo y otros",
+      "photo": "https://prod-mercadona.imgix.net/images/e52cc37d238bef484922733955772aab.jpg?fit=crop&h=300&w=300",
+      "price": "2.80",
+      "unit_size": 0.15,
+      "size_format": "kg",
+      "packaging": "Pack-4"
+    },
+    {
+      "id": "59165",
+      "name": "Longaniza de pavo extra Hacendado lonchas",
+      "category": "Charcutería y quesos",
+      "subcategory": "Pavo y otros",
+      "photo": "https://prod-mercadona.imgix.net/images/869824136a75badac404e2ec0522ce0b.jpeg?fit=crop&h=300&w=300",
+      "price": "2.80",
+      "unit_size": 0.125,
+      "size_format": "kg",
+      "packaging": "Pack-4"
+    },
+    {
+      "id": "56652",
+      "name": "Tiras de pechuga pollo 99% al horno Hacendado",
+      "category": "Charcutería y quesos",
+      "subcategory": "Pavo y otros",
+      "photo": "https://prod-mercadona.imgix.net/images/240cba8f38adc6d9eafc1d003b191b13.jpg?fit=crop&h=300&w=300",
+      "price": "2.25",
+      "unit_size": 0.14,
+      "size_format": "kg",
+      "packaging": "Paquete"
+    },
+    {
+      "id": "56619",
+      "name": "Jamón de pavo Hacendado finas lonchas",
+      "category": "Charcutería y quesos",
+      "subcategory": "Pavo y otros",
+      "photo": "https://prod-mercadona.imgix.net/images/b7691fb2718bc66ad695bb0454823efe.jpg?fit=crop&h=300&w=300",
+      "price": "1.90",
+      "unit_size": 0.225,
+      "size_format": "kg",
+      "packaging": "Paquete"
+    },
+    {
+      "id": "56661",
+      "name": "Tiras de pechuga de pollo 99% Hacendado",
+      "category": "Charcutería y quesos",
+      "subcategory": "Pavo y otros",
+      "photo": "https://prod-mercadona.imgix.net/images/d14a184efcd64af70c57ea510d8e88b2.jpg?fit=crop&h=300&w=300",
+      "price": "2.25",
+      "unit_size": 0.14,
+      "size_format": "kg",
+      "packaging": "Paquete"
+    },
+    {
+      "id": "53140",
+      "name": "Pechuga de pavo al horno de leña Campofrío lonchas",
+      "category": "Charcutería y quesos",
+      "subcategory": "Pavo y otros",
+      "photo": "https://prod-mercadona.imgix.net/images/4d0aeb86816023033231a708eeb0f7cb.jpg?fit=crop&h=300&w=300",
+      "price": "1.85",
+      "unit_size": 0.125,
+      "size_format": "kg",
+      "packaging": "Paquete"
+    },
+    {
+      "id": "5710",
+      "name": "Pechuga de pavo 92% Hacendado lonchas",
+      "category": "Charcutería y quesos",
+      "subcategory": "Pavo y otros",
+      "photo": "https://prod-mercadona.imgix.net/images/84d531a5c228105c5f64d35feba6d5e3.jpg?fit=crop&h=300&w=300",
+      "price": "2.85",
+      "unit_size": 0.2,
+      "size_format": "kg",
+      "packaging": "Paquete"
+    },
+    {
+      "id": "59283",
+      "name": "Pechuga de pavo Noel lonchas muy finas",
+      "category": "Charcutería y quesos",
+      "subcategory": "Pavo y otros",
+      "photo": "https://prod-mercadona.imgix.net/images/918213955ad9fe95742e4abe7665f787.jpg?fit=crop&h=300&w=300",
+      "price": "2.45",
+      "unit_size": 0.2,
+      "size_format": "kg",
+      "packaging": "Paquete"
+    },
+    {
+      "id": "56084",
+      "name": "Pollo 97% relleno La Carloteña asado al horno lonchas",
+      "category": "Charcutería y quesos",
+      "subcategory": "Pavo y otros",
+      "photo": "https://prod-mercadona.imgix.net/images/c0a4ea8f1fe98e43e957b317ac9c3d07.jpg?fit=crop&h=300&w=300",
+      "price": "2.30",
+      "unit_size": 0.15,
+      "size_format": "kg",
+      "packaging": "Paquete"
+    },
+    {
+      "id": "59218",
+      "name": "Jamón de pavo Hacendado",
+      "category": "Charcutería y quesos",
+      "subcategory": "Pavo y otros",
+      "photo": "https://prod-mercadona.imgix.net/images/0a4b8f824e5ea4032abcee4e75a9092a.jpg?fit=crop&h=300&w=300",
+      "price": "2.85",
+      "unit_size": 0.5,
+      "size_format": "kg",
+      "packaging": "Pieza"
+    },
+    {
+      "id": "16280",
+      "name": "Longaniza de pavo Imperial extra Hacendado",
+      "category": "Charcutería y quesos",
+      "subcategory": "Pavo y otros",
+      "photo": "https://prod-mercadona.imgix.net/images/1311620a4e617efb60e22ada82e19d37.jpg?fit=crop&h=300&w=300",
+      "price": "3.95",
+      "unit_size": 0.21,
+      "size_format": "kg",
+      "packaging": "Pieza"
+    },
+    {
+      "id": "59364",
+      "name": "Cabeza de cerdo Hacendado finas lonchas",
+      "category": "Charcutería y quesos",
+      "subcategory": "Pavo y otros",
+      "photo": "https://prod-mercadona.imgix.net/images/e128adf79f4d6fcdb2f27c70e9a09564.jpg?fit=crop&h=300&w=300",
+      "price": "1.70",
+      "unit_size": 0.15,
+      "size_format": "kg",
+      "packaging": "Paquete"
+    },
+    {
+      "id": "22332",
+      "name": "Pechuguita de pollo 99% La Carloteña asada al horno lonchas",
+      "category": "Charcutería y quesos",
+      "subcategory": "Pavo y otros",
+      "photo": "https://prod-mercadona.imgix.net/images/1e13c330e4bce89f5a37d8e709c976a0.jpg?fit=crop&h=300&w=300",
+      "price": "2.50",
+      "unit_size": 0.125,
+      "size_format": "kg",
+      "packaging": "Paquete"
+    },
+    {
+      "id": "22430",
+      "name": "Maxi pavo Hacendado finas lonchas",
+      "category": "Charcutería y quesos",
+      "subcategory": "Pavo y otros",
+      "photo": "https://prod-mercadona.imgix.net/images/18d308abcd2a05dcec6ee3cc012d6e86.jpg?fit=crop&h=300&w=300",
+      "price": "2.95",
+      "unit_size": 0.4,
+      "size_format": "kg",
+      "packaging": "Paquete"
+    },
+    {
+      "id": "11507",
+      "name": "Lomo cerdo 96% asado al horno La Carloteña con finas hierbas lonchas",
+      "category": "Charcutería y quesos",
+      "subcategory": "Pavo y otros",
+      "photo": "https://prod-mercadona.imgix.net/images/1ad85ae3023b7f755f0e9dfbc5d03fdb.jpg?fit=crop&h=300&w=300",
+      "price": "2.50",
+      "unit_size": 0.125,
+      "size_format": "kg",
+      "packaging": "Paquete"
+    },
+    {
+      "id": "14269",
+      "name": "Muslito de pollo 97% La Carloteña asado al horno lonchas",
+      "category": "Charcutería y quesos",
+      "subcategory": "Pavo y otros",
+      "photo": "https://prod-mercadona.imgix.net/images/325deb597c90a810813ddd63281b3fd2.jpg?fit=crop&h=300&w=300",
+      "price": "2.25",
+      "unit_size": 0.15,
+      "size_format": "kg",
+      "packaging": "Paquete"
+    },
+    {
+      "id": "19994",
+      "name": "Mini muslo de pollo 98% La Carloteña asado al horno",
+      "category": "Charcutería y quesos",
+      "subcategory": "Pavo y otros",
+      "photo": "https://prod-mercadona.imgix.net/images/e2a6d6dba6857a89c385178a661edb50.jpg?fit=crop&h=300&w=300",
+      "price": "3.25",
+      "unit_size": 0.3,
+      "size_format": "kg",
+      "packaging": "Paquete"
+    },
+    {
+      "id": "20154",
+      "name": "Sticks longaniza de pavo extra Hacendado",
+      "category": "Charcutería y quesos",
+      "subcategory": "Pavo y otros",
+      "photo": "https://prod-mercadona.imgix.net/images/e13bb3bf68aca478c91d9acbc9fe530c.jpg?fit=crop&h=300&w=300",
+      "price": "1.50",
+      "unit_size": 0.05,
+      "size_format": "kg",
+      "packaging": "Paquete"
+    },
+    {
+      "id": "21646",
+      "name": "Pechuga pavo cocida extrafino Hacendado lonchas",
+      "category": "Charcutería y quesos",
+      "subcategory": "Pavo y otros",
+      "photo": "https://prod-mercadona.imgix.net/images/19ac430f307d92c7d356cb8a413d1839.jpg?fit=crop&h=300&w=300",
+      "price": "2.75",
+      "unit_size": 0.15,
+      "size_format": "kg",
+      "packaging": "Paquete"
+    },
+    {
+      "id": "21601",
+      "name": "Lomo de cerdo cocido Hacendado finas lonchas",
+      "category": "Charcutería y quesos",
+      "subcategory": "Pavo y otros",
+      "photo": "https://prod-mercadona.imgix.net/images/85ce20b343d8ac0c237deae1ccf256c2.jpg?fit=crop&h=300&w=300",
+      "price": "2.95",
+      "unit_size": 0.45,
+      "size_format": "kg",
+      "packaging": null
+    },
+    {
+      "id": "17762",
+      "name": "Tiras de lomo 99% Hacendado asado",
+      "category": "Charcutería y quesos",
+      "subcategory": "Pavo y otros",
+      "photo": "https://prod-mercadona.imgix.net/images/f4c5ba39d09701f1ac969a50f8de6698.jpg?fit=crop&h=300&w=300",
+      "price": "2.00",
+      "unit_size": 0.14,
+      "size_format": "kg",
+      "packaging": "Paquete"
+    },
+    {
+      "id": "18106",
+      "name": "Pechuga de pollo braseada Hacendado lonchas",
+      "category": "Charcutería y quesos",
+      "subcategory": "Pavo y otros",
+      "photo": "https://prod-mercadona.imgix.net/images/857e317f4da4d99288d787a428f564be.jpg?fit=crop&h=300&w=300",
+      "price": "2.30",
+      "unit_size": 0.225,
+      "size_format": "kg",
+      "packaging": "Paquete"
     }
   ],
-  "priceChangesCount": 35,
+  "priceChangesCount": 37,
   "priceChanges": [
     {
-      "id": "51197",
-      "name": "Queso feta mezcla Hacendado en dados",
-      "oldPrice": "2.40",
-      "newPrice": "2.50"
+      "id": "27761",
+      "name": "Refresco limón Schweppes original",
+      "oldPrice": "7.76",
+      "newPrice": "5.20"
     },
     {
-      "id": "20930",
-      "name": "Gel de baño Frutal Deliplus piel normal",
-      "oldPrice": "1.20",
-      "newPrice": "1.30"
+      "id": "86117",
+      "name": "Tónica original Schweppes",
+      "oldPrice": "6.30",
+      "newPrice": "5.52"
     },
     {
-      "id": "18284",
-      "name": "Jabón de manos Vanilla Noir Deliplus",
-      "oldPrice": "2.50",
-      "newPrice": "1.90"
+      "id": "86118",
+      "name": "Tónica original Schweppes",
+      "oldPrice": "1.10",
+      "newPrice": "0.99"
     },
     {
-      "id": "46699",
-      "name": "Jabón de manos dermoprotector Deliplus",
-      "oldPrice": "0.80",
-      "newPrice": "0.90"
+      "id": "6305",
+      "name": "Pajaritas vegetales Hacendado",
+      "oldPrice": "1.00",
+      "newPrice": "1.10"
     },
     {
-      "id": "3824",
-      "name": "Banana",
-      "oldPrice": "0.26",
-      "newPrice": "0.19"
+      "id": "6371",
+      "name": "Pasta trottole vegetales Hacendado",
+      "oldPrice": "1.15",
+      "newPrice": "1.25"
     },
     {
-      "id": "3132",
-      "name": "Plátano macho",
-      "oldPrice": "0.81",
-      "newPrice": "0.84"
+      "id": "17640",
+      "name": "Pasta fusilloni vegetal Hacendado",
+      "oldPrice": "1.15",
+      "newPrice": "1.25"
     },
     {
-      "id": "3028",
-      "name": "Manzana Golden",
-      "oldPrice": "0.44",
-      "newPrice": "0.42"
+      "id": "12157",
+      "name": "Bombones Ferrero Rocher",
+      "oldPrice": "6.95",
+      "newPrice": "6.35"
     },
     {
       "id": "3119",
       "name": "Pera Conferencia",
-      "oldPrice": "0.42",
-      "newPrice": "0.45"
+      "oldPrice": "0.45",
+      "newPrice": "0.42"
     },
     {
-      "id": "3021",
-      "name": "Manzana Granny Smith",
-      "oldPrice": "0.50",
-      "newPrice": "0.53"
+      "id": "8177",
+      "name": "Manzana roja dulce",
+      "oldPrice": "0.40",
+      "newPrice": "0.42"
     },
     {
       "id": "3172",
       "name": "Pera Limonera",
-      "oldPrice": "0.59",
-      "newPrice": "0.53"
-    },
-    {
-      "id": "8175",
-      "name": "Manzana roja acidulce",
-      "oldPrice": "0.60",
-      "newPrice": "0.65"
-    },
-    {
-      "id": "3515",
-      "name": "Medio melón piel de sapo",
-      "oldPrice": "4.21",
-      "newPrice": "4.26"
-    },
-    {
-      "id": "3506",
-      "name": "Melón piel de sapo",
-      "oldPrice": "7.30",
-      "newPrice": "7.68"
-    },
-    {
-      "id": "3050",
-      "name": "Mango",
-      "oldPrice": "1.80",
-      "newPrice": "1.86"
-    },
-    {
-      "id": "69239",
-      "name": "Batata",
-      "oldPrice": "0.97",
-      "newPrice": "0.99"
-    },
-    {
-      "id": "69173",
-      "name": "Yuca",
-      "oldPrice": "2.48",
-      "newPrice": "2.51"
-    },
-    {
-      "id": "69937",
-      "name": "Tomate ensalada",
       "oldPrice": "0.53",
       "newPrice": "0.50"
     },
     {
-      "id": "69968",
-      "name": "Tomate canario",
-      "oldPrice": "0.37",
-      "newPrice": "0.35"
+      "id": "3515",
+      "name": "Medio melón piel de sapo",
+      "oldPrice": "4.26",
+      "newPrice": "3.88"
     },
     {
-      "id": "69912",
-      "name": "Tomate pera",
-      "oldPrice": "0.26",
-      "newPrice": "0.28"
+      "id": "3506",
+      "name": "Melón piel de sapo",
+      "oldPrice": "7.68",
+      "newPrice": "6.94"
+    },
+    {
+      "id": "3830",
+      "name": "Aguacate",
+      "oldPrice": "1.01",
+      "newPrice": "0.95"
+    },
+    {
+      "id": "3076",
+      "name": "Piña",
+      "oldPrice": "3.65",
+      "newPrice": "3.67"
+    },
+    {
+      "id": "3050",
+      "name": "Mango",
+      "oldPrice": "1.86",
+      "newPrice": "1.92"
+    },
+    {
+      "id": "3026",
+      "name": "Papaya",
+      "oldPrice": "3.04",
+      "newPrice": "3.14"
+    },
+    {
+      "id": "5501",
+      "name": "Arándanos",
+      "oldPrice": "3.35",
+      "newPrice": "3.20"
+    },
+    {
+      "id": "3915",
+      "name": "Granada",
+      "oldPrice": "1.56",
+      "newPrice": "1.53"
+    },
+    {
+      "id": "3914",
+      "name": "Kaki",
+      "oldPrice": "0.68",
+      "newPrice": "0.63"
+    },
+    {
+      "id": "69173",
+      "name": "Yuca",
+      "oldPrice": "2.51",
+      "newPrice": "2.54"
+    },
+    {
+      "id": "69444",
+      "name": "Tomate rosa",
+      "oldPrice": "1.56",
+      "newPrice": "1.67"
+    },
+    {
+      "id": "69310",
+      "name": "Pimiento rojo",
+      "oldPrice": "1.02",
+      "newPrice": "0.99"
     },
     {
       "id": "69338",
       "name": "Calabacín verde",
-      "oldPrice": "0.78",
-      "newPrice": "0.76"
-    },
-    {
-      "id": "69339",
-      "name": "Calabacín blanco",
-      "oldPrice": "0.84",
-      "newPrice": "0.81"
-    },
-    {
-      "id": "69220",
-      "name": "Coliflor",
-      "oldPrice": "2.42",
-      "newPrice": "2.56"
+      "oldPrice": "0.76",
+      "newPrice": "0.74"
     },
     {
       "id": "69251",
       "name": "Col lombarda",
-      "oldPrice": "2.06",
-      "newPrice": "2.04"
+      "oldPrice": "2.04",
+      "newPrice": "2.08"
     },
     {
       "id": "69580",
       "name": "Brócoli",
-      "oldPrice": "1.27",
-      "newPrice": "1.24"
+      "oldPrice": "1.24",
+      "newPrice": "1.22"
     },
     {
       "id": "69347",
       "name": "Berenjena rayada",
-      "oldPrice": "0.95",
-      "newPrice": "0.90"
-    },
-    {
-      "id": "69623",
-      "name": "Alcachofa",
-      "oldPrice": "0.97",
-      "newPrice": "1.02"
-    },
-    {
-      "id": "69656",
-      "name": "Espárragos verdes finos",
-      "oldPrice": "4.00",
-      "newPrice": "4.55"
+      "oldPrice": "0.90",
+      "newPrice": "0.93"
     },
     {
       "id": "69038",
       "name": "Nabicol",
-      "oldPrice": "0.96",
-      "newPrice": "0.90"
+      "oldPrice": "0.90",
+      "newPrice": "0.87"
     },
     {
-      "id": "42371",
-      "name": "Limpiamáquinas lavavajillas Finish líquido",
-      "oldPrice": "3.75",
-      "newPrice": "2.95"
+      "id": "87929",
+      "name": "Boquerón limpio sin cabeza",
+      "oldPrice": "3.90",
+      "newPrice": "3.00"
     },
     {
-      "id": "70008",
-      "name": "Esponja de calzado incoloro brillo y protección Yak",
-      "oldPrice": "1.75",
-      "newPrice": "1.95"
+      "id": "87930",
+      "name": "Boquerón limpio sin espina",
+      "oldPrice": "4.40",
+      "newPrice": "3.60"
+    },
+    {
+      "id": "26981",
+      "name": "Boquerón sin limpiar",
+      "oldPrice": "3.38",
+      "newPrice": "2.63"
     }
   ]
 }
