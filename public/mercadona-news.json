@@ -1,520 +1,172 @@
 {
-  "lastSync": "2026-12-16T00:04:45.715261",
-  "totalProducts": 4452,
-  "newProductsCount": 78,
+  "lastSync": "2026-12-16T15:08:58.841078",
+  "totalProducts": 3661,
+  "newProductsCount": 6,
   "newProducts": [
     {
-      "id": "18906",
-      "name": "Patatas fritas onduladas sabor setas y trufa Hacendado",
+      "id": "14727",
+      "name": "Aceite de oliva virgen extra Hacendado",
+      "category": "Aceite, especias y salsas",
+      "subcategory": "Aceite de oliva",
+      "photo": "https://prod-mercadona.imgix.net/images/d105eae1cdad8c7e60beda10566a5381.jpg?fit=crop&h=300&w=300",
+      "price": "17.00",
+      "unit_size": 5.0,
+      "size_format": "l",
+      "packaging": "Garrafa"
+    },
+    {
+      "id": "18904",
+      "name": "Snack de lentejas horneado Lentils sabor queso feta y oliva negra Hacendado",
       "category": "Aperitivos",
-      "subcategory": "Patatas fritas",
-      "photo": "https://prod-mercadona.imgix.net/images/6f1c8d6c1c5e77e45f1b941db60276c7.jpg?fit=crop&h=300&w=300",
-      "price": "1.25",
-      "unit_size": 0.15,
+      "subcategory": "Snacks",
+      "photo": "https://prod-mercadona.imgix.net/images/73d3bc57a685b1c3607c1ae6931121dc.jpg?fit=crop&h=300&w=300",
+      "price": "1.35",
+      "unit_size": 0.1,
       "size_format": "kg",
       "packaging": "Paquete"
     },
     {
-      "id": "14394",
-      "name": "Frizzante blanco sabor melón Piccolo Giovanni",
-      "category": "Bodega",
-      "subcategory": "Vino lambrusco y espumoso",
-      "photo": "https://prod-mercadona.imgix.net/images/8b4decfbffad3876c3f6110ce4a58cec.jpg?fit=crop&h=300&w=300",
-      "price": "2.00",
-      "unit_size": 0.75,
-      "size_format": "l",
-      "packaging": "Botella"
-    },
-    {
-      "id": "50022",
-      "name": "Queso tierno tronchón mezcla Hacendado",
-      "category": "Charcutería y quesos",
-      "subcategory": "Queso tierno",
-      "photo": "https://prod-mercadona.imgix.net/images/90fc06a0502b90b4217cc7d751368773.jpg?fit=crop&h=300&w=300",
-      "price": "13.80",
-      "unit_size": 1.2,
-      "size_format": "kg",
-      "packaging": "Pieza"
-    },
-    {
-      "id": "24704",
-      "name": "Alistado mediano Hacendado congelado",
-      "category": "Congelados",
-      "subcategory": "Marisco",
-      "photo": "https://prod-mercadona.imgix.net/images/d0bac15f18ff7bea18e695590f4f6bbf.jpg?fit=crop&h=300&w=300",
-      "price": "36.00",
-      "unit_size": 1.0,
-      "size_format": "kg",
-      "packaging": "Caja"
-    },
-    {
-      "id": "60389",
-      "name": "Alistado grande Hacendado congelado",
-      "category": "Congelados",
-      "subcategory": "Marisco",
-      "photo": "https://prod-mercadona.imgix.net/images/84b5afe59c4c9510ddd64983e9cdf476.jpg?fit=crop&h=300&w=300",
-      "price": "29.50",
-      "unit_size": 0.5,
-      "size_format": "kg",
-      "packaging": "Caja"
-    },
-    {
-      "id": "7325",
-      "name": "Caldo de pescado Hacendado",
-      "category": "Conservas, caldos y cremas",
-      "subcategory": "Caldo líquido",
-      "photo": "https://prod-mercadona.imgix.net/images/449bcde120352282518671422bce0c82.jpg?fit=crop&h=300&w=300",
-      "price": "0.95",
-      "unit_size": 1.0,
-      "size_format": "l",
-      "packaging": "Brik"
-    },
-    {
-      "id": "43025",
-      "name": "Limpiador Antical Bosque Verde",
-      "category": "Limpieza y hogar",
-      "subcategory": "Limpieza baño y WC",
-      "photo": "https://prod-mercadona.imgix.net/images/f1ba013ab716d422f261ef7c9982ffbf.jpg?fit=crop&h=300&w=300",
-      "price": "1.70",
-      "unit_size": 0.75,
-      "size_format": "l",
-      "packaging": "Botella"
-    },
-    {
-      "id": "17938",
-      "name": "Set de rostro Felin Deliplus",
+      "id": "18283",
+      "name": "Brillo de labios Volumizer gloss Deliplus 08 rosa perlado con ácido hialurónico",
       "category": "Maquillaje",
-      "subcategory": "Colorete",
-      "photo": "https://prod-mercadona.imgix.net/images/c8d0980e3a224eadc76b1c308fe2d696.jpg?fit=crop&h=300&w=300",
-      "price": "7.50",
+      "subcategory": "Pintalabios cremoso y brillos",
+      "photo": "https://prod-mercadona.imgix.net/images/09c0d917e7455699ae78c475ec4abdd1.jpg?fit=crop&h=300&w=300",
+      "price": "5.00",
+      "unit_size": 0.004,
+      "size_format": "l",
+      "packaging": null
+    },
+    {
+      "id": "18267",
+      "name": "Pintalabios Mate Deliplus 103 caramelo",
+      "category": "Maquillaje",
+      "subcategory": "Pintalabios mate",
+      "photo": "https://prod-mercadona.imgix.net/images/8d39d81e52f6e315621661b82a3b010b.jpg?fit=crop&h=300&w=300",
+      "price": "4.50",
       "unit_size": 1.0,
       "size_format": "ud",
-      "packaging": "Caja"
+      "packaging": null
     },
     {
-      "id": "18496",
-      "name": "Set de ojos Smokey Deliplus",
-      "category": "Maquillaje",
-      "subcategory": "Máscara de pestañas",
-      "photo": "https://prod-mercadona.imgix.net/images/2f9ba7fcb396014c23fa4526f3ae354d.jpg?fit=crop&h=300&w=300",
-      "price": "7.00",
-      "unit_size": 1.0,
-      "size_format": "ud",
-      "packaging": "Caja"
-    },
-    {
-      "id": "8956",
-      "name": "Paté de carne perro junior Delikuit",
-      "category": "Mascotas",
-      "subcategory": "Alimentación húmeda",
-      "photo": "https://prod-mercadona.imgix.net/images/1c5d86e676019e5393757b1baac0a212.jpg?fit=crop&h=300&w=300",
-      "price": "2.25",
-      "unit_size": 0.4,
-      "size_format": "kg",
-      "packaging": "Paquete"
-    },
-    {
-      "id": "52059",
-      "name": "Paté de ternera, hígado y verduras perro adulto Delikuit",
-      "category": "Mascotas",
-      "subcategory": "Alimentación húmeda",
-      "photo": "https://prod-mercadona.imgix.net/images/2c91977ea1987d39821d9db39016ddb0.jpg?fit=crop&h=300&w=300",
-      "price": "0.95",
-      "unit_size": 0.3,
-      "size_format": "kg",
-      "packaging": "Tarrina"
-    },
-    {
-      "id": "52096",
-      "name": "Salchicha con pollo y arroz perro adulto Delikuit",
-      "category": "Mascotas",
-      "subcategory": "Alimentación húmeda",
-      "photo": "https://prod-mercadona.imgix.net/images/c140c290c05a01ec329e846fdaf87369.jpg?fit=crop&h=300&w=300",
-      "price": "1.80",
-      "unit_size": 1.0,
+      "id": "85713",
+      "name": "Hojaldrada La Muralla",
+      "category": "Panadería y pastelería",
+      "subcategory": "Polvorones y mazapanes",
+      "photo": "https://prod-mercadona.imgix.net/images/b56b84af7979e1fcbfa21fb6b2ac6609.jpg?fit=crop&h=300&w=300",
+      "price": "0.18",
+      "unit_size": 0.032,
       "size_format": "kg",
       "packaging": null
     },
     {
-      "id": "8955",
-      "name": "Paté de ternera y cordero perro adulto Delikuit",
-      "category": "Mascotas",
-      "subcategory": "Alimentación húmeda",
-      "photo": "https://prod-mercadona.imgix.net/images/7e414e98b930b8b230005e5a02cc6fbd.jpg?fit=crop&h=300&w=300",
-      "price": "2.25",
-      "unit_size": 0.4,
+      "id": "60231",
+      "name": "Ensaladilla de marisco Listo para Comer",
+      "category": "Pizzas y platos preparados",
+      "subcategory": "Platos fríos",
+      "photo": "https://prod-mercadona.imgix.net/images/4da5c0f6f8097e737f0b19e00c7defc0.jpeg?fit=crop&h=300&w=300",
+      "price": "15.00",
+      "unit_size": 1.0,
       "size_format": "kg",
-      "packaging": "Paquete"
-    },
-    {
-      "id": "52068",
-      "name": "Trozos de ternera, pavo y verduras  en salsa perro adulto Delikuit",
-      "category": "Mascotas",
-      "subcategory": "Alimentación húmeda",
-      "photo": "https://prod-mercadona.imgix.net/images/35e88198ada755d311dbc44a1106b2f4.jpg?fit=crop&h=300&w=300",
-      "price": "0.95",
-      "unit_size": 0.3,
-      "size_format": "kg",
-      "packaging": "Tarrina"
-    },
-    {
-      "id": "70733",
-      "name": "Paté de salmón y verduras perro adulto Delikuit",
-      "category": "Mascotas",
-      "subcategory": "Alimentación húmeda",
-      "photo": "https://prod-mercadona.imgix.net/images/e8f86ec3de7bd5c92c2e850731588bb7.jpg?fit=crop&h=300&w=300",
-      "price": "0.95",
-      "unit_size": 0.3,
-      "size_format": "kg",
-      "packaging": "Tarrina"
-    },
-    {
-      "id": "70735",
-      "name": "Trozos de salmón y verduras en salsa perro adulto Delikuit",
-      "category": "Mascotas",
-      "subcategory": "Alimentación húmeda",
-      "photo": "https://prod-mercadona.imgix.net/images/327619998acebafc86875f36c7c289e3.jpg?fit=crop&h=300&w=300",
-      "price": "0.95",
-      "unit_size": 0.3,
-      "size_format": "kg",
-      "packaging": "Tarrina"
-    },
-    {
-      "id": "60552",
-      "name": "Trozos de pollo y verduras en salsa perros adultos Quartett",
-      "category": "Mascotas",
-      "subcategory": "Alimentación húmeda",
-      "photo": "https://prod-mercadona.imgix.net/images/1f830a7a6b4f85ab3a1ed0c7662d1d88.jpeg?fit=crop&h=300&w=300",
-      "price": "2.00",
-      "unit_size": 0.4,
-      "size_format": "kg",
-      "packaging": "Paquete"
-    },
-    {
-      "id": "9832",
-      "name": "Bocaditos de ternera, hígado y verduras en salsa perro adulto Special Dog Excellence",
-      "category": "Mascotas",
-      "subcategory": "Alimentación húmeda",
-      "photo": "https://prod-mercadona.imgix.net/images/8177b80f978aa45728d829285b8067b5.jpg?fit=crop&h=300&w=300",
-      "price": "1.50",
-      "unit_size": 1.23,
-      "size_format": "kg",
-      "packaging": "Bote"
-    },
-    {
-      "id": "9833",
-      "name": "Bocaditos de salmón y verduras en salsa perro adulto Special Dog Excellence",
-      "category": "Mascotas",
-      "subcategory": "Alimentación húmeda",
-      "photo": "https://prod-mercadona.imgix.net/images/7cf69a2dd67016694191f93777116a0d.jpg?fit=crop&h=300&w=300",
-      "price": "1.50",
-      "unit_size": 1.23,
-      "size_format": "kg",
-      "packaging": "Bote"
-    },
-    {
-      "id": "16554",
-      "name": "Paté de pollo perro adulto Delikuit",
-      "category": "Mascotas",
-      "subcategory": "Alimentación húmeda",
-      "photo": "https://prod-mercadona.imgix.net/images/9f75b65c6b0f073a8f72545f451dc708.jpg?fit=crop&h=300&w=300",
-      "price": "2.10",
-      "unit_size": 1.2,
-      "size_format": "kg",
-      "packaging": "Bote"
-    },
-    {
-      "id": "23204",
-      "name": "Comida perro con pollo, arroz, frutas y verduras júnior Compy",
-      "category": "Mascotas",
-      "subcategory": "Alimentación seca",
-      "photo": "https://prod-mercadona.imgix.net/images/f0f9954659b0d22dd32fd31455902037.jpg?fit=crop&h=300&w=300",
-      "price": "6.40",
-      "unit_size": 4.0,
-      "size_format": "kg",
-      "packaging": "Paquete"
-    },
-    {
-      "id": "38297",
-      "name": "Comida perro con ternera, pollo, verduras y arroz adulto Compy",
-      "category": "Mascotas",
-      "subcategory": "Alimentación seca",
-      "photo": "https://prod-mercadona.imgix.net/images/f36babf90fe277ac5498ce6446ef5fa7.jpg?fit=crop&h=300&w=300",
-      "price": "16.50",
-      "unit_size": 18.0,
-      "size_format": "kg",
-      "packaging": "Saco"
-    },
-    {
-      "id": "21535",
-      "name": "Comida perro con pollo, ternera, frutas y verduras adulto Compy",
-      "category": "Mascotas",
-      "subcategory": "Alimentación seca",
-      "photo": "https://prod-mercadona.imgix.net/images/d6b048f1a995053c30e6395b919d8509.jpg?fit=crop&h=300&w=300",
-      "price": "10.85",
-      "unit_size": 10.0,
-      "size_format": "kg",
-      "packaging": "Saco"
-    },
-    {
-      "id": "15972",
-      "name": "Comida perro con pollo, ternera, frutas y verduras adulto Compy",
-      "category": "Mascotas",
-      "subcategory": "Alimentación seca",
-      "photo": "https://prod-mercadona.imgix.net/images/07dafbdddd6faae1f27cf86e95025960.jpg?fit=crop&h=300&w=300",
-      "price": "6.00",
-      "unit_size": 4.0,
-      "size_format": "kg",
-      "packaging": "Paquete"
-    },
-    {
-      "id": "15970",
-      "name": "Comida perro con pollo, ternera, frutas y verduras adulto Compy",
-      "category": "Mascotas",
-      "subcategory": "Alimentación seca",
-      "photo": "https://prod-mercadona.imgix.net/images/7b8ce43f1e9900c63fc48fd9434221f6.jpeg?fit=crop&h=300&w=300",
-      "price": "5.50",
-      "unit_size": 3.0,
-      "size_format": "kg",
-      "packaging": "Paquete"
-    },
-    {
-      "id": "52101",
-      "name": "Comida perro adulto Compy original",
-      "category": "Mascotas",
-      "subcategory": "Alimentación seca",
-      "photo": "https://prod-mercadona.imgix.net/images/9d65f8669d70fe74f8441cc076458318.jpg?fit=crop&h=300&w=300",
-      "price": "12.00",
-      "unit_size": 18.0,
-      "size_format": "kg",
-      "packaging": "Saco"
-    },
-    {
-      "id": "15973",
-      "name": "Comida perro con salmón, atún, frutas y verduras adulto Compy",
-      "category": "Mascotas",
-      "subcategory": "Alimentación seca",
-      "photo": "https://prod-mercadona.imgix.net/images/446cdbe46949a7e64c7569b4cfda92ec.jpg?fit=crop&h=300&w=300",
-      "price": "6.75",
-      "unit_size": 4.0,
-      "size_format": "kg",
-      "packaging": "Paquete"
-    },
-    {
-      "id": "23207",
-      "name": "Comida perro con pollo fresco, frutas y verduras júnior Supreme Compy",
-      "category": "Mascotas",
-      "subcategory": "Alimentación seca",
-      "photo": "https://prod-mercadona.imgix.net/images/0acfc3a5b9f725d4a2b5bb9f7eb94669.jpg?fit=crop&h=300&w=300",
-      "price": "5.50",
-      "unit_size": 1.5,
-      "size_format": "kg",
-      "packaging": "Paquete"
-    },
-    {
-      "id": "23209",
-      "name": "Comida perro con pollo, frutas y verduras sénior y adultos esterilizados Supreme Compy",
-      "category": "Mascotas",
-      "subcategory": "Alimentación seca",
-      "photo": "https://prod-mercadona.imgix.net/images/df2f57ffbae2ae84c4e15ec0d9354891.jpg?fit=crop&h=300&w=300",
-      "price": "9.50",
-      "unit_size": 3.0,
-      "size_format": "kg",
-      "packaging": "Paquete"
-    },
-    {
-      "id": "23171",
-      "name": "Comida perro con pollo fresco, frutas y verduras sénior esterilizados Supreme Compy",
-      "category": "Mascotas",
-      "subcategory": "Alimentación seca",
-      "photo": "https://prod-mercadona.imgix.net/images/13fce346978da5bba7251fc4d7dd61ab.jpg?fit=crop&h=300&w=300",
-      "price": "6.00",
-      "unit_size": 1.5,
-      "size_format": "kg",
-      "packaging": "Paquete"
+      "packaging": "Bandeja"
     }
   ],
-  "priceChangesCount": 53,
+  "priceChangesCount": 16,
   "priceChanges": [
     {
-      "id": "27291",
-      "name": "Agua mineral grande Lanjarón",
-      "oldPrice": "4.72",
-      "newPrice": "4.32"
+      "id": "12157",
+      "name": "Bombones Ferrero Rocher",
+      "oldPrice": "6.35",
+      "newPrice": "5.95"
     },
     {
-      "id": "27598",
-      "name": "Agua mineral con gas grande Fonter",
-      "oldPrice": "6.84",
-      "newPrice": "7.20"
+      "id": "86496",
+      "name": "Bombones de chocolate con leche Lindor Lindt",
+      "oldPrice": "7.95",
+      "newPrice": "6.80"
     },
     {
-      "id": "27597",
-      "name": "Agua mineral con gas grande Fonter",
-      "oldPrice": "1.14",
-      "newPrice": "1.20"
+      "id": "66202",
+      "name": "Vino blanco Marina Alta DO Alicante",
+      "oldPrice": "5.10",
+      "newPrice": "5.00"
     },
     {
-      "id": "66462",
-      "name": "Cerveza Clásica Steinburg",
-      "oldPrice": "3.60",
-      "newPrice": "3.72"
+      "id": "64705",
+      "name": "Granizado de limón Hacendado",
+      "oldPrice": "2.70",
+      "newPrice": "2.80"
     },
     {
-      "id": "66463",
-      "name": "Cerveza Clásica Steinburg",
-      "oldPrice": "0.30",
-      "newPrice": "0.31"
+      "id": "64128",
+      "name": "Granizado de café Hacendado",
+      "oldPrice": "3.15",
+      "newPrice": "3.20"
     },
     {
-      "id": "27679",
-      "name": "Cerveza Heineken",
-      "oldPrice": "7.36",
-      "newPrice": "5.68"
+      "id": "64400",
+      "name": "Helado de chocolate Hacendado con trocitos sabor chocolate",
+      "oldPrice": "3.20",
+      "newPrice": "3.30"
     },
     {
-      "id": "27100",
-      "name": "Cerveza Heineken",
-      "oldPrice": "0.92",
-      "newPrice": "0.74"
+      "id": "64424",
+      "name": "Helado choco cookies Hacendado con sirope y galletas de chocolate",
+      "oldPrice": "3.00",
+      "newPrice": "3.15"
     },
     {
-      "id": "66027",
-      "name": "Cerveza clásica Mahou",
-      "oldPrice": "7.20",
-      "newPrice": "9.72"
+      "id": "52560",
+      "name": "Helado sabor vainilla praliné con nueces pecán Hacendado y sirope de caramelo",
+      "oldPrice": "3.50",
+      "newPrice": "3.65"
     },
     {
-      "id": "12033",
-      "name": "Cerveza especial Steinburg",
-      "oldPrice": "4.20",
-      "newPrice": "4.32"
+      "id": "52563",
+      "name": "Helado capuccino Hacendado con sirope de café",
+      "oldPrice": "3.25",
+      "newPrice": "3.40"
     },
     {
-      "id": "12036",
-      "name": "Cerveza especial Steinburg",
-      "oldPrice": "0.35",
-      "newPrice": "0.36"
+      "id": "64436",
+      "name": "Helado de cheesecake Hacendado con salsa de fresa",
+      "oldPrice": "3.00",
+      "newPrice": "3.15"
     },
     {
-      "id": "60600",
-      "name": "Cerveza tostada Turia",
-      "oldPrice": "10.20",
-      "newPrice": "8.28"
+      "id": "64214",
+      "name": "Barra de helado sabor vainilla, chocolate y nata Hacendado",
+      "oldPrice": "2.05",
+      "newPrice": "2.15"
     },
     {
-      "id": "60980",
-      "name": "Cerveza tostada Turia",
-      "oldPrice": "0.87",
-      "newPrice": "0.72"
+      "id": "23476",
+      "name": "Bífidus natural edulcorado probióticos Activia 0% MG 0% azúcares añadidos",
+      "oldPrice": "3.30",
+      "newPrice": "3.99"
     },
     {
-      "id": "86046",
-      "name": "Cerveza Amstel",
-      "oldPrice": "9.60",
-      "newPrice": "8.10"
+      "id": "23477",
+      "name": "Bífidus natural probióticos Activia 0% MG  0% azúcares añadidos",
+      "oldPrice": "3.30",
+      "newPrice": "3.99"
     },
     {
-      "id": "28069",
-      "name": "Cerveza Amstel",
-      "oldPrice": "1.60",
-      "newPrice": "1.35"
+      "id": "52513",
+      "name": "Postre de soja sabor natural con coco Alpro",
+      "oldPrice": "2.00",
+      "newPrice": "2.30"
     },
     {
-      "id": "66413",
-      "name": "Cerveza Amstel",
-      "oldPrice": "6.72",
-      "newPrice": "5.40"
+      "id": "8179",
+      "name": "Postre de soja sabor arándanos Alpro",
+      "oldPrice": "2.00",
+      "newPrice": "2.30"
     },
     {
-      "id": "67154",
-      "name": "Cerveza tostada Turia",
-      "oldPrice": "6.84",
-      "newPrice": "8.04"
-    },
-    {
-      "id": "67031",
-      "name": "Cerveza tostada Turia",
-      "oldPrice": "0.67",
-      "newPrice": "0.91"
-    },
-    {
-      "id": "66587",
-      "name": "Cerveza especial Estrella Galicia",
-      "oldPrice": "8.16",
-      "newPrice": "7.32"
-    },
-    {
-      "id": "66770",
-      "name": "Cerveza Shandy Steinburg sabor limón",
-      "oldPrice": "4.32",
-      "newPrice": "4.44"
-    },
-    {
-      "id": "66771",
-      "name": "Cerveza Shandy Steinburg sabor limón",
-      "oldPrice": "0.36",
-      "newPrice": "0.37"
-    },
-    {
-      "id": "11620",
-      "name": "Cerveza sin gluten 0,0% sin alcohol tostada Mahou",
-      "oldPrice": "6.48",
-      "newPrice": "5.84"
-    },
-    {
-      "id": "28571",
-      "name": "Licor crema Royal Swan",
-      "oldPrice": "5.85",
-      "newPrice": "5.45"
-    },
-    {
-      "id": "28506",
-      "name": "Licor crema Puente Pazos",
-      "oldPrice": "6.25",
-      "newPrice": "5.90"
-    },
-    {
-      "id": "35707",
-      "name": "Cereales copos de trigo integral y arroz Special K Classic",
-      "oldPrice": "2.40",
-      "newPrice": "3.25"
-    },
-    {
-      "id": "46997",
-      "name": "Dentífrico infantil + 2 años Deliplus",
-      "oldPrice": "0.95",
-      "newPrice": "1.00"
-    },
-    {
-      "id": "23674",
-      "name": "Dentífrico infantil +6 años Deliplus menta suave",
-      "oldPrice": "0.95",
-      "newPrice": "1.00"
-    },
-    {
-      "id": "17607",
-      "name": "Dentífrico Kids +6 años Deliplus sabor cereza",
-      "oldPrice": "0.95",
-      "newPrice": "1.00"
-    },
-    {
-      "id": "52524",
-      "name": "Enjuague bucal Blanqueador Bicarbonato Deliplus zero alcohol",
-      "oldPrice": "1.40",
-      "newPrice": "1.50"
-    },
-    {
-      "id": "3119",
-      "name": "Pera Conferencia",
-      "oldPrice": "0.42",
-      "newPrice": "0.45"
-    },
-    {
-      "id": "3021",
-      "name": "Manzana Granny Smith",
-      "oldPrice": "0.53",
-      "newPrice": "0.50"
+      "id": "13917",
+      "name": "Postre de soja sabor lima limón Alpro",
+      "oldPrice": "2.00",
+      "newPrice": "2.30"
     }
   ]
 }
