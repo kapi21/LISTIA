@@ -1,520 +1,520 @@
 {
-  "lastSync": "2026-12-14T20:30:36.501940",
-  "totalProducts": 4385,
-  "newProductsCount": 1640,
+  "lastSync": "2026-12-16T00:04:45.715261",
+  "totalProducts": 4452,
+  "newProductsCount": 78,
   "newProducts": [
     {
-      "id": "18870",
-      "name": "Vino blanco Sauvignon Blanc Condado de Teón DO Rueda",
+      "id": "18906",
+      "name": "Patatas fritas onduladas sabor setas y trufa Hacendado",
+      "category": "Aperitivos",
+      "subcategory": "Patatas fritas",
+      "photo": "https://prod-mercadona.imgix.net/images/6f1c8d6c1c5e77e45f1b941db60276c7.jpg?fit=crop&h=300&w=300",
+      "price": "1.25",
+      "unit_size": 0.15,
+      "size_format": "kg",
+      "packaging": "Paquete"
+    },
+    {
+      "id": "14394",
+      "name": "Frizzante blanco sabor melón Piccolo Giovanni",
       "category": "Bodega",
-      "subcategory": "Rueda",
-      "photo": "https://prod-mercadona.imgix.net/images/cec5f0cfc678b2b679e7c7c33c23313a.jpg?fit=crop&h=300&w=300",
-      "price": "2.90",
+      "subcategory": "Vino lambrusco y espumoso",
+      "photo": "https://prod-mercadona.imgix.net/images/8b4decfbffad3876c3f6110ce4a58cec.jpg?fit=crop&h=300&w=300",
+      "price": "2.00",
       "unit_size": 0.75,
       "size_format": "l",
       "packaging": "Botella"
     },
     {
-      "id": "5701",
-      "name": "Muslo de pollo relleno Listo para Comer con salsa de trufa, cebolla confitada y patatas panaderas",
-      "category": "Carne",
-      "subcategory": "Pollo",
-      "photo": "https://prod-mercadona.imgix.net/images/aa69f562846e8d797668a4f67d9dedfe.jpg?fit=crop&h=300&w=300",
-      "price": "18.00",
-      "unit_size": 0.9,
-      "size_format": "kg",
-      "packaging": "Caja"
-    },
-    {
-      "id": "11480",
-      "name": "Cuarto de cochinillo asado Listo para Comer con cebolla confitada y patatas panaderas",
-      "category": "Carne",
-      "subcategory": "Cerdo",
-      "photo": "https://prod-mercadona.imgix.net/images/785ab6e18ee14e2d1e48b9532e4a41e6.jpeg?fit=crop&h=300&w=300",
-      "price": "50.00",
-      "unit_size": 1.75,
-      "size_format": "kg",
-      "packaging": "Caja"
-    },
-    {
-      "id": "60071",
-      "name": "Paletilla de cordero lechal asada Listo para Comer con cebolla confitada y patatas panaderas",
-      "category": "Carne",
-      "subcategory": "Cordero",
-      "photo": "https://prod-mercadona.imgix.net/images/9f5086008eb8a3e19de1a7175e900124.jpeg?fit=crop&h=300&w=300",
-      "price": "25.00",
-      "unit_size": 0.9,
-      "size_format": "kg",
-      "packaging": "Caja"
-    },
-    {
-      "id": "60101",
-      "name": "Carrillada de ternera guisada en salsa de vino tinto Listo para Comer con cebolla confitada y patatas panaderas",
-      "category": "Carne",
-      "subcategory": "Vacuno",
-      "photo": "https://prod-mercadona.imgix.net/images/6ca9b1dacf650bf2cd12fdbe86e2ddbb.jpg?fit=crop&h=300&w=300",
-      "price": "20.00",
-      "unit_size": 0.765,
-      "size_format": "kg",
-      "packaging": "Caja"
-    },
-    {
-      "id": "5840",
-      "name": "Presa de bellota ibérica La Hacienda del Ibérico",
+      "id": "50022",
+      "name": "Queso tierno tronchón mezcla Hacendado",
       "category": "Charcutería y quesos",
-      "subcategory": "Lomo y otros",
-      "photo": "https://prod-mercadona.imgix.net/images/fc0e81e4558a160d284e089696372dd2.jpg?fit=crop&h=300&w=300",
-      "price": "29.40",
-      "unit_size": 0.49,
+      "subcategory": "Queso tierno",
+      "photo": "https://prod-mercadona.imgix.net/images/90fc06a0502b90b4217cc7d751368773.jpg?fit=crop&h=300&w=300",
+      "price": "13.80",
+      "unit_size": 1.2,
       "size_format": "kg",
       "packaging": "Pieza"
     },
     {
-      "id": "18589",
-      "name": "Spray texturizante Volumen & Density Deliplus cabello fino y con poca densidad",
-      "category": "Cuidado del cabello",
-      "subcategory": "Sérum y otros",
-      "photo": "https://prod-mercadona.imgix.net/images/4d7a9e086671c12400c2fab6826a5ac1.jpg?fit=crop&h=300&w=300",
-      "price": "3.50",
-      "unit_size": 0.15,
-      "size_format": "l",
-      "packaging": "Bote"
+      "id": "24704",
+      "name": "Alistado mediano Hacendado congelado",
+      "category": "Congelados",
+      "subcategory": "Marisco",
+      "photo": "https://prod-mercadona.imgix.net/images/d0bac15f18ff7bea18e695590f4f6bbf.jpg?fit=crop&h=300&w=300",
+      "price": "36.00",
+      "unit_size": 1.0,
+      "size_format": "kg",
+      "packaging": "Caja"
     },
     {
-      "id": "9793",
-      "name": "Champú Volumen & Density Deliplus cabello fino y con poca densidad",
-      "category": "Cuidado del cabello",
-      "subcategory": "Champú",
-      "photo": "https://prod-mercadona.imgix.net/images/cc14423a90bd9199f3c03bf01213f324.jpg?fit=crop&h=300&w=300",
-      "price": "1.90",
-      "unit_size": 0.4,
-      "size_format": "l",
-      "packaging": "Bote"
+      "id": "60389",
+      "name": "Alistado grande Hacendado congelado",
+      "category": "Congelados",
+      "subcategory": "Marisco",
+      "photo": "https://prod-mercadona.imgix.net/images/84b5afe59c4c9510ddd64983e9cdf476.jpg?fit=crop&h=300&w=300",
+      "price": "29.50",
+      "unit_size": 0.5,
+      "size_format": "kg",
+      "packaging": "Caja"
     },
     {
-      "id": "18757",
-      "name": "Spray reactivador de rizos Curl Refresh Nature Deliplus cabello rizado y ondulado",
-      "category": "Cuidado del cabello",
-      "subcategory": "Espuma y laca",
-      "photo": "https://prod-mercadona.imgix.net/images/aeba8424201e10d07233b76ca925152d.jpg?fit=crop&h=300&w=300",
-      "price": "3.25",
-      "unit_size": 0.2,
+      "id": "7325",
+      "name": "Caldo de pescado Hacendado",
+      "category": "Conservas, caldos y cremas",
+      "subcategory": "Caldo líquido",
+      "photo": "https://prod-mercadona.imgix.net/images/449bcde120352282518671422bce0c82.jpg?fit=crop&h=300&w=300",
+      "price": "0.95",
+      "unit_size": 1.0,
       "size_format": "l",
-      "packaging": "Spray"
+      "packaging": "Brik"
     },
     {
-      "id": "18295",
-      "name": "Eau de parfum mujer Ikiru Como Tú",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Perfume y colonia mujer",
-      "photo": "https://prod-mercadona.imgix.net/images/d6006019d2d7f9a631e70ef25a5440b4.jpg?fit=crop&h=300&w=300",
-      "price": "8.00",
-      "unit_size": 0.1,
-      "size_format": "l",
-      "packaging": "Frasco"
-    },
-    {
-      "id": "18255",
-      "name": "Eau de parfum mujer Blue My Soul",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Perfume y colonia mujer",
-      "photo": "https://prod-mercadona.imgix.net/images/fb8c6f13d28ae322ea7757f7618c9540.jpg?fit=crop&h=300&w=300",
-      "price": "11.00",
-      "unit_size": 0.1,
-      "size_format": "l",
-      "packaging": "Frasco"
-    },
-    {
-      "id": "18123",
-      "name": "Eau de parfum mujer Soirée My Soul",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Perfume y colonia mujer",
-      "photo": "https://prod-mercadona.imgix.net/images/aeee0248859082e014d310774cb795af.jpg?fit=crop&h=300&w=300",
-      "price": "12.00",
-      "unit_size": 0.1,
-      "size_format": "l",
-      "packaging": "Frasco"
-    },
-    {
-      "id": "18355",
-      "name": "Eau de parfum mujer Special My Soul",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Perfume y colonia mujer",
-      "photo": "https://prod-mercadona.imgix.net/images/4c148ba79ffed570234df8f7f1a97e67.jpg?fit=crop&h=300&w=300",
-      "price": "12.00",
-      "unit_size": 0.1,
-      "size_format": "l",
-      "packaging": "Frasco"
-    },
-    {
-      "id": "18195",
-      "name": "Eau de parfum mujer Lyra My Soul",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Perfume y colonia mujer",
-      "photo": "https://prod-mercadona.imgix.net/images/9533e2ca4fa8bdcec9d108c5f6885d7e.jpg?fit=crop&h=300&w=300",
-      "price": "15.00",
-      "unit_size": 0.1,
-      "size_format": "l",
-      "packaging": "Frasco"
-    },
-    {
-      "id": "18197",
-      "name": "Mini eau de parfum mujer Red Velvet Flor de Mayo",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Perfume y colonia mujer",
-      "photo": "https://prod-mercadona.imgix.net/images/2debe9b57917bcd2fd0ce1f23fe8f4a8.jpg?fit=crop&h=300&w=300",
-      "price": "3.30",
-      "unit_size": 0.045,
-      "size_format": "l",
-      "packaging": "Frasco"
-    },
-    {
-      "id": "18193",
-      "name": "Eau de parfum mujer Onyx Como Tú",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Perfume y colonia mujer",
-      "photo": "https://prod-mercadona.imgix.net/images/12209a1dea09be0c76a4f3301e1de618.jpg?fit=crop&h=300&w=300",
-      "price": "11.00",
-      "unit_size": 0.1,
-      "size_format": "l",
-      "packaging": "Frasco"
-    },
-    {
-      "id": "46204",
-      "name": "Agua de colonia Classic fresh S3",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Perfume y colonia mujer",
-      "photo": "https://prod-mercadona.imgix.net/images/92b5b89f5ae5276905d53beec7f4febd.jpg?fit=crop&h=300&w=300",
-      "price": "3.90",
+      "id": "43025",
+      "name": "Limpiador Antical Bosque Verde",
+      "category": "Limpieza y hogar",
+      "subcategory": "Limpieza baño y WC",
+      "photo": "https://prod-mercadona.imgix.net/images/f1ba013ab716d422f261ef7c9982ffbf.jpg?fit=crop&h=300&w=300",
+      "price": "1.70",
       "unit_size": 0.75,
       "size_format": "l",
       "packaging": "Botella"
     },
     {
-      "id": "76937",
-      "name": "Eau de parfum mujer Elección Como Tú",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Perfume y colonia mujer",
-      "photo": "https://prod-mercadona.imgix.net/images/76c6e47d3c669b6b252cae8edd275887.jpg?fit=crop&h=300&w=300",
-      "price": "9.00",
-      "unit_size": 0.1,
-      "size_format": "l",
-      "packaging": "Frasco"
+      "id": "17938",
+      "name": "Set de rostro Felin Deliplus",
+      "category": "Maquillaje",
+      "subcategory": "Colorete",
+      "photo": "https://prod-mercadona.imgix.net/images/c8d0980e3a224eadc76b1c308fe2d696.jpg?fit=crop&h=300&w=300",
+      "price": "7.50",
+      "unit_size": 1.0,
+      "size_format": "ud",
+      "packaging": "Caja"
     },
     {
-      "id": "60655",
-      "name": "Eau de parfum mujer Amor Como Tú",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Perfume y colonia mujer",
-      "photo": "https://prod-mercadona.imgix.net/images/e2c3018bad403c05156da9be13f12d1e.jpg?fit=crop&h=300&w=300",
+      "id": "18496",
+      "name": "Set de ojos Smokey Deliplus",
+      "category": "Maquillaje",
+      "subcategory": "Máscara de pestañas",
+      "photo": "https://prod-mercadona.imgix.net/images/2f9ba7fcb396014c23fa4526f3ae354d.jpg?fit=crop&h=300&w=300",
       "price": "7.00",
-      "unit_size": 0.1,
-      "size_format": "l",
-      "packaging": "Frasco"
+      "unit_size": 1.0,
+      "size_format": "ud",
+      "packaging": "Caja"
     },
     {
-      "id": "15705",
-      "name": "Eau de toilette mujer Vuela",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Perfume y colonia mujer",
-      "photo": "https://prod-mercadona.imgix.net/images/134eb9f0c70f4eeca8a6ba901481ace9.jpg?fit=crop&h=300&w=300",
-      "price": "3.80",
-      "unit_size": 0.1,
-      "size_format": "l",
-      "packaging": "Frasco"
+      "id": "8956",
+      "name": "Paté de carne perro junior Delikuit",
+      "category": "Mascotas",
+      "subcategory": "Alimentación húmeda",
+      "photo": "https://prod-mercadona.imgix.net/images/1c5d86e676019e5393757b1baac0a212.jpg?fit=crop&h=300&w=300",
+      "price": "2.25",
+      "unit_size": 0.4,
+      "size_format": "kg",
+      "packaging": "Paquete"
     },
     {
-      "id": "46673",
-      "name": "Eau de toilette mujer Soplo",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Perfume y colonia mujer",
-      "photo": "https://prod-mercadona.imgix.net/images/617fdae09c3617ef54b7a74cd1fd720f.jpg?fit=crop&h=300&w=300",
-      "price": "7.00",
-      "unit_size": 0.1,
-      "size_format": "l",
-      "packaging": "Frasco"
+      "id": "52059",
+      "name": "Paté de ternera, hígado y verduras perro adulto Delikuit",
+      "category": "Mascotas",
+      "subcategory": "Alimentación húmeda",
+      "photo": "https://prod-mercadona.imgix.net/images/2c91977ea1987d39821d9db39016ddb0.jpg?fit=crop&h=300&w=300",
+      "price": "0.95",
+      "unit_size": 0.3,
+      "size_format": "kg",
+      "packaging": "Tarrina"
     },
     {
-      "id": "60661",
-      "name": "Eau de parfum mujer Extratime A Day Como Tú",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Perfume y colonia mujer",
-      "photo": "https://prod-mercadona.imgix.net/images/a98dfd88865e38732dbb9c417c326e33.jpg?fit=crop&h=300&w=300",
-      "price": "8.00",
-      "unit_size": 0.1,
-      "size_format": "l",
-      "packaging": "Frasco"
+      "id": "52096",
+      "name": "Salchicha con pollo y arroz perro adulto Delikuit",
+      "category": "Mascotas",
+      "subcategory": "Alimentación húmeda",
+      "photo": "https://prod-mercadona.imgix.net/images/c140c290c05a01ec329e846fdaf87369.jpg?fit=crop&h=300&w=300",
+      "price": "1.80",
+      "unit_size": 1.0,
+      "size_format": "kg",
+      "packaging": null
     },
     {
-      "id": "18091",
-      "name": "Eau de parfum mujer Enchanted My Soul",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Perfume y colonia mujer",
-      "photo": "https://prod-mercadona.imgix.net/images/673c20fceb49667188773b41c35bea74.jpeg?fit=crop&h=300&w=300",
+      "id": "8955",
+      "name": "Paté de ternera y cordero perro adulto Delikuit",
+      "category": "Mascotas",
+      "subcategory": "Alimentación húmeda",
+      "photo": "https://prod-mercadona.imgix.net/images/7e414e98b930b8b230005e5a02cc6fbd.jpg?fit=crop&h=300&w=300",
+      "price": "2.25",
+      "unit_size": 0.4,
+      "size_format": "kg",
+      "packaging": "Paquete"
+    },
+    {
+      "id": "52068",
+      "name": "Trozos de ternera, pavo y verduras  en salsa perro adulto Delikuit",
+      "category": "Mascotas",
+      "subcategory": "Alimentación húmeda",
+      "photo": "https://prod-mercadona.imgix.net/images/35e88198ada755d311dbc44a1106b2f4.jpg?fit=crop&h=300&w=300",
+      "price": "0.95",
+      "unit_size": 0.3,
+      "size_format": "kg",
+      "packaging": "Tarrina"
+    },
+    {
+      "id": "70733",
+      "name": "Paté de salmón y verduras perro adulto Delikuit",
+      "category": "Mascotas",
+      "subcategory": "Alimentación húmeda",
+      "photo": "https://prod-mercadona.imgix.net/images/e8f86ec3de7bd5c92c2e850731588bb7.jpg?fit=crop&h=300&w=300",
+      "price": "0.95",
+      "unit_size": 0.3,
+      "size_format": "kg",
+      "packaging": "Tarrina"
+    },
+    {
+      "id": "70735",
+      "name": "Trozos de salmón y verduras en salsa perro adulto Delikuit",
+      "category": "Mascotas",
+      "subcategory": "Alimentación húmeda",
+      "photo": "https://prod-mercadona.imgix.net/images/327619998acebafc86875f36c7c289e3.jpg?fit=crop&h=300&w=300",
+      "price": "0.95",
+      "unit_size": 0.3,
+      "size_format": "kg",
+      "packaging": "Tarrina"
+    },
+    {
+      "id": "60552",
+      "name": "Trozos de pollo y verduras en salsa perros adultos Quartett",
+      "category": "Mascotas",
+      "subcategory": "Alimentación húmeda",
+      "photo": "https://prod-mercadona.imgix.net/images/1f830a7a6b4f85ab3a1ed0c7662d1d88.jpeg?fit=crop&h=300&w=300",
+      "price": "2.00",
+      "unit_size": 0.4,
+      "size_format": "kg",
+      "packaging": "Paquete"
+    },
+    {
+      "id": "9832",
+      "name": "Bocaditos de ternera, hígado y verduras en salsa perro adulto Special Dog Excellence",
+      "category": "Mascotas",
+      "subcategory": "Alimentación húmeda",
+      "photo": "https://prod-mercadona.imgix.net/images/8177b80f978aa45728d829285b8067b5.jpg?fit=crop&h=300&w=300",
+      "price": "1.50",
+      "unit_size": 1.23,
+      "size_format": "kg",
+      "packaging": "Bote"
+    },
+    {
+      "id": "9833",
+      "name": "Bocaditos de salmón y verduras en salsa perro adulto Special Dog Excellence",
+      "category": "Mascotas",
+      "subcategory": "Alimentación húmeda",
+      "photo": "https://prod-mercadona.imgix.net/images/7cf69a2dd67016694191f93777116a0d.jpg?fit=crop&h=300&w=300",
+      "price": "1.50",
+      "unit_size": 1.23,
+      "size_format": "kg",
+      "packaging": "Bote"
+    },
+    {
+      "id": "16554",
+      "name": "Paté de pollo perro adulto Delikuit",
+      "category": "Mascotas",
+      "subcategory": "Alimentación húmeda",
+      "photo": "https://prod-mercadona.imgix.net/images/9f75b65c6b0f073a8f72545f451dc708.jpg?fit=crop&h=300&w=300",
+      "price": "2.10",
+      "unit_size": 1.2,
+      "size_format": "kg",
+      "packaging": "Bote"
+    },
+    {
+      "id": "23204",
+      "name": "Comida perro con pollo, arroz, frutas y verduras júnior Compy",
+      "category": "Mascotas",
+      "subcategory": "Alimentación seca",
+      "photo": "https://prod-mercadona.imgix.net/images/f0f9954659b0d22dd32fd31455902037.jpg?fit=crop&h=300&w=300",
+      "price": "6.40",
+      "unit_size": 4.0,
+      "size_format": "kg",
+      "packaging": "Paquete"
+    },
+    {
+      "id": "38297",
+      "name": "Comida perro con ternera, pollo, verduras y arroz adulto Compy",
+      "category": "Mascotas",
+      "subcategory": "Alimentación seca",
+      "photo": "https://prod-mercadona.imgix.net/images/f36babf90fe277ac5498ce6446ef5fa7.jpg?fit=crop&h=300&w=300",
+      "price": "16.50",
+      "unit_size": 18.0,
+      "size_format": "kg",
+      "packaging": "Saco"
+    },
+    {
+      "id": "21535",
+      "name": "Comida perro con pollo, ternera, frutas y verduras adulto Compy",
+      "category": "Mascotas",
+      "subcategory": "Alimentación seca",
+      "photo": "https://prod-mercadona.imgix.net/images/d6b048f1a995053c30e6395b919d8509.jpg?fit=crop&h=300&w=300",
+      "price": "10.85",
+      "unit_size": 10.0,
+      "size_format": "kg",
+      "packaging": "Saco"
+    },
+    {
+      "id": "15972",
+      "name": "Comida perro con pollo, ternera, frutas y verduras adulto Compy",
+      "category": "Mascotas",
+      "subcategory": "Alimentación seca",
+      "photo": "https://prod-mercadona.imgix.net/images/07dafbdddd6faae1f27cf86e95025960.jpg?fit=crop&h=300&w=300",
+      "price": "6.00",
+      "unit_size": 4.0,
+      "size_format": "kg",
+      "packaging": "Paquete"
+    },
+    {
+      "id": "15970",
+      "name": "Comida perro con pollo, ternera, frutas y verduras adulto Compy",
+      "category": "Mascotas",
+      "subcategory": "Alimentación seca",
+      "photo": "https://prod-mercadona.imgix.net/images/7b8ce43f1e9900c63fc48fd9434221f6.jpeg?fit=crop&h=300&w=300",
+      "price": "5.50",
+      "unit_size": 3.0,
+      "size_format": "kg",
+      "packaging": "Paquete"
+    },
+    {
+      "id": "52101",
+      "name": "Comida perro adulto Compy original",
+      "category": "Mascotas",
+      "subcategory": "Alimentación seca",
+      "photo": "https://prod-mercadona.imgix.net/images/9d65f8669d70fe74f8441cc076458318.jpg?fit=crop&h=300&w=300",
       "price": "12.00",
-      "unit_size": 0.1,
-      "size_format": "l",
-      "packaging": "Frasco"
+      "unit_size": 18.0,
+      "size_format": "kg",
+      "packaging": "Saco"
     },
     {
-      "id": "18256",
-      "name": "Eau de parfum mujer Éclant My Soul",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Perfume y colonia mujer",
-      "photo": "https://prod-mercadona.imgix.net/images/cc4e5a36bbc2c5035297f2603c298c09.jpg?fit=crop&h=300&w=300",
-      "price": "12.00",
-      "unit_size": 0.1,
-      "size_format": "l",
-      "packaging": "Frasco"
+      "id": "15973",
+      "name": "Comida perro con salmón, atún, frutas y verduras adulto Compy",
+      "category": "Mascotas",
+      "subcategory": "Alimentación seca",
+      "photo": "https://prod-mercadona.imgix.net/images/446cdbe46949a7e64c7569b4cfda92ec.jpg?fit=crop&h=300&w=300",
+      "price": "6.75",
+      "unit_size": 4.0,
+      "size_format": "kg",
+      "packaging": "Paquete"
     },
     {
-      "id": "23892",
-      "name": "Eau de toilette mujer coco Monogotas",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Perfume y colonia mujer",
-      "photo": "https://prod-mercadona.imgix.net/images/acbf504311c321afc50e71442dfec060.jpg?fit=crop&h=300&w=300",
-      "price": "3.50",
-      "unit_size": 0.1,
-      "size_format": "l",
-      "packaging": "Frasco"
+      "id": "23207",
+      "name": "Comida perro con pollo fresco, frutas y verduras júnior Supreme Compy",
+      "category": "Mascotas",
+      "subcategory": "Alimentación seca",
+      "photo": "https://prod-mercadona.imgix.net/images/0acfc3a5b9f725d4a2b5bb9f7eb94669.jpg?fit=crop&h=300&w=300",
+      "price": "5.50",
+      "unit_size": 1.5,
+      "size_format": "kg",
+      "packaging": "Paquete"
     },
     {
-      "id": "23893",
-      "name": "Eau de toilette mujer vainilla Monogotas",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Perfume y colonia mujer",
-      "photo": "https://prod-mercadona.imgix.net/images/399c8667cb8ed74499c2ab8426670d09.jpg?fit=crop&h=300&w=300",
-      "price": "3.50",
-      "unit_size": 0.1,
-      "size_format": "l",
-      "packaging": "Frasco"
-    },
-    {
-      "id": "52571",
-      "name": "Eau de parfum mujer Boem Shine",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Perfume y colonia mujer",
-      "photo": "https://prod-mercadona.imgix.net/images/0d8995d8b90aea8aad0f891199dc029f.jpeg?fit=crop&h=300&w=300",
+      "id": "23209",
+      "name": "Comida perro con pollo, frutas y verduras sénior y adultos esterilizados Supreme Compy",
+      "category": "Mascotas",
+      "subcategory": "Alimentación seca",
+      "photo": "https://prod-mercadona.imgix.net/images/df2f57ffbae2ae84c4e15ec0d9354891.jpg?fit=crop&h=300&w=300",
       "price": "9.50",
-      "unit_size": 0.1,
-      "size_format": "l",
-      "packaging": "Frasco"
+      "unit_size": 3.0,
+      "size_format": "kg",
+      "packaging": "Paquete"
     },
     {
-      "id": "60659",
-      "name": "Eau de parfum mujer Gold Como Tú",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Perfume y colonia mujer",
-      "photo": "https://prod-mercadona.imgix.net/images/6c048ed3d2b7905b4eff899c000fe876.jpg?fit=crop&h=300&w=300",
-      "price": "8.00",
-      "unit_size": 0.1,
-      "size_format": "l",
-      "packaging": "Frasco"
-    },
-    {
-      "id": "60660",
-      "name": "Eau de parfum mujer Extratime Likes Como Tú",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Perfume y colonia mujer",
-      "photo": "https://prod-mercadona.imgix.net/images/9e8c3cb2f2df28930752ebbc7ea261f7.jpg?fit=crop&h=300&w=300",
-      "price": "8.00",
-      "unit_size": 0.1,
-      "size_format": "l",
-      "packaging": "Frasco"
-    },
-    {
-      "id": "60663",
-      "name": "Eau de parfum mujer Atracción Como Tú",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Perfume y colonia mujer",
-      "photo": "https://prod-mercadona.imgix.net/images/2deaac9fd1737fe9447ac294b55013b9.jpg?fit=crop&h=300&w=300",
-      "price": "8.00",
-      "unit_size": 0.1,
-      "size_format": "l",
-      "packaging": "Frasco"
+      "id": "23171",
+      "name": "Comida perro con pollo fresco, frutas y verduras sénior esterilizados Supreme Compy",
+      "category": "Mascotas",
+      "subcategory": "Alimentación seca",
+      "photo": "https://prod-mercadona.imgix.net/images/13fce346978da5bba7251fc4d7dd61ab.jpg?fit=crop&h=300&w=300",
+      "price": "6.00",
+      "unit_size": 1.5,
+      "size_format": "kg",
+      "packaging": "Paquete"
     }
   ],
   "priceChangesCount": 53,
   "priceChanges": [
     {
-      "id": "29608",
-      "name": "Bebida isotónica limón Aquarius",
-      "oldPrice": "2.20",
-      "newPrice": "2.00"
+      "id": "27291",
+      "name": "Agua mineral grande Lanjarón",
+      "oldPrice": "4.72",
+      "newPrice": "4.32"
     },
     {
-      "id": "29609",
-      "name": "Bebida isotónica naranja Aquarius",
-      "oldPrice": "2.20",
-      "newPrice": "2.00"
+      "id": "27598",
+      "name": "Agua mineral con gas grande Fonter",
+      "oldPrice": "6.84",
+      "newPrice": "7.20"
     },
     {
-      "id": "29612",
-      "name": "Bebida isotónica limón Aquarius zero azúcar",
-      "oldPrice": "1.79",
-      "newPrice": "2.20"
+      "id": "27597",
+      "name": "Agua mineral con gas grande Fonter",
+      "oldPrice": "1.14",
+      "newPrice": "1.20"
     },
     {
-      "id": "16438",
-      "name": "Bebida isotónica melocotón rojo Aquarius",
-      "oldPrice": "1.79",
-      "newPrice": "2.20"
+      "id": "66462",
+      "name": "Cerveza Clásica Steinburg",
+      "oldPrice": "3.60",
+      "newPrice": "3.72"
     },
     {
-      "id": "28670",
-      "name": "Bebida energética Monster Energy Ultra zero azúcar",
-      "oldPrice": "7.08",
-      "newPrice": "5.56"
+      "id": "66463",
+      "name": "Cerveza Clásica Steinburg",
+      "oldPrice": "0.30",
+      "newPrice": "0.31"
     },
     {
-      "id": "28119",
-      "name": "Bebida energética Monster Energy Ultra zero azúcar",
-      "oldPrice": "1.89",
-      "newPrice": "1.49"
+      "id": "27679",
+      "name": "Cerveza Heineken",
+      "oldPrice": "7.36",
+      "newPrice": "5.68"
     },
     {
-      "id": "28664",
-      "name": "Bebida energética Monster Energy",
-      "oldPrice": "7.08",
-      "newPrice": "5.56"
+      "id": "27100",
+      "name": "Cerveza Heineken",
+      "oldPrice": "0.92",
+      "newPrice": "0.74"
     },
     {
-      "id": "28016",
-      "name": "Bebida energética Monster Energy",
-      "oldPrice": "1.89",
-      "newPrice": "1.49"
+      "id": "66027",
+      "name": "Cerveza clásica Mahou",
+      "oldPrice": "7.20",
+      "newPrice": "9.72"
     },
     {
-      "id": "13815",
-      "name": "Bebida energética Mango Loco Juiced Monster Energy",
-      "oldPrice": "7.08",
-      "newPrice": "5.56"
+      "id": "12033",
+      "name": "Cerveza especial Steinburg",
+      "oldPrice": "4.20",
+      "newPrice": "4.32"
     },
     {
-      "id": "13814",
-      "name": "Bebida energética Mango Loco Juiced Monster Energy",
-      "oldPrice": "1.89",
-      "newPrice": "1.49"
+      "id": "12036",
+      "name": "Cerveza especial Steinburg",
+      "oldPrice": "0.35",
+      "newPrice": "0.36"
     },
     {
-      "id": "27348",
-      "name": "Refresco Coca-Cola",
-      "oldPrice": "4.18",
-      "newPrice": "3.98"
+      "id": "60600",
+      "name": "Cerveza tostada Turia",
+      "oldPrice": "10.20",
+      "newPrice": "8.28"
     },
     {
-      "id": "27321",
-      "name": "Refresco Coca-Cola",
-      "oldPrice": "10.80",
-      "newPrice": "11.64"
+      "id": "60980",
+      "name": "Cerveza tostada Turia",
+      "oldPrice": "0.87",
+      "newPrice": "0.72"
     },
     {
-      "id": "27426",
-      "name": "Refresco Coca-Cola zero azúcar",
-      "oldPrice": "10.80",
-      "newPrice": "11.64"
+      "id": "86046",
+      "name": "Cerveza Amstel",
+      "oldPrice": "9.60",
+      "newPrice": "8.10"
     },
     {
-      "id": "27449",
-      "name": "Refresco Coca-Cola zero azúcar",
-      "oldPrice": "4.18",
-      "newPrice": "3.98"
+      "id": "28069",
+      "name": "Cerveza Amstel",
+      "oldPrice": "1.60",
+      "newPrice": "1.35"
     },
     {
-      "id": "27184",
-      "name": "Refresco Coca-Cola light",
-      "oldPrice": "8.10",
-      "newPrice": "8.73"
+      "id": "66413",
+      "name": "Cerveza Amstel",
+      "oldPrice": "6.72",
+      "newPrice": "5.40"
     },
     {
-      "id": "28180",
-      "name": "Refresco Coca-Cola zero azúcar zero cafeína",
-      "oldPrice": "4.18",
-      "newPrice": "3.98"
+      "id": "67154",
+      "name": "Cerveza tostada Turia",
+      "oldPrice": "6.84",
+      "newPrice": "8.04"
     },
     {
-      "id": "17707",
-      "name": "Refresco Coca-Cola zero azúcar zero cafeína",
-      "oldPrice": "1.00",
-      "newPrice": "1.69"
+      "id": "67031",
+      "name": "Cerveza tostada Turia",
+      "oldPrice": "0.67",
+      "newPrice": "0.91"
     },
     {
-      "id": "27610",
-      "name": "Refresco Fanta limón",
-      "oldPrice": "1.99",
-      "newPrice": "1.75"
+      "id": "66587",
+      "name": "Cerveza especial Estrella Galicia",
+      "oldPrice": "8.16",
+      "newPrice": "7.32"
     },
     {
-      "id": "13817",
-      "name": "Refresco Fanta limón",
-      "oldPrice": "6.30",
-      "newPrice": "7.38"
-    },
-    {
-      "id": "27602",
-      "name": "Refresco Fanta limón",
-      "oldPrice": "0.79",
-      "newPrice": "0.85"
-    },
-    {
-      "id": "8779",
-      "name": "Refresco Fanta limón zero azúcares añadidos",
-      "oldPrice": "4.48",
-      "newPrice": "6.56"
-    },
-    {
-      "id": "27608",
-      "name": "Refresco Fanta limón zero azúcares añadidos",
-      "oldPrice": "0.73",
-      "newPrice": "0.85"
-    },
-    {
-      "id": "26990",
-      "name": "Refresco lima limón Sprite",
-      "oldPrice": "1.69",
-      "newPrice": "1.39"
-    },
-    {
-      "id": "28176",
-      "name": "Refresco lima limón Sprite",
+      "id": "66770",
+      "name": "Cerveza Shandy Steinburg sabor limón",
       "oldPrice": "4.32",
-      "newPrice": "5.20"
+      "newPrice": "4.44"
     },
     {
-      "id": "27845",
-      "name": "Refresco lima limón Sprite",
-      "oldPrice": "0.59",
-      "newPrice": "0.69"
+      "id": "66771",
+      "name": "Cerveza Shandy Steinburg sabor limón",
+      "oldPrice": "0.36",
+      "newPrice": "0.37"
     },
     {
-      "id": "18234",
-      "name": "Refresco Fanta naranja",
-      "oldPrice": "1.59",
-      "newPrice": "1.25"
+      "id": "11620",
+      "name": "Cerveza sin gluten 0,0% sin alcohol tostada Mahou",
+      "oldPrice": "6.48",
+      "newPrice": "5.84"
     },
     {
-      "id": "27571",
-      "name": "Refresco Fanta naranja",
-      "oldPrice": "6.30",
-      "newPrice": "7.38"
+      "id": "28571",
+      "name": "Licor crema Royal Swan",
+      "oldPrice": "5.85",
+      "newPrice": "5.45"
     },
     {
-      "id": "27502",
-      "name": "Refresco Fanta naranja",
-      "oldPrice": "0.79",
-      "newPrice": "0.85"
+      "id": "28506",
+      "name": "Licor crema Puente Pazos",
+      "oldPrice": "6.25",
+      "newPrice": "5.90"
     },
     {
-      "id": "27545",
-      "name": "Refresco Fanta naranja zero azúcares añadidos",
-      "oldPrice": "1.99",
-      "newPrice": "1.75"
+      "id": "35707",
+      "name": "Cereales copos de trigo integral y arroz Special K Classic",
+      "oldPrice": "2.40",
+      "newPrice": "3.25"
     },
     {
-      "id": "8778",
-      "name": "Refresco Fanta naranja zero azúcares añadidos",
-      "oldPrice": "4.48",
-      "newPrice": "6.56"
+      "id": "46997",
+      "name": "Dentífrico infantil + 2 años Deliplus",
+      "oldPrice": "0.95",
+      "newPrice": "1.00"
+    },
+    {
+      "id": "23674",
+      "name": "Dentífrico infantil +6 años Deliplus menta suave",
+      "oldPrice": "0.95",
+      "newPrice": "1.00"
+    },
+    {
+      "id": "17607",
+      "name": "Dentífrico Kids +6 años Deliplus sabor cereza",
+      "oldPrice": "0.95",
+      "newPrice": "1.00"
+    },
+    {
+      "id": "52524",
+      "name": "Enjuague bucal Blanqueador Bicarbonato Deliplus zero alcohol",
+      "oldPrice": "1.40",
+      "newPrice": "1.50"
+    },
+    {
+      "id": "3119",
+      "name": "Pera Conferencia",
+      "oldPrice": "0.42",
+      "newPrice": "0.45"
+    },
+    {
+      "id": "3021",
+      "name": "Manzana Granny Smith",
+      "oldPrice": "0.53",
+      "newPrice": "0.50"
     }
   ]
 }
