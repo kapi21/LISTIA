@@ -1,412 +1,333 @@
 {
-  "lastSync": "2026-12-17T10:49:36.348811",
-  "totalProducts": 4453,
-  "newProductsCount": 799,
+  "lastSync": "2026-12-18T10:23:03.089839",
+  "totalProducts": 4460,
+  "newProductsCount": 13,
   "newProducts": [
     {
-      "id": "28246",
-      "name": "Bebida espirituosa centenario Terry",
-      "category": "Bodega",
-      "subcategory": "Brandy",
-      "photo": "https://prod-mercadona.imgix.net/images/7b1e16aab75857b9d7ae47452f715b97.jpg?fit=crop&h=300&w=300",
-      "price": "8.75",
-      "unit_size": 1.0,
-      "size_format": "l",
-      "packaging": "Botella"
+      "id": "3665",
+      "name": "Pierna de pavo",
+      "category": "Carne",
+      "subcategory": "Pavo y otras aves",
+      "photo": "https://prod-mercadona.imgix.net/images/c99c331342b4073ba4d2f2436c22e8b5.jpg?fit=crop&h=300&w=300",
+      "price": "5.72",
+      "unit_size": 0.9,
+      "size_format": "kg",
+      "packaging": "Paquete"
     },
     {
-      "id": "21751",
-      "name": "Vino rosado Semiluna DO Navarra",
-      "category": "Bodega",
-      "subcategory": "Vino rosado",
-      "photo": "https://prod-mercadona.imgix.net/images/0c1bb3f926a56b435ef1a0b6409dc712.jpg?fit=crop&h=300&w=300",
-      "price": "2.40",
-      "unit_size": 0.75,
-      "size_format": "l",
-      "packaging": "Botella"
-    },
-    {
-      "id": "17644",
-      "name": "Longaniza ibérica La Hacienda del Ibérico",
-      "category": "Charcutería y quesos",
-      "subcategory": "Salchichón",
-      "photo": "https://prod-mercadona.imgix.net/images/c4bc6f5afaabcf95b0340d05bdad0ed4.jpg?fit=crop&h=300&w=300",
-      "price": "2.00",
-      "unit_size": 0.2,
+      "id": "3674",
+      "name": "Pavita marinada",
+      "category": "Carne",
+      "subcategory": "Pavo y otras aves",
+      "photo": "https://prod-mercadona.imgix.net/images/eb5a8347a009596e4168ad2317d2e3ed.jpg?fit=crop&h=300&w=300",
+      "price": "26.46",
+      "unit_size": 3.7,
       "size_format": "kg",
       "packaging": "Pieza"
     },
     {
-      "id": "17662",
-      "name": "Queso cottage Valblu",
-      "category": "Charcutería y quesos",
-      "subcategory": "Queso fresco",
-      "photo": "https://prod-mercadona.imgix.net/images/8614acb743ea152faf90ee68439731b5.jpg?fit=crop&h=300&w=300",
-      "price": "1.35",
-      "unit_size": 0.2,
+      "id": "4348",
+      "name": "Rellenito de cerdo con huevo, queso y bacon",
+      "category": "Carne",
+      "subcategory": "Cerdo",
+      "photo": "https://prod-mercadona.imgix.net/images/22a266a5a7c0673f274f3ca8b8f127cb.jpg?fit=crop&h=300&w=300",
+      "price": "12.36",
+      "unit_size": 1.2,
       "size_format": "kg",
-      "packaging": "Tarrina"
+      "packaging": "Pieza"
     },
     {
-      "id": "18398",
-      "name": "Tónico facial glicólico + 6 ácidos 4% Facial Clean renovador e hidratante",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Limpieza de cara",
-      "photo": "https://prod-mercadona.imgix.net/images/c3074c735fdd5edc681ae1c690177696.jpg?fit=crop&h=300&w=300",
-      "price": "3.20",
-      "unit_size": 0.255,
-      "size_format": "l",
-      "packaging": "Bote"
-    },
-    {
-      "id": "18911",
-      "name": "Bálsamo facial limpiador Facial Clean desmaquilla y limpia poros",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Limpieza de cara",
-      "photo": "https://prod-mercadona.imgix.net/images/e46ab1422026b15d5d77a2758d07435c.jpg?fit=crop&h=300&w=300",
-      "price": "4.50",
-      "unit_size": 0.05,
+      "id": "4351",
+      "name": "Solomillo de cerdo marinado con romero",
+      "category": "Carne",
+      "subcategory": "Cerdo",
+      "photo": "https://prod-mercadona.imgix.net/images/262e52a288c695f79759cd48e10f087d.jpg?fit=crop&h=300&w=300",
+      "price": "7.41",
+      "unit_size": 0.78,
       "size_format": "kg",
-      "packaging": "Bote"
+      "packaging": "Pieza"
     },
     {
-      "id": "79407",
-      "name": "Discos desmaquillantes Deliplus redondos algodón 100%",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Limpieza de cara",
-      "photo": "https://prod-mercadona.imgix.net/images/c689ec4c122804754dcfa35b153b1362.jpg?fit=crop&h=300&w=300",
-      "price": "1.00",
-      "unit_size": 1.0,
-      "size_format": "ud",
+      "id": "21467",
+      "name": "Cordero para asar",
+      "category": "Carne",
+      "subcategory": "Cordero",
+      "photo": "https://prod-mercadona.imgix.net/images/6a4b7a71ca15c5beea10ef9eb88bf50d.jpg?fit=crop&h=300&w=300",
+      "price": "39.60",
+      "unit_size": 1.8,
+      "size_format": "kg",
+      "packaging": "Bandeja"
+    },
+    {
+      "id": "3555",
+      "name": "Rellenito de vacuno con pasas y piñones",
+      "category": "Carne",
+      "subcategory": "Vacuno",
+      "photo": "https://prod-mercadona.imgix.net/images/2bc6879dede124a626db9dbd25addcd4.jpeg?fit=crop&h=300&w=300",
+      "price": "10.06",
+      "unit_size": 0.78,
+      "size_format": "kg",
       "packaging": "Paquete"
     },
     {
-      "id": "79408",
-      "name": "Discos desmaquillantes Deliplus ovalados algodón 100%",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Limpieza de cara",
-      "photo": "https://prod-mercadona.imgix.net/images/ef92c447ee21db7bc68d22c7417c2fdc.jpg?fit=crop&h=300&w=300",
-      "price": "1.40",
-      "unit_size": 1.0,
-      "size_format": "ud",
-      "packaging": "Paquete"
-    },
-    {
-      "id": "46954",
-      "name": "Agua micelar cara y ojos Facial Clean todo tipo de piel",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Limpieza de cara",
-      "photo": "https://prod-mercadona.imgix.net/images/29cdaced180cce4b9b29cbe016fd705d.jpeg?fit=crop&h=300&w=300",
-      "price": "2.50",
-      "unit_size": 0.4,
-      "size_format": "l",
-      "packaging": "Bote"
-    },
-    {
-      "id": "20359",
-      "name": "Mascarilla facial peeling carbón Montagne Jeunesse",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Limpieza de cara",
-      "photo": "https://prod-mercadona.imgix.net/images/bc208dc6ffc71307076490f1b61bbe24.jpg?fit=crop&h=300&w=300",
-      "price": "1.85",
-      "unit_size": 0.016,
-      "size_format": "l",
-      "packaging": null
-    },
-    {
-      "id": "46877",
-      "name": "Leche facial limpiadora Facial Clean",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Limpieza de cara",
-      "photo": "https://prod-mercadona.imgix.net/images/bb612ace571d2e9abe5f4c148e3713d0.jpg?fit=crop&h=300&w=300",
-      "price": "1.50",
-      "unit_size": 0.25,
-      "size_format": "l",
-      "packaging": "Bote"
-    },
-    {
-      "id": "70195",
-      "name": "Esponja facial desmaquillante Deliplus vegetal",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Limpieza de cara",
-      "photo": "https://prod-mercadona.imgix.net/images/5db47e78999df7bc6bb1af16a23020a9.jpg?fit=crop&h=300&w=300",
-      "price": "1.00",
-      "unit_size": 1.0,
-      "size_format": "ud",
-      "packaging": "Paquete"
-    },
-    {
-      "id": "46892",
-      "name": "Gel facial limpiador Facial Clean",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Limpieza de cara",
-      "photo": "https://prod-mercadona.imgix.net/images/3ddd6bc146d9b13800b9ad1650ede145.jpg?fit=crop&h=300&w=300",
-      "price": "2.50",
-      "unit_size": 0.25,
-      "size_format": "l",
-      "packaging": "Bote"
-    },
-    {
-      "id": "14726",
-      "name": "Exfoliante Arcilla Blanca Facial Clean piel normal o mixta",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Limpieza de cara",
-      "photo": "https://prod-mercadona.imgix.net/images/70f2fa2032204cc89d4d6f2d87506a03.jpg?fit=crop&h=300&w=300",
-      "price": "3.50",
-      "unit_size": 0.1,
-      "size_format": "l",
-      "packaging": "Bote"
-    },
-    {
-      "id": "8883",
-      "name": "Tiras faciales limpia poros Deliplus",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Limpieza de cara",
-      "photo": "https://prod-mercadona.imgix.net/images/45f1ef91738b35512d629b0fbb135fc8.jpg?fit=crop&h=300&w=300",
-      "price": "2.50",
-      "unit_size": 1.0,
-      "size_format": "ud",
-      "packaging": "Caja"
-    },
-    {
-      "id": "16382",
-      "name": "Mousse facial limpiadora y purificante Oil Free piel grasa y acneica",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Limpieza de cara",
-      "photo": "https://prod-mercadona.imgix.net/images/61df592d7018b47af494eba44754956d.jpg?fit=crop&h=300&w=300",
-      "price": "4.00",
-      "unit_size": 0.2,
-      "size_format": "l",
-      "packaging": "Bote"
-    },
-    {
-      "id": "76465",
-      "name": "Agua facial de avena Deliplus",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Limpieza de cara",
-      "photo": "https://prod-mercadona.imgix.net/images/d86e8ed6326085f3d1aa071e6443e62c.jpg?fit=crop&h=300&w=300",
-      "price": "2.80",
-      "unit_size": 0.3,
-      "size_format": "l",
-      "packaging": "Spray"
-    },
-    {
-      "id": "35934",
-      "name": "Tónico facial vitamina C y niacinamida Facial Clean iluminador y antioxidante",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Limpieza de cara",
-      "photo": "https://prod-mercadona.imgix.net/images/e70eebfa79bf47b9e1e62e5d5d499dbf.jpg?fit=crop&h=300&w=300",
-      "price": "3.20",
-      "unit_size": 0.255,
-      "size_format": "l",
-      "packaging": "Bote"
-    },
-    {
-      "id": "21567",
-      "name": "Mascarilla facial stick Detox Facial Clean todo tipo de pieles",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Limpieza de cara",
-      "photo": "https://prod-mercadona.imgix.net/images/43404aa223d9fa69e1aa44818b02b75d.jpg?fit=crop&h=300&w=300",
-      "price": "3.00",
-      "unit_size": 0.04,
+      "id": "4435",
+      "name": "Pieza solomillo de vacuno añojo para horno",
+      "category": "Carne",
+      "subcategory": "Vacuno",
+      "photo": "https://prod-mercadona.imgix.net/images/481a6dd75753c4eefc8b2193086ea4e5.jpg?fit=crop&h=300&w=300",
+      "price": "45.10",
+      "unit_size": 1.1,
       "size_format": "kg",
-      "packaging": "Tubo"
+      "packaging": "Pieza"
     },
     {
-      "id": "16472",
-      "name": "Parches faciales Hidrocoloides Oil Free",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Limpieza de cara",
-      "photo": "https://prod-mercadona.imgix.net/images/cd3f45818cbfe95c0dabe9a309dfb7d5.jpg?fit=crop&h=300&w=300",
-      "price": "4.50",
+      "id": "4313",
+      "name": "Pieza de vacuno añojo para asar horno",
+      "category": "Carne",
+      "subcategory": "Vacuno",
+      "photo": "https://prod-mercadona.imgix.net/images/de268af8c7d36da931926fe72e81d7b3.jpg?fit=crop&h=300&w=300",
+      "price": "23.75",
+      "unit_size": 1.25,
+      "size_format": "kg",
+      "packaging": "Pieza"
+    },
+    {
+      "id": "7325",
+      "name": "Caldo de pescado Hacendado",
+      "category": "Conservas, caldos y cremas",
+      "subcategory": "Caldo líquido",
+      "photo": "https://prod-mercadona.imgix.net/images/449bcde120352282518671422bce0c82.jpg?fit=crop&h=300&w=300",
+      "price": "0.95",
       "unit_size": 1.0,
-      "size_format": "ud",
-      "packaging": "Caja"
+      "size_format": "l",
+      "packaging": "Brik"
     },
     {
-      "id": "21969",
-      "name": "Desmaquillador de ojos y labios Bifásico Waterproof Facial Clean",
+      "id": "18750",
+      "name": "Mascarilla facial Navideña Cookie Mask Deliplus con extracto de cacao",
       "category": "Cuidado facial y corporal",
       "subcategory": "Limpieza de cara",
-      "photo": "https://prod-mercadona.imgix.net/images/704f2f28b2f61b134b80043adbdf33f5.jpg?fit=crop&h=300&w=300",
+      "photo": "https://prod-mercadona.imgix.net/images/de103906e862b0e5000cbcfd5288dce8.jpg?fit=crop&h=300&w=300",
       "price": "2.00",
-      "unit_size": 0.15,
-      "size_format": "l",
-      "packaging": "Bote"
-    },
-    {
-      "id": "17733",
-      "name": "Mascarilla facial Exosome Mask Deliplus con xilitol y vitamina B3",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Limpieza de cara",
-      "photo": "https://prod-mercadona.imgix.net/images/73f3451ad0bb032a5a695af34182009e.jpg?fit=crop&h=300&w=300",
-      "price": "1.75",
       "unit_size": 1.0,
       "size_format": "ud",
       "packaging": "Paquete"
     },
     {
-      "id": "17770",
-      "name": "Discos ácido salicílico Facial Clean purificantes y seborreguladores",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Limpieza de cara",
-      "photo": "https://prod-mercadona.imgix.net/images/465a512f1f6d232e9a4e4e249005dda9.jpg?fit=crop&h=300&w=300",
-      "price": "4.00",
-      "unit_size": 50.0,
-      "size_format": "ud",
-      "packaging": "Bote"
+      "id": "69682",
+      "name": "Chalotas",
+      "category": "Fruta y verdura",
+      "subcategory": "Cebolla y ajo",
+      "photo": "https://prod-mercadona.imgix.net/images/6812964c7010c8400d4b2d1202326c98.jpg?fit=crop&h=300&w=300",
+      "price": "1.75",
+      "unit_size": 0.25,
+      "size_format": "kg",
+      "packaging": "Malla"
     },
     {
-      "id": "50170",
-      "name": "Crema facial revitaliza y reestructura Sisbela Reafirm con ácido ribonucleico RNA, ácido desoxirribonucleico DNA y silicio",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Crema de cara",
-      "photo": "https://prod-mercadona.imgix.net/images/79f5bb087b88910be59da03691454e9c.jpg?fit=crop&h=300&w=300",
-      "price": "5.00",
-      "unit_size": 0.05,
+      "id": "18795",
+      "name": "Detergente ropa jabón natural de Marsella Bosque Verde líquido",
+      "category": "Limpieza y hogar",
+      "subcategory": "Detergente líquido y gel",
+      "photo": "https://prod-mercadona.imgix.net/images/9a6448e00228f0e910d3a07df4b19fbc.jpg?fit=crop&h=300&w=300",
+      "price": "3.50",
+      "unit_size": 3.0,
       "size_format": "l",
-      "packaging": "Tarro"
+      "packaging": "Botella"
     },
     {
-      "id": "50764",
-      "name": "Hidratante facial BB cream Deliplus 02 medio SPF 20",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Crema de cara",
-      "photo": "https://prod-mercadona.imgix.net/images/f0aa500134f2bad21e34d2ac33d22209.jpg?fit=crop&h=300&w=300",
-      "price": "4.50",
-      "unit_size": 0.05,
-      "size_format": "l",
-      "packaging": "Bote"
-    },
-    {
-      "id": "50124",
-      "name": "Crema facial regeneradora Anti Ox Dragon's Blood SPF 12",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Crema de cara",
-      "photo": "https://prod-mercadona.imgix.net/images/71cdf50b8ef60389f8053c323c2bbe89.jpeg?fit=crop&h=300&w=300",
-      "price": "5.00",
-      "unit_size": 0.05,
-      "size_format": "l",
-      "packaging": "Tarro"
-    },
-    {
-      "id": "46870",
-      "name": "Crema facial noche antiarrugas renovadora Regen Skin con Bakuchiol",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Crema de cara",
-      "photo": "https://prod-mercadona.imgix.net/images/62730a78ad353f5afd79e663511ca17d.jpg?fit=crop&h=300&w=300",
-      "price": "5.50",
-      "unit_size": 0.05,
-      "size_format": "l",
-      "packaging": "Tarro"
-    },
-    {
-      "id": "50326",
-      "name": "Crema facial hidratante anti-rojeces Sensitive Vitamina K Ox",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Crema de cara",
-      "photo": "https://prod-mercadona.imgix.net/images/77b72113278cc8a8de2e95e350606d5d.jpg?fit=crop&h=300&w=300",
-      "price": "6.00",
-      "unit_size": 0.05,
-      "size_format": "l",
-      "packaging": "Tarro"
-    },
-    {
-      "id": "12830",
-      "name": "Crema facial gel revitalizante e iluminador Anti Ox con SPF 50 y Vitamina C",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Crema de cara",
-      "photo": "https://prod-mercadona.imgix.net/images/a52fe1885172b3359601e5ac90083ffd.jpg?fit=crop&h=300&w=300",
-      "price": "5.50",
-      "unit_size": 0.05,
-      "size_format": "l",
-      "packaging": "Tarro"
-    },
-    {
-      "id": "22503",
-      "name": "Gel facial Hidrata ácido hialurónico",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Crema de cara",
-      "photo": "https://prod-mercadona.imgix.net/images/80fb117803bb967e1c63825c38c6c350.jpg?fit=crop&h=300&w=300",
-      "price": "5.00",
-      "unit_size": 0.05,
-      "size_format": "l",
-      "packaging": "Tarro"
+      "id": "16057",
+      "name": "Surtido mini tortillas de patata Listo para Comer",
+      "category": "Pizzas y platos preparados",
+      "subcategory": "Platos calientes",
+      "photo": "https://prod-mercadona.imgix.net/images/5890d9d6182d9be14af709d34d6e00fc.jpg?fit=crop&h=300&w=300",
+      "price": "18.00",
+      "unit_size": 0.75,
+      "size_format": "kg",
+      "packaging": null
     }
   ],
-  "priceChangesCount": 12,
+  "priceChangesCount": 38,
   "priceChanges": [
     {
-      "id": "52455",
-      "name": "Piruleta de chocolate Navidad Hacendado",
-      "oldPrice": "1.35",
-      "newPrice": "1.00"
+      "id": "26997",
+      "name": "Refresco Coca-Cola zero azúcar zero cafeína",
+      "oldPrice": "10.80",
+      "newPrice": "11.64"
     },
     {
-      "id": "64248",
-      "name": "Helado bombón negro sabor nata Hacendado",
-      "oldPrice": "3.20",
-      "newPrice": "3.30"
+      "id": "2632",
+      "name": "Carpaccio de vacuno",
+      "oldPrice": "4.10",
+      "newPrice": "3.95"
     },
     {
-      "id": "64179",
-      "name": "Helado hielo sorbete con horchata Hacendado",
+      "id": "60698",
+      "name": "Salchichón ibérico extra La Hacienda del ibérico lonchas",
       "oldPrice": "2.30",
-      "newPrice": "2.35"
+      "newPrice": "1.95"
     },
     {
-      "id": "64491",
-      "name": "Helado Mochi coco Hacendado",
-      "oldPrice": "2.90",
-      "newPrice": "3.00"
-    },
-    {
-      "id": "64492",
-      "name": "Helado Mochi mango Hacendado",
-      "oldPrice": "2.90",
-      "newPrice": "3.00"
-    },
-    {
-      "id": "64146",
-      "name": "Helado sándwich sabor nata Hacendado",
+      "id": "60699",
+      "name": "Chorizo ibérico extra La Hacienda del ibérico lonchas",
       "oldPrice": "2.30",
-      "newPrice": "2.40"
+      "newPrice": "1.95"
     },
     {
-      "id": "64520",
-      "name": "Mini helado sándwich sabor vainilla y cookie Hacendado",
+      "id": "58230",
+      "name": "Surtido de ibéricos La Hacienda del ibérico lonchas",
+      "oldPrice": "6.75",
+      "newPrice": "5.95"
+    },
+    {
+      "id": "18293",
+      "name": "Delicias de queso Hacendado de papaya rellenas de mermelada y de piña rellenas con crema de mango",
+      "oldPrice": "3.75",
+      "newPrice": "3.50"
+    },
+    {
+      "id": "3119",
+      "name": "Pera Conferencia",
+      "oldPrice": "0.42",
+      "newPrice": "0.45"
+    },
+    {
+      "id": "3515",
+      "name": "Medio melón piel de sapo",
+      "oldPrice": "3.48",
+      "newPrice": "3.50"
+    },
+    {
+      "id": "3506",
+      "name": "Melón piel de sapo",
+      "oldPrice": "5.93",
+      "newPrice": "5.81"
+    },
+    {
+      "id": "3830",
+      "name": "Aguacate",
+      "oldPrice": "1.06",
+      "newPrice": "1.12"
+    },
+    {
+      "id": "3076",
+      "name": "Piña",
+      "oldPrice": "4.05",
+      "newPrice": "3.34"
+    },
+    {
+      "id": "3026",
+      "name": "Papaya",
+      "oldPrice": "2.94",
+      "newPrice": "2.79"
+    },
+    {
+      "id": "69173",
+      "name": "Yuca",
+      "oldPrice": "2.18",
+      "newPrice": "2.08"
+    },
+    {
+      "id": "69079",
+      "name": "Cebollas",
       "oldPrice": "3.00",
-      "newPrice": "3.05"
-    },
-    {
-      "id": "64166",
-      "name": "Medios cocos helados Hacendado",
-      "oldPrice": "2.70",
       "newPrice": "2.80"
     },
     {
-      "id": "24608",
-      "name": "Gambón grande congelado",
-      "oldPrice": "18.00",
-      "newPrice": "15.90"
+      "id": "69089",
+      "name": "Cebollas",
+      "oldPrice": "1.50",
+      "newPrice": "1.40"
     },
     {
-      "id": "13913",
-      "name": "Dentífrico Pro-Expert Oral-B sabor menta especiada",
-      "oldPrice": "2.50",
-      "newPrice": "2.85"
+      "id": "69297",
+      "name": "Ajos morados",
+      "oldPrice": "1.85",
+      "newPrice": "1.70"
     },
     {
-      "id": "73999",
-      "name": "Dentífrico Max Fresh Colgate sabor menta fresca",
-      "oldPrice": "2.25",
-      "newPrice": "2.85"
+      "id": "69968",
+      "name": "Tomate canario",
+      "oldPrice": "0.37",
+      "newPrice": "0.40"
     },
     {
-      "id": "47554",
-      "name": "Protegeslip Flexiform Carefree Cotton feel regular + tanga",
-      "oldPrice": "1.55",
-      "newPrice": "1.90"
+      "id": "69487",
+      "name": "Rama de Tomates",
+      "oldPrice": "1.92",
+      "newPrice": "1.98"
+    },
+    {
+      "id": "69444",
+      "name": "Tomate rosa",
+      "oldPrice": "1.56",
+      "newPrice": "1.60"
+    },
+    {
+      "id": "69310",
+      "name": "Pimiento rojo",
+      "oldPrice": "0.96",
+      "newPrice": "0.99"
+    },
+    {
+      "id": "69338",
+      "name": "Calabacín verde",
+      "oldPrice": "0.74",
+      "newPrice": "0.76"
+    },
+    {
+      "id": "69220",
+      "name": "Coliflor",
+      "oldPrice": "2.54",
+      "newPrice": "2.46"
+    },
+    {
+      "id": "69251",
+      "name": "Col lombarda",
+      "oldPrice": "2.14",
+      "newPrice": "2.06"
+    },
+    {
+      "id": "69580",
+      "name": "Brócoli",
+      "oldPrice": "1.22",
+      "newPrice": "1.19"
+    },
+    {
+      "id": "69038",
+      "name": "Nabicol",
+      "oldPrice": "0.84",
+      "newPrice": "0.81"
+    },
+    {
+      "id": "20716",
+      "name": "Mantequilla sin sal añadida Hacendado",
+      "oldPrice": "2.05",
+      "newPrice": "1.95"
+    },
+    {
+      "id": "20722",
+      "name": "Mantequilla con sal Hacendado",
+      "oldPrice": "2.05",
+      "newPrice": "1.95"
+    },
+    {
+      "id": "22633",
+      "name": "Plato rojo Navidad Bosque Verde",
+      "oldPrice": "2.90",
+      "newPrice": "2.80"
+    },
+    {
+      "id": "22634",
+      "name": "Plato decoración poinsettia Navidad Bosque Verde",
+      "oldPrice": "2.90",
+      "newPrice": "2.80"
+    },
+    {
+      "id": "86351",
+      "name": "Vasos decoración Navidad Bosque Verde reutilizables",
+      "oldPrice": "2.40",
+      "newPrice": "2.25"
     }
   ]
 }
