@@ -1,333 +1,201 @@
 {
-  "lastSync": "2026-12-18T10:23:03.089839",
-  "totalProducts": 4460,
-  "newProductsCount": 13,
+  "lastSync": "2026-12-19T09:54:21.278363",
+  "totalProducts": 4455,
+  "newProductsCount": 1,
   "newProducts": [
     {
-      "id": "3665",
-      "name": "Pierna de pavo",
-      "category": "Carne",
-      "subcategory": "Pavo y otras aves",
-      "photo": "https://prod-mercadona.imgix.net/images/c99c331342b4073ba4d2f2436c22e8b5.jpg?fit=crop&h=300&w=300",
-      "price": "5.72",
-      "unit_size": 0.9,
-      "size_format": "kg",
-      "packaging": "Paquete"
+      "id": "18284",
+      "name": "Jabón de manos Vanilla Noir Deliplus",
+      "category": "Cuidado facial y corporal",
+      "subcategory": "Jabón de manos",
+      "photo": "https://prod-mercadona.imgix.net/images/b9784d1da820e6a6e571aac8e4b7ba27.jpg?fit=crop&h=300&w=300",
+      "price": "1.90",
+      "unit_size": 0.3,
+      "size_format": "l",
+      "packaging": "Bote"
+    }
+  ],
+  "priceChangesCount": 40,
+  "priceChanges": [
+    {
+      "id": "36014",
+      "name": "Turrón blando de almendras Hacendado",
+      "oldPrice": "2.70",
+      "newPrice": "2.40"
     },
     {
-      "id": "3674",
-      "name": "Pavita marinada",
-      "category": "Carne",
-      "subcategory": "Pavo y otras aves",
-      "photo": "https://prod-mercadona.imgix.net/images/eb5a8347a009596e4168ad2317d2e3ed.jpg?fit=crop&h=300&w=300",
-      "price": "26.46",
-      "unit_size": 3.7,
-      "size_format": "kg",
-      "packaging": "Pieza"
+      "id": "36017",
+      "name": "Turrón duro de almendras Hacendado",
+      "oldPrice": "2.75",
+      "newPrice": "2.40"
+    },
+    {
+      "id": "66027",
+      "name": "Cerveza clásica Mahou",
+      "oldPrice": "9.72",
+      "newPrice": "7.20"
+    },
+    {
+      "id": "28775",
+      "name": "Ginebra London Dry Gin Tanqueray",
+      "oldPrice": "13.50",
+      "newPrice": "12.95"
+    },
+    {
+      "id": "28801",
+      "name": "Sidra extra El Gaitero",
+      "oldPrice": "3.60",
+      "newPrice": "3.55"
+    },
+    {
+      "id": "10005",
+      "name": "Chocolate líquido a la taza Hacendado",
+      "oldPrice": "2.25",
+      "newPrice": "1.95"
+    },
+    {
+      "id": "11609",
+      "name": "Cacao en polvo a la taza Hacendado",
+      "oldPrice": "1.85",
+      "newPrice": "1.65"
     },
     {
       "id": "4348",
       "name": "Rellenito de cerdo con huevo, queso y bacon",
-      "category": "Carne",
-      "subcategory": "Cerdo",
-      "photo": "https://prod-mercadona.imgix.net/images/22a266a5a7c0673f274f3ca8b8f127cb.jpg?fit=crop&h=300&w=300",
-      "price": "12.36",
-      "unit_size": 1.2,
-      "size_format": "kg",
-      "packaging": "Pieza"
-    },
-    {
-      "id": "4351",
-      "name": "Solomillo de cerdo marinado con romero",
-      "category": "Carne",
-      "subcategory": "Cerdo",
-      "photo": "https://prod-mercadona.imgix.net/images/262e52a288c695f79759cd48e10f087d.jpg?fit=crop&h=300&w=300",
-      "price": "7.41",
-      "unit_size": 0.78,
-      "size_format": "kg",
-      "packaging": "Pieza"
-    },
-    {
-      "id": "21467",
-      "name": "Cordero para asar",
-      "category": "Carne",
-      "subcategory": "Cordero",
-      "photo": "https://prod-mercadona.imgix.net/images/6a4b7a71ca15c5beea10ef9eb88bf50d.jpg?fit=crop&h=300&w=300",
-      "price": "39.60",
-      "unit_size": 1.8,
-      "size_format": "kg",
-      "packaging": "Bandeja"
-    },
-    {
-      "id": "3555",
-      "name": "Rellenito de vacuno con pasas y piñones",
-      "category": "Carne",
-      "subcategory": "Vacuno",
-      "photo": "https://prod-mercadona.imgix.net/images/2bc6879dede124a626db9dbd25addcd4.jpeg?fit=crop&h=300&w=300",
-      "price": "10.06",
-      "unit_size": 0.78,
-      "size_format": "kg",
-      "packaging": "Paquete"
-    },
-    {
-      "id": "4435",
-      "name": "Pieza solomillo de vacuno añojo para horno",
-      "category": "Carne",
-      "subcategory": "Vacuno",
-      "photo": "https://prod-mercadona.imgix.net/images/481a6dd75753c4eefc8b2193086ea4e5.jpg?fit=crop&h=300&w=300",
-      "price": "45.10",
-      "unit_size": 1.1,
-      "size_format": "kg",
-      "packaging": "Pieza"
-    },
-    {
-      "id": "4313",
-      "name": "Pieza de vacuno añojo para asar horno",
-      "category": "Carne",
-      "subcategory": "Vacuno",
-      "photo": "https://prod-mercadona.imgix.net/images/de268af8c7d36da931926fe72e81d7b3.jpg?fit=crop&h=300&w=300",
-      "price": "23.75",
-      "unit_size": 1.25,
-      "size_format": "kg",
-      "packaging": "Pieza"
-    },
-    {
-      "id": "7325",
-      "name": "Caldo de pescado Hacendado",
-      "category": "Conservas, caldos y cremas",
-      "subcategory": "Caldo líquido",
-      "photo": "https://prod-mercadona.imgix.net/images/449bcde120352282518671422bce0c82.jpg?fit=crop&h=300&w=300",
-      "price": "0.95",
-      "unit_size": 1.0,
-      "size_format": "l",
-      "packaging": "Brik"
-    },
-    {
-      "id": "18750",
-      "name": "Mascarilla facial Navideña Cookie Mask Deliplus con extracto de cacao",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Limpieza de cara",
-      "photo": "https://prod-mercadona.imgix.net/images/de103906e862b0e5000cbcfd5288dce8.jpg?fit=crop&h=300&w=300",
-      "price": "2.00",
-      "unit_size": 1.0,
-      "size_format": "ud",
-      "packaging": "Paquete"
-    },
-    {
-      "id": "69682",
-      "name": "Chalotas",
-      "category": "Fruta y verdura",
-      "subcategory": "Cebolla y ajo",
-      "photo": "https://prod-mercadona.imgix.net/images/6812964c7010c8400d4b2d1202326c98.jpg?fit=crop&h=300&w=300",
-      "price": "1.75",
-      "unit_size": 0.25,
-      "size_format": "kg",
-      "packaging": "Malla"
-    },
-    {
-      "id": "18795",
-      "name": "Detergente ropa jabón natural de Marsella Bosque Verde líquido",
-      "category": "Limpieza y hogar",
-      "subcategory": "Detergente líquido y gel",
-      "photo": "https://prod-mercadona.imgix.net/images/9a6448e00228f0e910d3a07df4b19fbc.jpg?fit=crop&h=300&w=300",
-      "price": "3.50",
-      "unit_size": 3.0,
-      "size_format": "l",
-      "packaging": "Botella"
-    },
-    {
-      "id": "16057",
-      "name": "Surtido mini tortillas de patata Listo para Comer",
-      "category": "Pizzas y platos preparados",
-      "subcategory": "Platos calientes",
-      "photo": "https://prod-mercadona.imgix.net/images/5890d9d6182d9be14af709d34d6e00fc.jpg?fit=crop&h=300&w=300",
-      "price": "18.00",
-      "unit_size": 0.75,
-      "size_format": "kg",
-      "packaging": null
-    }
-  ],
-  "priceChangesCount": 38,
-  "priceChanges": [
-    {
-      "id": "26997",
-      "name": "Refresco Coca-Cola zero azúcar zero cafeína",
-      "oldPrice": "10.80",
-      "newPrice": "11.64"
-    },
-    {
-      "id": "2632",
-      "name": "Carpaccio de vacuno",
-      "oldPrice": "4.10",
-      "newPrice": "3.95"
-    },
-    {
-      "id": "60698",
-      "name": "Salchichón ibérico extra La Hacienda del ibérico lonchas",
-      "oldPrice": "2.30",
-      "newPrice": "1.95"
-    },
-    {
-      "id": "60699",
-      "name": "Chorizo ibérico extra La Hacienda del ibérico lonchas",
-      "oldPrice": "2.30",
-      "newPrice": "1.95"
-    },
-    {
-      "id": "58230",
-      "name": "Surtido de ibéricos La Hacienda del ibérico lonchas",
-      "oldPrice": "6.75",
-      "newPrice": "5.95"
-    },
-    {
-      "id": "18293",
-      "name": "Delicias de queso Hacendado de papaya rellenas de mermelada y de piña rellenas con crema de mango",
-      "oldPrice": "3.75",
-      "newPrice": "3.50"
+      "oldPrice": "12.36",
+      "newPrice": "9.27"
     },
     {
       "id": "3119",
       "name": "Pera Conferencia",
-      "oldPrice": "0.42",
-      "newPrice": "0.45"
+      "oldPrice": "0.45",
+      "newPrice": "0.47"
+    },
+    {
+      "id": "8175",
+      "name": "Manzana roja acidulce",
+      "oldPrice": "0.60",
+      "newPrice": "0.58"
     },
     {
       "id": "3515",
       "name": "Medio melón piel de sapo",
-      "oldPrice": "3.48",
-      "newPrice": "3.50"
+      "oldPrice": "3.50",
+      "newPrice": "3.48"
     },
     {
       "id": "3506",
       "name": "Melón piel de sapo",
-      "oldPrice": "5.93",
-      "newPrice": "5.81"
+      "oldPrice": "5.81",
+      "newPrice": "6.01"
     },
     {
-      "id": "3830",
-      "name": "Aguacate",
-      "oldPrice": "1.06",
-      "newPrice": "1.12"
+      "id": "3238",
+      "name": "Mandarina",
+      "oldPrice": "0.28",
+      "newPrice": "0.30"
     },
     {
-      "id": "3076",
-      "name": "Piña",
-      "oldPrice": "4.05",
-      "newPrice": "3.34"
+      "id": "3050",
+      "name": "Mango",
+      "oldPrice": "2.01",
+      "newPrice": "1.98"
     },
     {
       "id": "3026",
       "name": "Papaya",
-      "oldPrice": "2.94",
-      "newPrice": "2.79"
+      "oldPrice": "2.79",
+      "newPrice": "2.74"
     },
     {
       "id": "69173",
       "name": "Yuca",
-      "oldPrice": "2.18",
-      "newPrice": "2.08"
-    },
-    {
-      "id": "69079",
-      "name": "Cebollas",
-      "oldPrice": "3.00",
-      "newPrice": "2.80"
-    },
-    {
-      "id": "69089",
-      "name": "Cebollas",
-      "oldPrice": "1.50",
-      "newPrice": "1.40"
-    },
-    {
-      "id": "69297",
-      "name": "Ajos morados",
-      "oldPrice": "1.85",
-      "newPrice": "1.70"
-    },
-    {
-      "id": "69968",
-      "name": "Tomate canario",
-      "oldPrice": "0.37",
-      "newPrice": "0.40"
+      "oldPrice": "2.08",
+      "newPrice": "1.98"
     },
     {
       "id": "69487",
       "name": "Rama de Tomates",
-      "oldPrice": "1.92",
-      "newPrice": "1.98"
+      "oldPrice": "1.98",
+      "newPrice": "2.03"
     },
     {
-      "id": "69444",
-      "name": "Tomate rosa",
-      "oldPrice": "1.56",
-      "newPrice": "1.60"
+      "id": "69584",
+      "name": "Pepino",
+      "oldPrice": "0.35",
+      "newPrice": "0.37"
     },
     {
-      "id": "69310",
-      "name": "Pimiento rojo",
-      "oldPrice": "0.96",
-      "newPrice": "0.99"
-    },
-    {
-      "id": "69338",
-      "name": "Calabacín verde",
-      "oldPrice": "0.74",
-      "newPrice": "0.76"
+      "id": "69339",
+      "name": "Calabacín blanco",
+      "oldPrice": "0.86",
+      "newPrice": "0.88"
     },
     {
       "id": "69220",
       "name": "Coliflor",
-      "oldPrice": "2.54",
-      "newPrice": "2.46"
+      "oldPrice": "2.46",
+      "newPrice": "2.34"
     },
     {
       "id": "69251",
       "name": "Col lombarda",
-      "oldPrice": "2.14",
-      "newPrice": "2.06"
+      "oldPrice": "2.06",
+      "newPrice": "2.02"
     },
     {
-      "id": "69580",
-      "name": "Brócoli",
-      "oldPrice": "1.22",
-      "newPrice": "1.19"
+      "id": "69623",
+      "name": "Alcachofa",
+      "oldPrice": "1.02",
+      "newPrice": "0.97"
     },
     {
       "id": "69038",
       "name": "Nabicol",
-      "oldPrice": "0.84",
-      "newPrice": "0.81"
+      "oldPrice": "0.81",
+      "newPrice": "0.84"
     },
     {
-      "id": "20716",
-      "name": "Mantequilla sin sal añadida Hacendado",
-      "oldPrice": "2.05",
-      "newPrice": "1.95"
+      "id": "71314",
+      "name": "Borrador mágico Bosque Verde",
+      "oldPrice": "1.45",
+      "newPrice": "1.40"
     },
     {
-      "id": "20722",
-      "name": "Mantequilla con sal Hacendado",
-      "oldPrice": "2.05",
-      "newPrice": "1.95"
+      "id": "87929",
+      "name": "Boquerón limpio sin cabeza",
+      "oldPrice": "3.45",
+      "newPrice": "3.00"
     },
     {
-      "id": "22633",
-      "name": "Plato rojo Navidad Bosque Verde",
-      "oldPrice": "2.90",
-      "newPrice": "2.80"
+      "id": "87930",
+      "name": "Boquerón limpio sin espina",
+      "oldPrice": "4.00",
+      "newPrice": "3.60"
     },
     {
-      "id": "22634",
-      "name": "Plato decoración poinsettia Navidad Bosque Verde",
-      "oldPrice": "2.90",
-      "newPrice": "2.80"
+      "id": "26981",
+      "name": "Boquerón sin limpiar",
+      "oldPrice": "3.00",
+      "newPrice": "2.63"
     },
     {
-      "id": "86351",
-      "name": "Vasos decoración Navidad Bosque Verde reutilizables",
-      "oldPrice": "2.40",
-      "newPrice": "2.25"
+      "id": "85708",
+      "name": "Polvorón de almendra La Muralla",
+      "oldPrice": "0.25",
+      "newPrice": "0.22"
+    },
+    {
+      "id": "85717",
+      "name": "Rosco de vino y almendra La Muralla",
+      "oldPrice": "0.19",
+      "newPrice": "0.17"
+    },
+    {
+      "id": "85701",
+      "name": "Mantecado casero La Muralla",
+      "oldPrice": "0.30",
+      "newPrice": "0.27"
     }
   ]
 }
