@@ -1,150 +1,520 @@
 {
-  "lastSync": "2026-12-20T09:57:46.760536",
-  "totalProducts": 4347,
-  "newProductsCount": 4,
+  "lastSync": "2026-12-21T11:35:23.827435",
+  "totalProducts": 4249,
+  "newProductsCount": 104,
   "newProducts": [
     {
-      "id": "18244",
-      "name": "Golosinas Foam Mix Hacendado",
-      "category": "Azúcar, caramelos y chocolate",
-      "subcategory": "Golosinas",
-      "photo": "https://prod-mercadona.imgix.net/images/843b47a8a71cc530c61784ceeaa8be12.jpg?fit=crop&h=300&w=300",
-      "price": "1.60",
-      "unit_size": 0.25,
+      "id": "19076",
+      "name": "Vino tinto crianza Pata Negra DO Valdepeñas",
+      "category": "Bodega",
+      "subcategory": "Castilla la Mancha",
+      "photo": "https://prod-mercadona.imgix.net/images/34234a6eaf65bc91a179f3a75c36954b.jpg?fit=crop&h=300&w=300",
+      "price": "1.95",
+      "unit_size": 0.75,
+      "size_format": "l",
+      "packaging": "Botella"
+    },
+    {
+      "id": "24563",
+      "name": "Muesli Crunchy Hacendado con legumbres",
+      "category": "Cereales y galletas",
+      "subcategory": "Cereales integrales y muesli",
+      "photo": "https://prod-mercadona.imgix.net/images/c7100254bee972b4ba4a5733326cac5b.jpg?fit=crop&h=300&w=300",
+      "price": "2.65",
+      "unit_size": 0.4,
       "size_format": "kg",
       "packaging": "Paquete"
     },
     {
-      "id": "17644",
-      "name": "Longaniza ibérica La Hacienda del Ibérico",
-      "category": "Charcutería y quesos",
-      "subcategory": "Salchichón",
-      "photo": "https://prod-mercadona.imgix.net/images/c4bc6f5afaabcf95b0340d05bdad0ed4.jpg?fit=crop&h=300&w=300",
-      "price": "2.00",
-      "unit_size": 0.2,
-      "size_format": "kg",
-      "packaging": "Pieza"
-    },
-    {
-      "id": "18911",
-      "name": "Bálsamo facial limpiador Facial Clean desmaquilla y limpia poros",
+      "id": "19058",
+      "name": "Parches hidrogel para ojos Nutritivos Deliplus con própolis, miel y ceramidas",
       "category": "Cuidado facial y corporal",
-      "subcategory": "Limpieza de cara",
-      "photo": "https://prod-mercadona.imgix.net/images/e46ab1422026b15d5d77a2758d07435c.jpg?fit=crop&h=300&w=300",
-      "price": "4.50",
-      "unit_size": 0.05,
-      "size_format": "kg",
-      "packaging": "Bote"
+      "subcategory": "Contorno de ojos",
+      "photo": "https://prod-mercadona.imgix.net/images/85c007a44a33251b90ee1cfd92d47046.jpg?fit=crop&h=300&w=300",
+      "price": "1.75",
+      "unit_size": 2.0,
+      "size_format": "ud",
+      "packaging": "Paquete"
     },
     {
-      "id": "18267",
-      "name": "Pintalabios Mate Deliplus 103 caramelo",
-      "category": "Maquillaje",
-      "subcategory": "Pintalabios mate",
-      "photo": "https://prod-mercadona.imgix.net/images/8d39d81e52f6e315621661b82a3b010b.jpg?fit=crop&h=300&w=300",
-      "price": "4.50",
+      "id": "23628",
+      "name": "Guantes de látex Bosque Verde talla pequeña",
+      "category": "Limpieza y hogar",
+      "subcategory": "Guantes",
+      "photo": "https://prod-mercadona.imgix.net/images/2fbb74d3a370e75e846cffe972a96a30.jpg?fit=crop&h=300&w=300",
+      "price": "0.70",
       "unit_size": 1.0,
       "size_format": "ud",
+      "packaging": "Paquete"
+    },
+    {
+      "id": "23629",
+      "name": "Guantes de látex Bosque Verde talla mediana",
+      "category": "Limpieza y hogar",
+      "subcategory": "Guantes",
+      "photo": "https://prod-mercadona.imgix.net/images/a34db227eebc5b646da0acad03e6f89b.jpg?fit=crop&h=300&w=300",
+      "price": "0.70",
+      "unit_size": 1.0,
+      "size_format": "ud",
+      "packaging": "Paquete"
+    },
+    {
+      "id": "23630",
+      "name": "Guantes de látex Bosque Verde talla grande",
+      "category": "Limpieza y hogar",
+      "subcategory": "Guantes",
+      "photo": "https://prod-mercadona.imgix.net/images/42b859acd498797f12ced0679016a20f.jpg?fit=crop&h=300&w=300",
+      "price": "0.70",
+      "unit_size": 1.0,
+      "size_format": "ud",
+      "packaging": "Paquete"
+    },
+    {
+      "id": "71398",
+      "name": "Guantes 100% nitrilo Bosque Verde talla mediana",
+      "category": "Limpieza y hogar",
+      "subcategory": "Guantes",
+      "photo": "https://prod-mercadona.imgix.net/images/9611024dad30c9bb631e164c9285865e.jpg?fit=crop&h=300&w=300",
+      "price": "1.95",
+      "unit_size": 1.0,
+      "size_format": "ud",
+      "packaging": "Paquete"
+    },
+    {
+      "id": "71399",
+      "name": "Guantes 100% nitrilo Bosque Verde talla grande",
+      "category": "Limpieza y hogar",
+      "subcategory": "Guantes",
+      "photo": "https://prod-mercadona.imgix.net/images/dc9304ab539a6f2d1c8fe47cd726fefc.jpg?fit=crop&h=300&w=300",
+      "price": "1.95",
+      "unit_size": 1.0,
+      "size_format": "ud",
+      "packaging": "Paquete"
+    },
+    {
+      "id": "43315",
+      "name": "Limpiahogar Aloe Vera Bosque Verde concentrado",
+      "category": "Limpieza y hogar",
+      "subcategory": "Limpiahogar",
+      "photo": "https://prod-mercadona.imgix.net/images/c52b4600f2909ecd893824fd423e58a7.jpg?fit=crop&h=300&w=300",
+      "price": "2.15",
+      "unit_size": 1.5,
+      "size_format": "l",
+      "packaging": "Botella"
+    },
+    {
+      "id": "13236",
+      "name": "Pollo teriyaki",
+      "category": "Pizzas y platos preparados",
+      "subcategory": "Platos calientes",
+      "photo": "https://prod-mercadona.imgix.net/images/6d5527d54fd9c0d634759c308779ff5e.jpeg?fit=crop&h=300&w=300",
+      "price": "5.00",
+      "unit_size": 0.3,
+      "size_format": "kg",
+      "packaging": "Bol"
+    },
+    {
+      "id": "13235",
+      "name": "Noodles Yakisoba con carne y verduras",
+      "category": "Pizzas y platos preparados",
+      "subcategory": "Platos calientes",
+      "photo": "https://prod-mercadona.imgix.net/images/fc26c39dd1a77b50d810307230fddeaa.jpeg?fit=crop&h=300&w=300",
+      "price": "4.50",
+      "unit_size": 0.3,
+      "size_format": "kg",
+      "packaging": "Bol"
+    },
+    {
+      "id": "13243",
+      "name": "Salmón con verduras Listo para Comer",
+      "category": "Pizzas y platos preparados",
+      "subcategory": "Platos calientes",
+      "photo": "https://prod-mercadona.imgix.net/images/441868df8a6387963157125bf8b11519.jpeg?fit=crop&h=300&w=300",
+      "price": "5.75",
+      "unit_size": 0.4,
+      "size_format": "kg",
+      "packaging": "Bol"
+    },
+    {
+      "id": "86686",
+      "name": "Surtido de canapés congelados Listo para Comer",
+      "category": "Pizzas y platos preparados",
+      "subcategory": "Platos fríos",
+      "photo": "https://prod-mercadona.imgix.net/images/45e84682219661bc4dabd33c9c166171.jpg?fit=crop&h=300&w=300",
+      "price": "17.00",
+      "unit_size": 0.275,
+      "size_format": "kg",
+      "packaging": "Bandeja"
+    },
+    {
+      "id": "13237",
+      "name": "Poke salmón",
+      "category": "Pizzas y platos preparados",
+      "subcategory": "Platos fríos",
+      "photo": "https://prod-mercadona.imgix.net/images/f6b031c42619fb91198aa9fe406c69a8.jpg?fit=crop&h=300&w=300",
+      "price": "5.50",
+      "unit_size": 0.4,
+      "size_format": "kg",
+      "packaging": "Bol"
+    },
+    {
+      "id": "13232",
+      "name": "Surtido sushi Bento grande",
+      "category": "Pizzas y platos preparados",
+      "subcategory": "Platos fríos",
+      "photo": "https://prod-mercadona.imgix.net/images/632e6a6d74137f0b872ac970f9cc12d8.jpg?fit=crop&h=300&w=300",
+      "price": "10.75",
+      "unit_size": 0.31,
+      "size_format": "kg",
+      "packaging": "Bandeja"
+    },
+    {
+      "id": "13233",
+      "name": "Surtido sushi Bento pequeño",
+      "category": "Pizzas y platos preparados",
+      "subcategory": "Platos fríos",
+      "photo": "https://prod-mercadona.imgix.net/images/5b3d69558d76a35d8edf3243f7c60d5d.jpg?fit=crop&h=300&w=300",
+      "price": "6.75",
+      "unit_size": 0.16,
+      "size_format": "kg",
+      "packaging": "Bandeja"
+    },
+    {
+      "id": "13234",
+      "name": "Surtido sushi Bento mix",
+      "category": "Pizzas y platos preparados",
+      "subcategory": "Platos fríos",
+      "photo": "https://prod-mercadona.imgix.net/images/33dd4ed0bd6aa6d454326d9f8d1dd31b.jpg?fit=crop&h=300&w=300",
+      "price": "8.75",
+      "unit_size": 0.35,
+      "size_format": "kg",
+      "packaging": "Bandeja"
+    },
+    {
+      "id": "13242",
+      "name": "Ensalada de marisco Listo para Comer",
+      "category": "Pizzas y platos preparados",
+      "subcategory": "Platos fríos",
+      "photo": "https://prod-mercadona.imgix.net/images/0998c7ae9592a3f023f510c4a89431c3.jpeg?fit=crop&h=300&w=300",
+      "price": "5.50",
+      "unit_size": 0.3,
+      "size_format": "kg",
+      "packaging": "Bol"
+    },
+    {
+      "id": "13251",
+      "name": "Brioche Listo para Comer",
+      "category": "Pizzas y platos preparados",
+      "subcategory": "Platos fríos",
+      "photo": "https://prod-mercadona.imgix.net/images/98e2aa19fc128b651e97c34c8f75b47d.jpeg?fit=crop&h=300&w=300",
+      "price": "3.00",
+      "unit_size": 0.16,
+      "size_format": "kg",
+      "packaging": null
+    },
+    {
+      "id": "68172",
+      "name": "Gelatina sabor fresa Hacendado",
+      "category": "Postres y yogures",
+      "subcategory": "Gelatina",
+      "photo": "https://prod-mercadona.imgix.net/images/ed9e075eb696bab404282ed7088d42db.jpg?fit=crop&h=300&w=300",
+      "price": "1.00",
+      "unit_size": 0.6,
+      "size_format": "kg",
+      "packaging": "Pack-6"
+    },
+    {
+      "id": "52488",
+      "name": "Gelatina sabor a frutos silvestres +Proteínas 10 g 0% azúcar",
+      "category": "Postres y yogures",
+      "subcategory": "Gelatina",
+      "photo": "https://prod-mercadona.imgix.net/images/5c50c837dc5cd5e8efe4425971c2cf83.jpg?fit=crop&h=300&w=300",
+      "price": "1.55",
+      "unit_size": 0.4,
+      "size_format": "kg",
+      "packaging": null
+    },
+    {
+      "id": "35683",
+      "name": "Gelatina 0% azúcar sabores fresa, mandarina y limón Hacendado",
+      "category": "Postres y yogures",
+      "subcategory": "Gelatina",
+      "photo": "https://prod-mercadona.imgix.net/images/5241a91d73e1277f5ee5a309ba5d0036.jpg?fit=crop&h=300&w=300",
+      "price": "1.00",
+      "unit_size": 0.6,
+      "size_format": "kg",
+      "packaging": "Pack-6"
+    },
+    {
+      "id": "86333",
+      "name": "Gelatina 0% azúcar sabor cereza, cola y sandía Hacendado",
+      "category": "Postres y yogures",
+      "subcategory": "Gelatina",
+      "photo": "https://prod-mercadona.imgix.net/images/c58199eaef14c038202fda1e5f1d3198.jpg?fit=crop&h=300&w=300",
+      "price": "1.00",
+      "unit_size": 0.6,
+      "size_format": "kg",
+      "packaging": null
+    },
+    {
+      "id": "21979",
+      "name": "Gelatina sabores mango maracuyá, guayaba y piña coco Hacendado",
+      "category": "Postres y yogures",
+      "subcategory": "Gelatina",
+      "photo": "https://prod-mercadona.imgix.net/images/b22d1a37fc8c9e1d43b9e5b29d4366c8.jpg?fit=crop&h=300&w=300",
+      "price": "1.00",
+      "unit_size": 0.6,
+      "size_format": "kg",
+      "packaging": null
+    },
+    {
+      "id": "20593",
+      "name": "Copa crema de chocolate y nata Hacendado",
+      "category": "Postres y yogures",
+      "subcategory": "Otros postres",
+      "photo": "https://prod-mercadona.imgix.net/images/86a9e3679a7856065692ddd588347a54.jpg?fit=crop&h=300&w=300",
+      "price": "1.40",
+      "unit_size": 0.46,
+      "size_format": "kg",
+      "packaging": "Pack-4"
+    },
+    {
+      "id": "68354",
+      "name": "Arroz con leche Hacendado",
+      "category": "Postres y yogures",
+      "subcategory": "Otros postres",
+      "photo": "https://prod-mercadona.imgix.net/images/ad0433518327b7e4e1a4305c8710d524.jpg?fit=crop&h=300&w=300",
+      "price": "1.30",
+      "unit_size": 0.52,
+      "size_format": "kg",
+      "packaging": "Pack-4"
+    },
+    {
+      "id": "18336",
+      "name": "Mousse de chocolate Hacendado",
+      "category": "Postres y yogures",
+      "subcategory": "Otros postres",
+      "photo": "https://prod-mercadona.imgix.net/images/e651c51afb3809aa73aedde74df950cd.jpg?fit=crop&h=300&w=300",
+      "price": "1.15",
+      "unit_size": 0.24,
+      "size_format": "kg",
+      "packaging": null
+    },
+    {
+      "id": "68170",
+      "name": "Tiramisú Hacendado",
+      "category": "Postres y yogures",
+      "subcategory": "Otros postres",
+      "photo": "https://prod-mercadona.imgix.net/images/6271f659305063f66b0a337037852e8a.jpg?fit=crop&h=300&w=300",
+      "price": "1.35",
+      "unit_size": 0.18,
+      "size_format": "kg",
+      "packaging": "Pack-2"
+    },
+    {
+      "id": "28496",
+      "name": "Yogur azucarado YogoMix Hacendado variado de copos maíz, bolitas y disquitos chocolateados",
+      "category": "Postres y yogures",
+      "subcategory": "Otros postres",
+      "photo": "https://prod-mercadona.imgix.net/images/86ff4a6e522887568906fc90a3fce702.jpg?fit=crop&h=300&w=300",
+      "price": "3.10",
+      "unit_size": 0.9,
+      "size_format": "kg",
+      "packaging": null
+    },
+    {
+      "id": "20499",
+      "name": "Yogur azucarado YogoMix Bolitas Hacendado con bolitas chocolateadas",
+      "category": "Postres y yogures",
+      "subcategory": "Otros postres",
+      "photo": "https://prod-mercadona.imgix.net/images/227dce4cf89593cfbc863920215b161c.jpg?fit=crop&h=300&w=300",
+      "price": "1.30",
+      "unit_size": 0.3,
+      "size_format": "kg",
       "packaging": null
     }
   ],
-  "priceChangesCount": 16,
+  "priceChangesCount": 33,
   "priceChanges": [
     {
-      "id": "3132",
-      "name": "Plátano macho",
-      "oldPrice": "0.84",
-      "newPrice": "0.81"
+      "id": "24547",
+      "name": "Bebida energética Red Bull",
+      "oldPrice": "10.64",
+      "newPrice": "8.00"
     },
     {
-      "id": "3119",
-      "name": "Pera Conferencia",
-      "oldPrice": "0.47",
-      "newPrice": "0.49"
+      "id": "16461",
+      "name": "Tónica original Schweppes",
+      "oldPrice": "1.60",
+      "newPrice": "1.99"
+    },
+    {
+      "id": "66332",
+      "name": "Frizzante blanco verdejo DulZ.Ze",
+      "oldPrice": "2.70",
+      "newPrice": "2.50"
+    },
+    {
+      "id": "19846",
+      "name": "Cacao soluble ColaCao original",
+      "oldPrice": "14.95",
+      "newPrice": "17.00"
+    },
+    {
+      "id": "21985",
+      "name": "Cacao soluble instantáneo Nesquik",
+      "oldPrice": "12.95",
+      "newPrice": "16.15"
+    },
+    {
+      "id": "18235",
+      "name": "Cacao soluble instantáneo Nesquik",
+      "oldPrice": "6.75",
+      "newPrice": "5.75"
+    },
+    {
+      "id": "11753",
+      "name": "Café molido natural Bonka",
+      "oldPrice": "3.25",
+      "newPrice": "3.95"
+    },
+    {
+      "id": "11715",
+      "name": "Café molido Colombia Hacendado",
+      "oldPrice": "3.60",
+      "newPrice": "3.50"
+    },
+    {
+      "id": "11136",
+      "name": "Café soluble natural Nescafé classic",
+      "oldPrice": "6.95",
+      "newPrice": "7.95"
+    },
+    {
+      "id": "11101",
+      "name": "Café soluble descafeinado Nescafé classic",
+      "oldPrice": "6.95",
+      "newPrice": "7.95"
+    },
+    {
+      "id": "51073",
+      "name": "Queso untar original Philadelphia",
+      "oldPrice": "2.90",
+      "newPrice": "1.95"
+    },
+    {
+      "id": "51079",
+      "name": "Queso untar light Philadelphia",
+      "oldPrice": "2.90",
+      "newPrice": "1.95"
+    },
+    {
+      "id": "9938",
+      "name": "Eau de parfum mujer Rouge My Soul",
+      "oldPrice": "9.50",
+      "newPrice": "10.00"
+    },
+    {
+      "id": "24063",
+      "name": "Eau de parfum mujer Rubis My Soul",
+      "oldPrice": "13.00",
+      "newPrice": "9.00"
+    },
+    {
+      "id": "18257",
+      "name": "Eau de parfum hombre Noite My Soul",
+      "oldPrice": "13.00",
+      "newPrice": "9.00"
+    },
+    {
+      "id": "24062",
+      "name": "Eau de parfum hombre Virent My Soul",
+      "oldPrice": "13.00",
+      "newPrice": "9.00"
+    },
+    {
+      "id": "18183",
+      "name": "Lote hombre Faris Aqua Royale",
+      "oldPrice": "8.00",
+      "newPrice": "6.00"
+    },
+    {
+      "id": "16263",
+      "name": "Perlas Sol Deliplus",
+      "oldPrice": "3.90",
+      "newPrice": "4.00"
+    },
+    {
+      "id": "3824",
+      "name": "Banana",
+      "oldPrice": "0.19",
+      "newPrice": "0.26"
     },
     {
       "id": "8177",
       "name": "Manzana roja dulce",
-      "oldPrice": "0.42",
-      "newPrice": "0.40"
-    },
-    {
-      "id": "3172",
-      "name": "Pera Limonera",
-      "oldPrice": "0.53",
+      "oldPrice": "0.40",
       "newPrice": "0.50"
     },
     {
-      "id": "3515",
-      "name": "Medio melón piel de sapo",
-      "oldPrice": "3.48",
-      "newPrice": "3.50"
+      "id": "8280",
+      "name": "Manzanas rojas dulces",
+      "oldPrice": "2.70",
+      "newPrice": "3.30"
     },
     {
-      "id": "3506",
-      "name": "Melón piel de sapo",
-      "oldPrice": "6.01",
-      "newPrice": "6.08"
-    },
-    {
-      "id": "3076",
-      "name": "Piña",
-      "oldPrice": "3.34",
-      "newPrice": "3.28"
-    },
-    {
-      "id": "3050",
-      "name": "Mango",
-      "oldPrice": "1.98",
-      "newPrice": "1.95"
-    },
-    {
-      "id": "3026",
-      "name": "Papaya",
-      "oldPrice": "2.74",
-      "newPrice": "2.79"
-    },
-    {
-      "id": "69173",
-      "name": "Yuca",
-      "oldPrice": "1.98",
-      "newPrice": "1.85"
-    },
-    {
-      "id": "69937",
-      "name": "Tomate ensalada",
-      "oldPrice": "0.50",
-      "newPrice": "0.53"
-    },
-    {
-      "id": "69487",
-      "name": "Rama de Tomates",
-      "oldPrice": "2.03",
-      "newPrice": "2.08"
-    },
-    {
-      "id": "69444",
-      "name": "Tomate rosa",
-      "oldPrice": "1.60",
-      "newPrice": "1.63"
-    },
-    {
-      "id": "69220",
-      "name": "Coliflor",
-      "oldPrice": "2.34",
-      "newPrice": "2.32"
-    },
-    {
-      "id": "69251",
-      "name": "Col lombarda",
-      "oldPrice": "2.02",
-      "newPrice": "2.10"
-    },
-    {
-      "id": "69347",
-      "name": "Berenjena rayada",
-      "oldPrice": "1.03",
+      "id": "69581",
+      "name": "Cogollos de lechuga",
+      "oldPrice": "1.05",
       "newPrice": "1.00"
+    },
+    {
+      "id": "69139",
+      "name": "Cebollas tiernas",
+      "oldPrice": "1.70",
+      "newPrice": "1.50"
+    },
+    {
+      "id": "69976",
+      "name": "Tomates negros",
+      "oldPrice": "2.60",
+      "newPrice": "2.20"
+    },
+    {
+      "id": "10505",
+      "name": "Leche semidesnatada Asturiana",
+      "oldPrice": "10.02",
+      "newPrice": "10.74"
+    },
+    {
+      "id": "10502",
+      "name": "Leche semidesnatada Asturiana",
+      "oldPrice": "1.67",
+      "newPrice": "1.79"
+    },
+    {
+      "id": "10516",
+      "name": "Leche desnatada Asturiana",
+      "oldPrice": "9.72",
+      "newPrice": "10.38"
+    },
+    {
+      "id": "10599",
+      "name": "Leche desnatada Asturiana",
+      "oldPrice": "1.62",
+      "newPrice": "1.73"
+    },
+    {
+      "id": "10504",
+      "name": "Leche entera Asturiana",
+      "oldPrice": "11.34",
+      "newPrice": "11.82"
+    },
+    {
+      "id": "10506",
+      "name": "Leche entera Asturiana",
+      "oldPrice": "1.89",
+      "newPrice": "1.97"
     }
   ]
 }
