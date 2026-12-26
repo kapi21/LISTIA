@@ -1,139 +1,302 @@
 {
-  "lastSync": "2026-12-25T11:22:36.928840",
-  "totalProducts": 4437,
-  "newProductsCount": 3,
+  "lastSync": "2026-12-26T10:51:05.966328",
+  "totalProducts": 4447,
+  "newProductsCount": 14,
   "newProducts": [
     {
-      "id": "15139",
-      "name": "Tabla de quesos franceses Hacendado",
-      "category": "Charcutería y quesos",
-      "subcategory": "Queso curado",
-      "photo": "https://prod-mercadona.imgix.net/images/7c570885220b533556be641b8ffdffe5.jpg?fit=crop&h=300&w=300",
-      "price": "7.90",
-      "unit_size": 0.285,
-      "size_format": "kg",
-      "packaging": "Bandeja"
-    },
-    {
-      "id": "63373",
-      "name": "Torpedos de langostino Hacendado ultracongelados",
-      "category": "Congelados",
-      "subcategory": "Pescado rebozado",
-      "photo": "https://prod-mercadona.imgix.net/images/c54c418e7db59ccbbcb36fe594bc8060.jpg?fit=crop&h=300&w=300",
-      "price": "3.95",
-      "unit_size": 0.18,
+      "id": "65327",
+      "name": "Caramelos regaliz mentol Respiral Halls",
+      "category": "Azúcar, caramelos y chocolate",
+      "subcategory": "Caramelos",
+      "photo": "https://prod-mercadona.imgix.net/images/c574db59bf527230b58d84817689ba94.jpg?fit=crop&h=300&w=300",
+      "price": "1.95",
+      "unit_size": 0.15,
       "size_format": "kg",
       "packaging": "Paquete"
     },
     {
-      "id": "52768",
-      "name": "Caldo de cocido Hacendado",
-      "category": "Conservas, caldos y cremas",
-      "subcategory": "Caldo líquido",
-      "photo": "https://prod-mercadona.imgix.net/images/762a051f468a2dced13c644370dd5978.jpg?fit=crop&h=300&w=300",
-      "price": "0.90",
+      "id": "18243",
+      "name": "Golosinas nubes bañadas al cacao Choc Mallows Hacendado",
+      "category": "Azúcar, caramelos y chocolate",
+      "subcategory": "Golosinas",
+      "photo": "https://prod-mercadona.imgix.net/images/13aa4461190c6f82e2cf34b18547a27e.jpg?fit=crop&h=300&w=300",
+      "price": "1.20",
+      "unit_size": 0.08,
+      "size_format": "kg",
+      "packaging": "Paquete"
+    },
+    {
+      "id": "24532",
+      "name": "Frizzante dulce sin alcohol Piccolo Giovanni",
+      "category": "Bodega",
+      "subcategory": "Vino lambrusco y espumoso",
+      "photo": "https://prod-mercadona.imgix.net/images/7d2c73e457a9aa3090df609272f5044d.jpeg?fit=crop&h=300&w=300",
+      "price": "2.60",
+      "unit_size": 0.75,
+      "size_format": "l",
+      "packaging": "Botella"
+    },
+    {
+      "id": "8980",
+      "name": "Recambios cepillo dental eléctrico Oral-B Pro Precision Clean",
+      "category": "Cuidado facial y corporal",
+      "subcategory": "Cepillo de dientes",
+      "photo": "https://prod-mercadona.imgix.net/images/bd1bcae7bcb7a913c659f0f9be976df1.jpg?fit=crop&h=300&w=300",
+      "price": "13.50",
+      "unit_size": 1.0,
+      "size_format": "ud",
+      "packaging": "Paquete"
+    },
+    {
+      "id": "3322",
+      "name": "Uva blanca sin semillas Nochevieja reloj",
+      "category": "Fruta y verdura",
+      "subcategory": "Plátano y uva",
+      "photo": "https://prod-mercadona.imgix.net/images/e423bcd0e01498972705a3d2afeddd2e.jpg?fit=crop&h=300&w=300",
+      "price": "1.30",
+      "unit_size": 1.0,
+      "size_format": "ud",
+      "packaging": "Bandeja"
+    },
+    {
+      "id": "31310",
+      "name": "Huevos de gallinas camperas",
+      "category": "Huevos, leche y mantequilla",
+      "subcategory": "Huevos",
+      "photo": "https://prod-mercadona.imgix.net/images/91e31618d31b0cf31818de4e76dcc031.jpg?fit=crop&h=300&w=300",
+      "price": "1.95",
+      "unit_size": 6.0,
+      "size_format": "ud",
+      "packaging": "Paquete"
+    },
+    {
+      "id": "39394",
+      "name": "Zumo de tomate Hacendado",
+      "category": "Zumos",
+      "subcategory": "Otros sabores",
+      "photo": "https://prod-mercadona.imgix.net/images/41b7d0f0d220d1e6e7a30bae3399fbbb.jpg?fit=crop&h=300&w=300",
+      "price": "1.05",
       "unit_size": 1.0,
       "size_format": "l",
       "packaging": "Brik"
+    },
+    {
+      "id": "39403",
+      "name": "Zumo de manzana Hacendado",
+      "category": "Zumos",
+      "subcategory": "Otros sabores",
+      "photo": "https://prod-mercadona.imgix.net/images/76d998fbd9e8ebdd2c8f563908b4ed6d.jpg?fit=crop&h=300&w=300",
+      "price": "0.80",
+      "unit_size": 1.0,
+      "size_format": "l",
+      "packaging": "Brik"
+    },
+    {
+      "id": "39404",
+      "name": "Zumo de manzana Hacendado",
+      "category": "Zumos",
+      "subcategory": "Otros sabores",
+      "photo": "https://prod-mercadona.imgix.net/images/c9a55af574a1324371f989bf36df87e3.jpg?fit=crop&h=300&w=300",
+      "price": "1.30",
+      "unit_size": 1.2,
+      "size_format": "l",
+      "packaging": null
+    },
+    {
+      "id": "39643",
+      "name": "Néctar de maracuyá Hacendado fruta de la pasión, mango, uva y manzana",
+      "category": "Zumos",
+      "subcategory": "Otros sabores",
+      "photo": "https://prod-mercadona.imgix.net/images/3113b30c00460aa939585031fb4a53de.jpg?fit=crop&h=300&w=300",
+      "price": "1.50",
+      "unit_size": 1.0,
+      "size_format": "l",
+      "packaging": "Brik"
+    },
+    {
+      "id": "39132",
+      "name": "Bebida de mango Hacendado sin azúcares añadidos",
+      "category": "Zumos",
+      "subcategory": "Otros sabores",
+      "photo": "https://prod-mercadona.imgix.net/images/987871ff4c73a5d86dabdb4bed9a2c04.jpg?fit=crop&h=300&w=300",
+      "price": "1.25",
+      "unit_size": 1.0,
+      "size_format": "l",
+      "packaging": "Brik"
+    },
+    {
+      "id": "39604",
+      "name": "Bebida de pomelo Hacendado sin azúcares añadidos",
+      "category": "Zumos",
+      "subcategory": "Otros sabores",
+      "photo": "https://prod-mercadona.imgix.net/images/ee3870b02b17cec3a29a18a8a50ee13e.jpg?fit=crop&h=300&w=300",
+      "price": "1.30",
+      "unit_size": 1.0,
+      "size_format": "l",
+      "packaging": "Brik"
+    },
+    {
+      "id": "39280",
+      "name": "Néctar de guayaba Hacendado",
+      "category": "Zumos",
+      "subcategory": "Otros sabores",
+      "photo": "https://prod-mercadona.imgix.net/images/0387601ec7043ab95b69e38a4429f276.jpg?fit=crop&h=300&w=300",
+      "price": "1.30",
+      "unit_size": 1.0,
+      "size_format": "l",
+      "packaging": "Brik"
+    },
+    {
+      "id": "17773",
+      "name": "Zumo de manzana Hacendado",
+      "category": "Zumos",
+      "subcategory": "Otros sabores",
+      "photo": "https://prod-mercadona.imgix.net/images/e1c12a223516a3fb11e5d2ae7d819fac.jpg?fit=crop&h=300&w=300",
+      "price": "1.70",
+      "unit_size": 1.0,
+      "size_format": "l",
+      "packaging": "Botella"
     }
   ],
-  "priceChangesCount": 16,
+  "priceChangesCount": 23,
   "priceChanges": [
     {
-      "id": "3132",
-      "name": "Plátano macho",
-      "oldPrice": "0.75",
-      "newPrice": "0.78"
+      "id": "66447",
+      "name": "Cerveza Amstel",
+      "oldPrice": "5.88",
+      "newPrice": "6.84"
     },
     {
-      "id": "8177",
-      "name": "Manzana roja dulce",
-      "oldPrice": "0.60",
-      "newPrice": "0.78"
+      "id": "28775",
+      "name": "Ginebra London Dry Gin Tanqueray",
+      "oldPrice": "12.95",
+      "newPrice": "13.50"
     },
     {
-      "id": "3170",
-      "name": "Pera Ercolina",
-      "oldPrice": "0.29",
-      "newPrice": "0.26"
+      "id": "28604",
+      "name": "Whisky escocés Ballantine's",
+      "oldPrice": "12.95",
+      "newPrice": "12.50"
     },
     {
-      "id": "3506",
-      "name": "Melón piel de sapo",
-      "oldPrice": "6.32",
-      "newPrice": "6.38"
+      "id": "3119",
+      "name": "Pera Conferencia",
+      "oldPrice": "0.47",
+      "newPrice": "0.49"
     },
     {
-      "id": "3238",
-      "name": "Mandarina",
-      "oldPrice": "0.30",
-      "newPrice": "0.32"
+      "id": "3021",
+      "name": "Manzana Granny Smith",
+      "oldPrice": "0.53",
+      "newPrice": "0.55"
+    },
+    {
+      "id": "3076",
+      "name": "Piña",
+      "oldPrice": "3.20",
+      "newPrice": "3.22"
+    },
+    {
+      "id": "3050",
+      "name": "Mango",
+      "oldPrice": "1.77",
+      "newPrice": "1.80"
     },
     {
       "id": "3026",
       "name": "Papaya",
-      "oldPrice": "2.84",
-      "newPrice": "2.89"
+      "oldPrice": "2.89",
+      "newPrice": "2.84"
     },
     {
       "id": "3915",
       "name": "Granada",
-      "oldPrice": "1.35",
-      "newPrice": "1.38"
+      "oldPrice": "1.38",
+      "newPrice": "1.35"
     },
     {
-      "id": "69239",
-      "name": "Batata",
-      "oldPrice": "1.05",
-      "newPrice": "1.02"
+      "id": "3914",
+      "name": "Kaki",
+      "oldPrice": "0.68",
+      "newPrice": "0.65"
     },
     {
-      "id": "69968",
-      "name": "Tomate canario",
-      "oldPrice": "0.37",
-      "newPrice": "0.40"
+      "id": "69066",
+      "name": "Patata",
+      "oldPrice": "0.44",
+      "newPrice": "0.46"
+    },
+    {
+      "id": "69173",
+      "name": "Yuca",
+      "oldPrice": "2.24",
+      "newPrice": "2.28"
+    },
+    {
+      "id": "69937",
+      "name": "Tomate ensalada",
+      "oldPrice": "0.53",
+      "newPrice": "0.55"
     },
     {
       "id": "69487",
       "name": "Rama de Tomates",
-      "oldPrice": "2.00",
-      "newPrice": "1.90"
+      "oldPrice": "1.90",
+      "newPrice": "1.79"
+    },
+    {
+      "id": "69444",
+      "name": "Tomate rosa",
+      "oldPrice": "1.77",
+      "newPrice": "1.80"
     },
     {
       "id": "69584",
       "name": "Pepino",
-      "oldPrice": "0.35",
-      "newPrice": "0.37"
+      "oldPrice": "0.37",
+      "newPrice": "0.35"
     },
     {
-      "id": "69310",
-      "name": "Pimiento rojo",
-      "oldPrice": "0.99",
-      "newPrice": "0.96"
-    },
-    {
-      "id": "69338",
-      "name": "Calabacín verde",
-      "oldPrice": "0.76",
-      "newPrice": "0.74"
+      "id": "69339",
+      "name": "Calabacín blanco",
+      "oldPrice": "0.81",
+      "newPrice": "0.79"
     },
     {
       "id": "69220",
       "name": "Coliflor",
-      "oldPrice": "2.46",
-      "newPrice": "2.50"
+      "oldPrice": "2.50",
+      "newPrice": "2.60"
     },
     {
-      "id": "69251",
-      "name": "Col lombarda",
-      "oldPrice": "2.24",
-      "newPrice": "2.22"
+      "id": "87102",
+      "name": "Huevo hilado",
+      "oldPrice": "3.60",
+      "newPrice": "2.90"
     },
     {
-      "id": "69580",
-      "name": "Brócoli",
-      "oldPrice": "1.16",
-      "newPrice": "1.13"
+      "id": "86351",
+      "name": "Vasos decoración Navidad Bosque Verde reutilizables",
+      "oldPrice": "2.25",
+      "newPrice": "1.80"
+    },
+    {
+      "id": "15985",
+      "name": "Mousse de pescado gato adulto Delikuit",
+      "oldPrice": "2.00",
+      "newPrice": "1.95"
+    },
+    {
+      "id": "15984",
+      "name": "Mousse de carne gato adulto Delikuit",
+      "oldPrice": "2.00",
+      "newPrice": "1.95"
+    },
+    {
+      "id": "16057",
+      "name": "Surtido mini tortillas de patata Listo para Comer",
+      "oldPrice": "18.00",
+      "newPrice": "15.00"
     }
   ]
 }
