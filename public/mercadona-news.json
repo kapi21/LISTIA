@@ -1,496 +1,238 @@
 {
-  "lastSync": "2026-12-30T11:37:20.200462",
-  "totalProducts": 4408,
-  "newProductsCount": 458,
+  "lastSync": "2026-12-31T11:58:45.405107",
+  "totalProducts": 4285,
+  "newProductsCount": 6,
   "newProducts": [
     {
-      "id": "18231",
-      "name": "Aceitunas verdes rellenas de pimiento asado Hacendado",
+      "id": "36434",
+      "name": "Peladillas Hacendado",
       "category": "Aperitivos",
-      "subcategory": "Aceitunas verdes",
-      "photo": "https://prod-mercadona.imgix.net/images/f03a2dc73b2ed2ec2bb503ee4e2da7ee.jpg?fit=crop&h=300&w=300",
-      "price": "3.00",
-      "unit_size": 0.69,
+      "subcategory": "Frutos secos",
+      "photo": "https://prod-mercadona.imgix.net/images/b5748277458de16de0286a157632e6e4.jpg?fit=crop&h=300&w=300",
+      "price": "1.85",
+      "unit_size": 0.15,
       "size_format": "kg",
-      "packaging": null
+      "packaging": "Paquete"
     },
     {
-      "id": "18233",
-      "name": "Aceitunas verdes rellenas de pimiento asado Hacendado",
+      "id": "22974",
+      "name": "Dátiles Medjoul con hueso Hacendado",
       "category": "Aperitivos",
-      "subcategory": "Aceitunas verdes",
-      "photo": "https://prod-mercadona.imgix.net/images/f4b01bb5abc848e8a4db4c9e637231ee.jpg?fit=crop&h=300&w=300",
-      "price": "1.00",
-      "unit_size": 0.23,
+      "subcategory": "Fruta desecada",
+      "photo": "https://prod-mercadona.imgix.net/images/07c62f528382ff2147ddbab0d97cbdac.jpg?fit=crop&h=300&w=300",
+      "price": "4.20",
+      "unit_size": 0.215,
       "size_format": "kg",
-      "packaging": "Bote"
+      "packaging": "Bandeja"
     },
     {
-      "id": "65067",
-      "name": "Chicles gragea menta fuerte sin azúcar Hacendado",
-      "category": "Azúcar, caramelos y chocolate",
-      "subcategory": "Chicles",
-      "photo": "https://prod-mercadona.imgix.net/images/8bd5ad6ecaa372a22181f72fadeee150.jpg?fit=crop&h=300&w=300",
-      "price": "1.95",
-      "unit_size": 0.1,
-      "size_format": "kg",
-      "packaging": "Bote"
-    },
-    {
-      "id": "65165",
-      "name": "Chicles gragea fresa sin azúcar Hacendado",
-      "category": "Azúcar, caramelos y chocolate",
-      "subcategory": "Chicles",
-      "photo": "https://prod-mercadona.imgix.net/images/0b8b1fd18173544070ec5422c5f5c7bb.jpg?fit=crop&h=300&w=300",
-      "price": "1.95",
-      "unit_size": 0.1,
-      "size_format": "kg",
-      "packaging": "Bote"
-    },
-    {
-      "id": "17701",
-      "name": "Turrón chocolate blanco Cookies & Cream Hacendado relleno de crema de galletas y cacao",
+      "id": "36012",
+      "name": "Turrón de chocolate con leche y cacahuete Hacendado con miel y caramelo troceado",
       "category": "Azúcar, caramelos y chocolate",
       "subcategory": "Turrones",
-      "photo": "https://prod-mercadona.imgix.net/images/fe3b50d36c4d53eb157bf0e2b552614c.jpg?fit=crop&h=300&w=300",
-      "price": "2.00",
-      "unit_size": 0.15,
+      "photo": "https://prod-mercadona.imgix.net/images/071ce4236e981144c9141424503a1c37.jpg?fit=crop&h=300&w=300",
+      "price": "1.85",
+      "unit_size": 0.25,
       "size_format": "kg",
       "packaging": "Tableta"
     },
     {
-      "id": "2120",
-      "name": "Medio cochinillo congelado",
-      "category": "Carne",
-      "subcategory": "Carne congelada",
-      "photo": "https://prod-mercadona.imgix.net/images/07339db3baeb4e11700b6479ff8f22fb.jpg?fit=crop&h=300&w=300",
-      "price": "45.90",
-      "unit_size": 3.4,
+      "id": "11873",
+      "name": "Café en cápsula espresso Tassimo",
+      "category": "Cacao, café e infusiones",
+      "subcategory": "Cápsulas compatibles Tassimo",
+      "photo": "https://prod-mercadona.imgix.net/images/fbdca31607b54ee2c519b95a60268942.jpg?fit=crop&h=300&w=300",
+      "price": "5.89",
+      "unit_size": 0.1184,
       "size_format": "kg",
-      "packaging": "Pieza"
+      "packaging": "Paquete"
     },
     {
-      "id": "18177",
-      "name": "Lote mujer Rose Nude Como tú",
+      "id": "11871",
+      "name": "Café con leche en cápsula Tassimo",
+      "category": "Cacao, café e infusiones",
+      "subcategory": "Cápsulas compatibles Tassimo",
+      "photo": "https://prod-mercadona.imgix.net/images/58ab2625f5a94ce3a1b056a0ef4bb0d4.jpg?fit=crop&h=300&w=300",
+      "price": "5.89",
+      "unit_size": 0.184,
+      "size_format": "kg",
+      "packaging": "Paquete"
+    },
+    {
+      "id": "21980",
+      "name": "Compresa de incontinencia mini Deliplus sin alas",
       "category": "Cuidado facial y corporal",
-      "subcategory": "Lotes mujer",
-      "photo": "https://prod-mercadona.imgix.net/images/3775d54206d819ffa7fbfb6b51ba582d.jpg?fit=crop&h=300&w=300",
-      "price": "12.00",
-      "unit_size": 1.0,
+      "subcategory": "Compresas",
+      "photo": "https://prod-mercadona.imgix.net/images/340a4218c7391f18879474489a5c034d.jpg?fit=crop&h=300&w=300",
+      "price": "2.20",
+      "unit_size": 20.0,
       "size_format": "ud",
-      "packaging": null
-    },
-    {
-      "id": "15272",
-      "name": "Corrector fluido Hydra Deliplus 100 porcelana",
-      "category": "Maquillaje",
-      "subcategory": "Correctores y prebase",
-      "photo": "https://prod-mercadona.imgix.net/images/798316eb53840e0c0e91cfc68c495620.jpg?fit=crop&h=300&w=300",
-      "price": "5.00",
-      "unit_size": 0.01,
-      "size_format": "l",
-      "packaging": null
-    },
-    {
-      "id": "18496",
-      "name": "Set de ojos Smokey Deliplus",
-      "category": "Maquillaje",
-      "subcategory": "Máscara de pestañas",
-      "photo": "https://prod-mercadona.imgix.net/images/2f9ba7fcb396014c23fa4526f3ae354d.jpg?fit=crop&h=300&w=300",
-      "price": "7.00",
-      "unit_size": 1.0,
-      "size_format": "ud",
-      "packaging": "Caja"
-    },
-    {
-      "id": "52710",
-      "name": "Bocaditos con pollo, pavo y verduras en salsa gato adulto Lechat Excellence",
-      "category": "Mascotas",
-      "subcategory": "Alimentación húmeda",
-      "photo": "https://prod-mercadona.imgix.net/images/f7b369e5941cec101f1710769c47ca53.jpg?fit=crop&h=300&w=300",
-      "price": "0.70",
-      "unit_size": 0.4,
-      "size_format": "kg",
-      "packaging": "Bote"
-    },
-    {
-      "id": "52711",
-      "name": "Bocaditos con salmón, trucha y verduras en salsa gato adulto Lechat Excellence",
-      "category": "Mascotas",
-      "subcategory": "Alimentación húmeda",
-      "photo": "https://prod-mercadona.imgix.net/images/7b3ad728d68666008f7f4b4ecda401ce.jpg?fit=crop&h=300&w=300",
-      "price": "0.70",
-      "unit_size": 0.4,
-      "size_format": "kg",
-      "packaging": "Bote"
-    },
-    {
-      "id": "16578",
-      "name": "Paté con salmón gato adulto Delikuit",
-      "category": "Mascotas",
-      "subcategory": "Alimentación húmeda",
-      "photo": "https://prod-mercadona.imgix.net/images/2dd98576f1e265aadf75a8d63f6edb70.jpg?fit=crop&h=300&w=300",
-      "price": "0.35",
-      "unit_size": 0.1,
-      "size_format": "kg",
-      "packaging": "Tarrina"
-    },
-    {
-      "id": "16580",
-      "name": "Paté con pollo gato adulto Delikuit",
-      "category": "Mascotas",
-      "subcategory": "Alimentación húmeda",
-      "photo": "https://prod-mercadona.imgix.net/images/73fd2b48f2d2f47f9b620588d5d5e156.jpg?fit=crop&h=300&w=300",
-      "price": "0.35",
-      "unit_size": 0.1,
-      "size_format": "kg",
-      "packaging": "Tarrina"
-    },
-    {
-      "id": "15985",
-      "name": "Mousse de pescado gato adulto Delikuit",
-      "category": "Mascotas",
-      "subcategory": "Alimentación húmeda",
-      "photo": "https://prod-mercadona.imgix.net/images/a8a3813be7fed348c745fbbb4c510d43.jpg?fit=crop&h=300&w=300",
-      "price": "1.95",
-      "unit_size": 0.34,
-      "size_format": "kg",
-      "packaging": "Tarrina"
-    },
-    {
-      "id": "15984",
-      "name": "Mousse de carne gato adulto Delikuit",
-      "category": "Mascotas",
-      "subcategory": "Alimentación húmeda",
-      "photo": "https://prod-mercadona.imgix.net/images/f45fc61a285dc30ae5c6b7c7319cccd6.jpg?fit=crop&h=300&w=300",
-      "price": "1.95",
-      "unit_size": 0.34,
-      "size_format": "kg",
-      "packaging": "Tarrina"
-    },
-    {
-      "id": "22007",
-      "name": "Bocaditos de carne en gelatina gato júnior Delikuit",
-      "category": "Mascotas",
-      "subcategory": "Alimentación húmeda",
-      "photo": "https://prod-mercadona.imgix.net/images/cff6be7f5e3bb601884d53db9e25f823.jpg?fit=crop&h=300&w=300",
-      "price": "2.50",
-      "unit_size": 0.8,
-      "size_format": "kg",
-      "packaging": "Paquete"
-    },
-    {
-      "id": "21490",
-      "name": "Bocaditos de pescado en gelatina gato adulto Delikuit",
-      "category": "Mascotas",
-      "subcategory": "Alimentación húmeda",
-      "photo": "https://prod-mercadona.imgix.net/images/f68e06b8809f18fb33a5f00bcff739eb.jpg?fit=crop&h=300&w=300",
-      "price": "3.40",
-      "unit_size": 1.2,
-      "size_format": "kg",
-      "packaging": "Paquete"
-    },
-    {
-      "id": "21487",
-      "name": "Bocaditos de carne en gelatina gato adulto Delikuit",
-      "category": "Mascotas",
-      "subcategory": "Alimentación húmeda",
-      "photo": "https://prod-mercadona.imgix.net/images/d1d7aa66b0d4d4a66faae526e74907c0.jpg?fit=crop&h=300&w=300",
-      "price": "3.40",
-      "unit_size": 1.2,
-      "size_format": "kg",
-      "packaging": "Paquete"
-    },
-    {
-      "id": "35266",
-      "name": "Gelatina selección de aves gato adulto Quartett",
-      "category": "Mascotas",
-      "subcategory": "Alimentación húmeda",
-      "photo": "https://prod-mercadona.imgix.net/images/b9e39be88947f1fced078e6ecb041fe4.jpg?fit=crop&h=300&w=300",
-      "price": "1.85",
-      "unit_size": 0.34,
-      "size_format": "kg",
-      "packaging": "Paquete"
-    },
-    {
-      "id": "35267",
-      "name": "Gelatina selección de pescado gato adulto Quartett",
-      "category": "Mascotas",
-      "subcategory": "Alimentación húmeda",
-      "photo": "https://prod-mercadona.imgix.net/images/786e674060bdb8273f461d172e20f582.jpeg?fit=crop&h=300&w=300",
-      "price": "1.85",
-      "unit_size": 0.34,
-      "size_format": "kg",
-      "packaging": "Paquete"
-    },
-    {
-      "id": "14915",
-      "name": "Bocaditos de carne en salsa gato adulto esterilizado Delikuit",
-      "category": "Mascotas",
-      "subcategory": "Alimentación húmeda",
-      "photo": "https://prod-mercadona.imgix.net/images/f334a95b0c8bfcd89253c7ee017ec7fd.jpg?fit=crop&h=300&w=300",
-      "price": "3.80",
-      "unit_size": 1.2,
-      "size_format": "kg",
-      "packaging": "Paquete"
-    },
-    {
-      "id": "9888",
-      "name": "Paté de carne gato júnior Delikuit",
-      "category": "Mascotas",
-      "subcategory": "Alimentación húmeda",
-      "photo": "https://prod-mercadona.imgix.net/images/a49c4224870409b51e276cdb946b452f.jpg?fit=crop&h=300&w=300",
-      "price": "2.00",
-      "unit_size": 0.4,
-      "size_format": "kg",
-      "packaging": "Paquete"
-    },
-    {
-      "id": "9889",
-      "name": "Paté de carne gato adulto Delikuit",
-      "category": "Mascotas",
-      "subcategory": "Alimentación húmeda",
-      "photo": "https://prod-mercadona.imgix.net/images/e498e89a3ff2973df26e23d1765fe8d2.jpg?fit=crop&h=300&w=300",
-      "price": "2.00",
-      "unit_size": 0.4,
-      "size_format": "kg",
-      "packaging": "Paquete"
-    },
-    {
-      "id": "9890",
-      "name": "Paté de pescado gato adulto Delikuit",
-      "category": "Mascotas",
-      "subcategory": "Alimentación húmeda",
-      "photo": "https://prod-mercadona.imgix.net/images/3b08912069dad3853310f9ceab402a3b.jpg?fit=crop&h=300&w=300",
-      "price": "2.00",
-      "unit_size": 0.4,
-      "size_format": "kg",
-      "packaging": "Paquete"
-    },
-    {
-      "id": "12899",
-      "name": "Paté con ternera gato adulto Delikuit",
-      "category": "Mascotas",
-      "subcategory": "Alimentación húmeda",
-      "photo": "https://prod-mercadona.imgix.net/images/a065d8f41db25ffbcf585540811e1a26.jpg?fit=crop&h=300&w=300",
-      "price": "1.10",
-      "unit_size": 0.395,
-      "size_format": "kg",
-      "packaging": "Bote"
-    },
-    {
-      "id": "21356",
-      "name": "Delicias carne y pescado en salsa gato adulto Delikuit",
-      "category": "Mascotas",
-      "subcategory": "Alimentación húmeda",
-      "photo": "https://prod-mercadona.imgix.net/images/41f016cb8c0d3230efe0c9eacc567936.jpg?fit=crop&h=300&w=300",
-      "price": "2.35",
-      "unit_size": 0.34,
-      "size_format": "kg",
-      "packaging": "Tarrina"
-    },
-    {
-      "id": "18165",
-      "name": "Bocaditos de carne y pescado en salsa gato adulto Delikuit",
-      "category": "Mascotas",
-      "subcategory": "Alimentación húmeda",
-      "photo": "https://prod-mercadona.imgix.net/images/4b688f515cc2f1a8202b673902184cd0.jpg?fit=crop&h=300&w=300",
-      "price": "5.75",
-      "unit_size": 2.04,
-      "size_format": "kg",
-      "packaging": "Paquete"
-    },
-    {
-      "id": "18319",
-      "name": "Mousse de carne y pescado Gourmet Gold gato adulto Purina",
-      "category": "Mascotas",
-      "subcategory": "Alimentación húmeda",
-      "photo": "https://prod-mercadona.imgix.net/images/72ed759f16fbee97b12aab4eb6651510.jpg?fit=crop&h=300&w=300",
-      "price": "3.35",
-      "unit_size": 0.34,
-      "size_format": "kg",
-      "packaging": "Tarrina"
-    },
-    {
-      "id": "15640",
-      "name": "Comida gato con pollo, frutas y verduras júnior Compy",
-      "category": "Mascotas",
-      "subcategory": "Alimentación seca",
-      "photo": "https://prod-mercadona.imgix.net/images/bea3aa416fda40befa5cd217c07e267e.jpg?fit=crop&h=300&w=300",
-      "price": "3.30",
-      "unit_size": 1.5,
-      "size_format": "kg",
-      "packaging": "Paquete"
-    },
-    {
-      "id": "15987",
-      "name": "Comida gato con pollo, ternera, frutas y verduras adulto Compy",
-      "category": "Mascotas",
-      "subcategory": "Alimentación seca",
-      "photo": "https://prod-mercadona.imgix.net/images/c12817b680ec245b3f7ce5b1000f7a72.jpg?fit=crop&h=300&w=300",
-      "price": "12.50",
-      "unit_size": 10.0,
-      "size_format": "kg",
       "packaging": "Paquete"
     }
   ],
-  "priceChangesCount": 26,
+  "priceChangesCount": 27,
   "priceChanges": [
     {
-      "id": "11847",
-      "name": "Café molido mezcla Marcilla gran aroma",
+      "id": "4241",
+      "name": "Aceite de oliva 0,4º Hacendado",
+      "oldPrice": "16.25",
+      "newPrice": "15.00"
+    },
+    {
+      "id": "4240",
+      "name": "Aceite de oliva 0,4º Hacendado",
       "oldPrice": "3.50",
-      "newPrice": "4.45"
+      "newPrice": "3.30"
     },
     {
-      "id": "52800",
-      "name": "Champú Color Vive Elvive cabello teñido o con mechas",
-      "oldPrice": "3.45",
-      "newPrice": "3.65"
+      "id": "4641",
+      "name": "Aceite de oliva 1º Hacendado",
+      "oldPrice": "16.25",
+      "newPrice": "15.00"
     },
     {
-      "id": "3313",
-      "name": "Uva blanca sin semillas",
-      "oldPrice": "2.55",
-      "newPrice": "2.25"
+      "id": "4640",
+      "name": "Aceite de oliva 1º Hacendado",
+      "oldPrice": "3.70",
+      "newPrice": "3.50"
+    },
+    {
+      "id": "86496",
+      "name": "Bombones de chocolate con leche Lindor Lindt",
+      "oldPrice": "6.80",
+      "newPrice": "7.95"
+    },
+    {
+      "id": "86046",
+      "name": "Cerveza Amstel",
+      "oldPrice": "8.10",
+      "newPrice": "7.74"
+    },
+    {
+      "id": "21497",
+      "name": "Cerveza extra 1906 reserva especial",
+      "oldPrice": "5.00",
+      "newPrice": "5.20"
+    },
+    {
+      "id": "67092",
+      "name": "Cerveza extra 1906 reserva especial",
+      "oldPrice": "1.28",
+      "newPrice": "1.33"
+    },
+    {
+      "id": "52723",
+      "name": "Cerveza Corona",
+      "oldPrice": "7.50",
+      "newPrice": "6.90"
+    },
+    {
+      "id": "26999",
+      "name": "Cerveza 0,0% sin alcohol Estrella Galicia",
+      "oldPrice": "3.96",
+      "newPrice": "4.14"
+    },
+    {
+      "id": "60976",
+      "name": "Cerveza 0,0% sin alcohol Estrella Galicia",
+      "oldPrice": "0.69",
+      "newPrice": "0.72"
+    },
+    {
+      "id": "17724",
+      "name": "Espuma cabello rizos definidos Pantene fijación 5",
+      "oldPrice": "3.80",
+      "newPrice": "5.00"
+    },
+    {
+      "id": "17721",
+      "name": "Laca cabello ultra fuerte Pantene fijación 5",
+      "oldPrice": "3.90",
+      "newPrice": "5.10"
+    },
+    {
+      "id": "18178",
+      "name": "Lote mujer Gold Como Tú",
+      "oldPrice": "11.00",
+      "newPrice": "10.00"
+    },
+    {
+      "id": "18186",
+      "name": "Lote hombre 9.60 Volt",
+      "oldPrice": "8.50",
+      "newPrice": "7.50"
+    },
+    {
+      "id": "18188",
+      "name": "Lote infantil Granja",
+      "oldPrice": "11.00",
+      "newPrice": "9.00"
+    },
+    {
+      "id": "18189",
+      "name": "Lote infantil Game On!",
+      "oldPrice": "11.00",
+      "newPrice": "9.50"
+    },
+    {
+      "id": "18191",
+      "name": "Lote infantil Digitron",
+      "oldPrice": "10.00",
+      "newPrice": "8.00"
     },
     {
       "id": "3028",
       "name": "Manzana Golden",
-      "oldPrice": "0.42",
-      "newPrice": "0.40"
-    },
-    {
-      "id": "3119",
-      "name": "Pera Conferencia",
-      "oldPrice": "0.47",
-      "newPrice": "0.45"
+      "oldPrice": "0.40",
+      "newPrice": "0.42"
     },
     {
       "id": "3515",
       "name": "Medio melón piel de sapo",
-      "oldPrice": "3.69",
-      "newPrice": "3.64"
+      "oldPrice": "3.64",
+      "newPrice": "3.76"
     },
     {
       "id": "3506",
       "name": "Melón piel de sapo",
-      "oldPrice": "6.45",
-      "newPrice": "6.40"
+      "oldPrice": "6.40",
+      "newPrice": "6.51"
     },
     {
-      "id": "3238",
-      "name": "Mandarina",
-      "oldPrice": "0.32",
-      "newPrice": "0.30"
+      "id": "3897",
+      "name": "Lima",
+      "oldPrice": "0.38",
+      "newPrice": "0.34"
     },
     {
-      "id": "3820",
-      "name": "Kiwi verde",
-      "oldPrice": "0.37",
-      "newPrice": "0.40"
+      "id": "3830",
+      "name": "Aguacate",
+      "oldPrice": "1.12",
+      "newPrice": "1.18"
     },
     {
       "id": "3076",
       "name": "Piña",
-      "oldPrice": "3.30",
-      "newPrice": "3.22"
+      "oldPrice": "3.22",
+      "newPrice": "3.15"
     },
     {
       "id": "3050",
       "name": "Mango",
-      "oldPrice": "1.98",
-      "newPrice": "2.01"
+      "oldPrice": "2.01",
+      "newPrice": "1.98"
     },
     {
       "id": "3026",
       "name": "Papaya",
-      "oldPrice": "2.89",
-      "newPrice": "2.99"
+      "oldPrice": "2.99",
+      "newPrice": "3.09"
     },
     {
-      "id": "3914",
-      "name": "Kaki",
-      "oldPrice": "0.65",
-      "newPrice": "0.68"
-    },
-    {
-      "id": "69239",
-      "name": "Batata",
-      "oldPrice": "0.99",
-      "newPrice": "1.02"
-    },
-    {
-      "id": "69937",
-      "name": "Tomate ensalada",
-      "oldPrice": "0.63",
-      "newPrice": "0.65"
-    },
-    {
-      "id": "69487",
-      "name": "Rama de Tomates",
-      "oldPrice": "1.92",
-      "newPrice": "1.90"
-    },
-    {
-      "id": "69444",
-      "name": "Tomate rosa",
-      "oldPrice": "1.28",
-      "newPrice": "1.23"
-    },
-    {
-      "id": "69584",
-      "name": "Pepino",
-      "oldPrice": "0.35",
-      "newPrice": "0.37"
-    },
-    {
-      "id": "69320",
-      "name": "Pimiento verde freír",
-      "oldPrice": "0.30",
-      "newPrice": "0.33"
-    },
-    {
-      "id": "69339",
-      "name": "Calabacín blanco",
-      "oldPrice": "0.81",
-      "newPrice": "0.86"
-    },
-    {
-      "id": "69220",
-      "name": "Coliflor",
-      "oldPrice": "2.56",
-      "newPrice": "2.48"
-    },
-    {
-      "id": "69251",
-      "name": "Col lombarda",
-      "oldPrice": "2.24",
-      "newPrice": "2.22"
-    },
-    {
-      "id": "69580",
-      "name": "Brócoli",
-      "oldPrice": "1.13",
-      "newPrice": "1.11"
-    },
-    {
-      "id": "69347",
-      "name": "Berenjena rayada",
-      "oldPrice": "0.85",
-      "newPrice": "0.88"
-    },
-    {
-      "id": "69623",
-      "name": "Alcachofa",
-      "oldPrice": "0.85",
-      "newPrice": "0.80"
-    },
-    {
-      "id": "69038",
-      "name": "Nabicol",
-      "oldPrice": "0.81",
-      "newPrice": "0.84"
+      "id": "86351",
+      "name": "Vasos decoración Navidad Bosque Verde reutilizables",
+      "oldPrice": "1.80",
+      "newPrice": "1.25"
     }
   ]
 }
