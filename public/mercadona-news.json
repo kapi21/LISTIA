@@ -1,238 +1,406 @@
 {
-  "lastSync": "2026-12-31T11:58:45.405107",
-  "totalProducts": 4285,
-  "newProductsCount": 6,
+  "lastSync": "2027-01-01T12:16:35.257146",
+  "totalProducts": 4193,
+  "newProductsCount": 109,
   "newProducts": [
     {
-      "id": "36434",
-      "name": "Peladillas Hacendado",
-      "category": "Aperitivos",
-      "subcategory": "Frutos secos",
-      "photo": "https://prod-mercadona.imgix.net/images/b5748277458de16de0286a157632e6e4.jpg?fit=crop&h=300&w=300",
-      "price": "1.85",
-      "unit_size": 0.15,
+      "id": "52455",
+      "name": "Piruleta de chocolate Navidad Hacendado",
+      "category": "Azúcar, caramelos y chocolate",
+      "subcategory": "Chocolatinas",
+      "photo": "https://prod-mercadona.imgix.net/images/c761d251938647bd1f3d24cfb6af3957.jpg?fit=crop&h=300&w=300",
+      "price": "1.00",
+      "unit_size": 0.035,
       "size_format": "kg",
-      "packaging": "Paquete"
+      "packaging": null
     },
     {
-      "id": "22974",
-      "name": "Dátiles Medjoul con hueso Hacendado",
-      "category": "Aperitivos",
-      "subcategory": "Fruta desecada",
-      "photo": "https://prod-mercadona.imgix.net/images/07c62f528382ff2147ddbab0d97cbdac.jpg?fit=crop&h=300&w=300",
+      "id": "2120",
+      "name": "Medio cochinillo congelado",
+      "category": "Carne",
+      "subcategory": "Carne congelada",
+      "photo": "https://prod-mercadona.imgix.net/images/07339db3baeb4e11700b6479ff8f22fb.jpg?fit=crop&h=300&w=300",
+      "price": "45.90",
+      "unit_size": 3.4,
+      "size_format": "kg",
+      "packaging": "Pieza"
+    },
+    {
+      "id": "18911",
+      "name": "Bálsamo facial limpiador Facial Clean desmaquilla y limpia poros",
+      "category": "Cuidado facial y corporal",
+      "subcategory": "Limpieza de cara",
+      "photo": "https://prod-mercadona.imgix.net/images/e46ab1422026b15d5d77a2758d07435c.jpg?fit=crop&h=300&w=300",
+      "price": "4.50",
+      "unit_size": 0.05,
+      "size_format": "kg",
+      "packaging": "Bote"
+    },
+    {
+      "id": "69066",
+      "name": "Patata",
+      "category": "Fruta y verdura",
+      "subcategory": "Patata",
+      "photo": "https://prod-mercadona.imgix.net/images/12ec1b808bbcbc2d5ad6b40d9021cf76.jpg?fit=crop&h=300&w=300",
+      "price": "0.49",
+      "unit_size": 0.26,
+      "size_format": "kg",
+      "packaging": "Pieza"
+    },
+    {
+      "id": "69166",
+      "name": "Patatas",
+      "category": "Fruta y verdura",
+      "subcategory": "Patata",
+      "photo": "https://prod-mercadona.imgix.net/images/679adc4e634ea3f763e0c632af05af6b.jpg?fit=crop&h=300&w=300",
       "price": "4.20",
-      "unit_size": 0.215,
+      "unit_size": 3.0,
+      "size_format": "kg",
+      "packaging": "Malla"
+    },
+    {
+      "id": "69098",
+      "name": "Patatas rojas",
+      "category": "Fruta y verdura",
+      "subcategory": "Patata",
+      "photo": "https://prod-mercadona.imgix.net/images/12962dac735b6d3c60e7448d339640a8.jpeg?fit=crop&h=300&w=300",
+      "price": "3.80",
+      "unit_size": 2.0,
+      "size_format": "kg",
+      "packaging": "Malla"
+    },
+    {
+      "id": "69099",
+      "name": "Patatas",
+      "category": "Fruta y verdura",
+      "subcategory": "Patata",
+      "photo": "https://prod-mercadona.imgix.net/images/d0ad1247ea991093f2278b65a95dec72.jpg?fit=crop&h=300&w=300",
+      "price": "4.30",
+      "unit_size": 5.0,
+      "size_format": "kg",
+      "packaging": "Malla"
+    },
+    {
+      "id": "69386",
+      "name": "Patatas guarnición",
+      "category": "Fruta y verdura",
+      "subcategory": "Patata",
+      "photo": "https://prod-mercadona.imgix.net/images/df2dd24063ff1787bf0e643da4f9e9ed.jpg?fit=crop&h=300&w=300",
+      "price": "2.55",
+      "unit_size": 1.0,
+      "size_format": "kg",
+      "packaging": "Malla"
+    },
+    {
+      "id": "69239",
+      "name": "Batata",
+      "category": "Fruta y verdura",
+      "subcategory": "Patata",
+      "photo": "https://prod-mercadona.imgix.net/images/d6ce6c208e5da752ee3a7f6f1ccb2066.jpg?fit=crop&h=300&w=300",
+      "price": "1.05",
+      "unit_size": 0.41,
+      "size_format": "kg",
+      "packaging": "Pieza"
+    },
+    {
+      "id": "69448",
+      "name": "Patatas especial para freír",
+      "category": "Fruta y verdura",
+      "subcategory": "Patata",
+      "photo": "https://prod-mercadona.imgix.net/images/9573ce3b902f86934b52cae8ccc3f484.jpg?fit=crop&h=300&w=300",
+      "price": "3.90",
+      "unit_size": 2.0,
+      "size_format": "kg",
+      "packaging": "Malla"
+    },
+    {
+      "id": "69173",
+      "name": "Yuca",
+      "category": "Fruta y verdura",
+      "subcategory": "Patata",
+      "photo": "https://prod-mercadona.imgix.net/images/3c82a0206ba8e480e6b24eba31eae9d8.jpg?fit=crop&h=300&w=300",
+      "price": "2.31",
+      "unit_size": 0.7,
+      "size_format": "kg",
+      "packaging": "Pieza"
+    },
+    {
+      "id": "69139",
+      "name": "Cebollas tiernas",
+      "category": "Fruta y verdura",
+      "subcategory": "Cebolla y ajo",
+      "photo": "https://prod-mercadona.imgix.net/images/3bbcca66baefa5c56bae00a07ca106f1.jpg?fit=crop&h=300&w=300",
+      "price": "1.50",
+      "unit_size": 1.0,
+      "size_format": "ud",
+      "packaging": "Manojo"
+    },
+    {
+      "id": "69079",
+      "name": "Cebollas",
+      "category": "Fruta y verdura",
+      "subcategory": "Cebolla y ajo",
+      "photo": "https://prod-mercadona.imgix.net/images/c8d94c6563bfadc845df944fe483bfca.jpg?fit=crop&h=300&w=300",
+      "price": "2.80",
+      "unit_size": 2.0,
+      "size_format": "kg",
+      "packaging": "Malla"
+    },
+    {
+      "id": "69089",
+      "name": "Cebollas",
+      "category": "Fruta y verdura",
+      "subcategory": "Cebolla y ajo",
+      "photo": "https://prod-mercadona.imgix.net/images/d950590e426dca5e9531e1ff2809edb4.jpeg?fit=crop&h=300&w=300",
+      "price": "1.40",
+      "unit_size": 1.0,
+      "size_format": "kg",
+      "packaging": "Malla"
+    },
+    {
+      "id": "69297",
+      "name": "Ajos morados",
+      "category": "Fruta y verdura",
+      "subcategory": "Cebolla y ajo",
+      "photo": "https://prod-mercadona.imgix.net/images/3e754d795d63e6a75070fb672c24d773.jpg?fit=crop&h=300&w=300",
+      "price": "1.70",
+      "unit_size": 0.25,
+      "size_format": "kg",
+      "packaging": "Malla"
+    },
+    {
+      "id": "69155",
+      "name": "Cebollas dulces",
+      "category": "Fruta y verdura",
+      "subcategory": "Cebolla y ajo",
+      "photo": "https://prod-mercadona.imgix.net/images/f985ef8ac4d6420fdee3d322ebe6397a.jpg?fit=crop&h=300&w=300",
+      "price": "2.50",
+      "unit_size": 1.0,
+      "size_format": "kg",
+      "packaging": "Malla"
+    },
+    {
+      "id": "69632",
+      "name": "Ajo tierno",
+      "category": "Fruta y verdura",
+      "subcategory": "Cebolla y ajo",
+      "photo": "https://prod-mercadona.imgix.net/images/4bef6d2a978a4932c9ce337cc6da08c9.jpg?fit=crop&h=300&w=300",
+      "price": "2.65",
+      "unit_size": 0.2,
+      "size_format": "kg",
+      "packaging": "Manojo"
+    },
+    {
+      "id": "69162",
+      "name": "Cebollas rojas",
+      "category": "Fruta y verdura",
+      "subcategory": "Cebolla y ajo",
+      "photo": "https://prod-mercadona.imgix.net/images/8285fa6f80ced45d544f8013b72fe799.jpeg?fit=crop&h=300&w=300",
+      "price": "1.40",
+      "unit_size": 0.5,
+      "size_format": "kg",
+      "packaging": "Malla"
+    },
+    {
+      "id": "69695",
+      "name": "Ajo negro dientes pelados",
+      "category": "Fruta y verdura",
+      "subcategory": "Cebolla y ajo",
+      "photo": "https://prod-mercadona.imgix.net/images/aafe7d3532da499662ffc624e4cd05e4.jpg?fit=crop&h=300&w=300",
+      "price": "5.50",
+      "unit_size": 0.085,
+      "size_format": "kg",
+      "packaging": "Tarrina"
+    },
+    {
+      "id": "40475",
+      "name": "Picada de ajo y perejil",
+      "category": "Fruta y verdura",
+      "subcategory": "Cebolla y ajo",
+      "photo": "https://prod-mercadona.imgix.net/images/736f2be4a71ddeef9fb68dc3b4189b41.jpeg?fit=crop&h=300&w=300",
+      "price": "1.50",
+      "unit_size": 0.1,
       "size_format": "kg",
       "packaging": "Bandeja"
     },
     {
-      "id": "36012",
-      "name": "Turrón de chocolate con leche y cacahuete Hacendado con miel y caramelo troceado",
-      "category": "Azúcar, caramelos y chocolate",
-      "subcategory": "Turrones",
-      "photo": "https://prod-mercadona.imgix.net/images/071ce4236e981144c9141424503a1c37.jpg?fit=crop&h=300&w=300",
-      "price": "1.85",
-      "unit_size": 0.25,
+      "id": "69937",
+      "name": "Tomate ensalada",
+      "category": "Fruta y verdura",
+      "subcategory": "Tomate",
+      "photo": "https://prod-mercadona.imgix.net/images/ccb2b42ba2bb6a7b692dac6101074709.jpg?fit=crop&h=300&w=300",
+      "price": "0.65",
+      "unit_size": 0.26,
       "size_format": "kg",
-      "packaging": "Tableta"
+      "packaging": "Pieza"
     },
     {
-      "id": "11873",
-      "name": "Café en cápsula espresso Tassimo",
-      "category": "Cacao, café e infusiones",
-      "subcategory": "Cápsulas compatibles Tassimo",
-      "photo": "https://prod-mercadona.imgix.net/images/fbdca31607b54ee2c519b95a60268942.jpg?fit=crop&h=300&w=300",
-      "price": "5.89",
-      "unit_size": 0.1184,
+      "id": "69968",
+      "name": "Tomate canario",
+      "category": "Fruta y verdura",
+      "subcategory": "Tomate",
+      "photo": "https://prod-mercadona.imgix.net/images/74f33f458b7f5fa55cdb4490730cccd8.jpg?fit=crop&h=300&w=300",
+      "price": "0.37",
+      "unit_size": 0.17,
       "size_format": "kg",
-      "packaging": "Paquete"
+      "packaging": "Pieza"
     },
     {
-      "id": "11871",
-      "name": "Café con leche en cápsula Tassimo",
-      "category": "Cacao, café e infusiones",
-      "subcategory": "Cápsulas compatibles Tassimo",
-      "photo": "https://prod-mercadona.imgix.net/images/58ab2625f5a94ce3a1b056a0ef4bb0d4.jpg?fit=crop&h=300&w=300",
-      "price": "5.89",
-      "unit_size": 0.184,
+      "id": "69912",
+      "name": "Tomate pera",
+      "category": "Fruta y verdura",
+      "subcategory": "Tomate",
+      "photo": "https://prod-mercadona.imgix.net/images/29e2448e80d5a23e8fc907138e551748.jpg?fit=crop&h=300&w=300",
+      "price": "0.28",
+      "unit_size": 0.14,
       "size_format": "kg",
-      "packaging": "Paquete"
+      "packaging": "Pieza"
     },
     {
-      "id": "21980",
-      "name": "Compresa de incontinencia mini Deliplus sin alas",
-      "category": "Cuidado facial y corporal",
-      "subcategory": "Compresas",
-      "photo": "https://prod-mercadona.imgix.net/images/340a4218c7391f18879474489a5c034d.jpg?fit=crop&h=300&w=300",
+      "id": "69975",
+      "name": "Tomates pera",
+      "category": "Fruta y verdura",
+      "subcategory": "Tomate",
+      "photo": "https://prod-mercadona.imgix.net/images/40027e42b9ec9f0693e8f6eb09e1e213.jpeg?fit=crop&h=300&w=300",
+      "price": "2.21",
+      "unit_size": 1.05,
+      "size_format": "kg",
+      "packaging": null
+    },
+    {
+      "id": "69930",
+      "name": "Tomates cherry pera kumato",
+      "category": "Fruta y verdura",
+      "subcategory": "Tomate",
+      "photo": "https://prod-mercadona.imgix.net/images/0b7b48379a277881183c9d692b671999.jpg?fit=crop&h=300&w=300",
+      "price": "1.70",
+      "unit_size": 0.3,
+      "size_format": "kg",
+      "packaging": "Bandeja"
+    },
+    {
+      "id": "69990",
+      "name": "Tomates cherry",
+      "category": "Fruta y verdura",
+      "subcategory": "Tomate",
+      "photo": "https://prod-mercadona.imgix.net/images/686833b9bfd1cc7f410c39199a347a85.jpg?fit=crop&h=300&w=300",
       "price": "2.20",
-      "unit_size": 20.0,
-      "size_format": "ud",
-      "packaging": "Paquete"
+      "unit_size": 0.5,
+      "size_format": "kg",
+      "packaging": "Bandeja"
+    },
+    {
+      "id": "69414",
+      "name": "Tomates cherry en rama Dulcita",
+      "category": "Fruta y verdura",
+      "subcategory": "Tomate",
+      "photo": "https://prod-mercadona.imgix.net/images/66cbca38df7850609b4eaa53baace8b0.jpg?fit=crop&h=300&w=300",
+      "price": "2.50",
+      "unit_size": 0.2,
+      "size_format": "kg",
+      "packaging": "Bandeja"
+    },
+    {
+      "id": "69976",
+      "name": "Tomates negros",
+      "category": "Fruta y verdura",
+      "subcategory": "Tomate",
+      "photo": "https://prod-mercadona.imgix.net/images/9dcdcd3905a23003d0033161674abf16.jpg?fit=crop&h=300&w=300",
+      "price": "2.20",
+      "unit_size": 1.0,
+      "size_format": "kg",
+      "packaging": null
+    },
+    {
+      "id": "69938",
+      "name": "Tomate rallado",
+      "category": "Fruta y verdura",
+      "subcategory": "Tomate",
+      "photo": "https://prod-mercadona.imgix.net/images/aba7bcadc9ead477f542139c2b2d1abe.jpg?fit=crop&h=300&w=300",
+      "price": "1.45",
+      "unit_size": 0.29,
+      "size_format": "kg",
+      "packaging": "Tarrina"
+    },
+    {
+      "id": "69487",
+      "name": "Rama de Tomates",
+      "category": "Fruta y verdura",
+      "subcategory": "Tomate",
+      "photo": "https://prod-mercadona.imgix.net/images/b865049658bc89eaf2131c967ee4d57e.jpg?fit=crop&h=300&w=300",
+      "price": "2.00",
+      "unit_size": 0.77,
+      "size_format": "kg",
+      "packaging": "Granel"
     }
   ],
-  "priceChangesCount": 27,
+  "priceChangesCount": 11,
   "priceChanges": [
     {
-      "id": "4241",
-      "name": "Aceite de oliva 0,4º Hacendado",
-      "oldPrice": "16.25",
-      "newPrice": "15.00"
-    },
-    {
-      "id": "4240",
-      "name": "Aceite de oliva 0,4º Hacendado",
-      "oldPrice": "3.50",
-      "newPrice": "3.30"
-    },
-    {
-      "id": "4641",
-      "name": "Aceite de oliva 1º Hacendado",
-      "oldPrice": "16.25",
-      "newPrice": "15.00"
-    },
-    {
-      "id": "4640",
-      "name": "Aceite de oliva 1º Hacendado",
-      "oldPrice": "3.70",
-      "newPrice": "3.50"
-    },
-    {
-      "id": "86496",
-      "name": "Bombones de chocolate con leche Lindor Lindt",
-      "oldPrice": "6.80",
-      "newPrice": "7.95"
-    },
-    {
-      "id": "86046",
-      "name": "Cerveza Amstel",
-      "oldPrice": "8.10",
-      "newPrice": "7.74"
-    },
-    {
-      "id": "21497",
-      "name": "Cerveza extra 1906 reserva especial",
-      "oldPrice": "5.00",
-      "newPrice": "5.20"
-    },
-    {
-      "id": "67092",
-      "name": "Cerveza extra 1906 reserva especial",
-      "oldPrice": "1.28",
-      "newPrice": "1.33"
-    },
-    {
-      "id": "52723",
-      "name": "Cerveza Corona",
-      "oldPrice": "7.50",
-      "newPrice": "6.90"
-    },
-    {
-      "id": "26999",
-      "name": "Cerveza 0,0% sin alcohol Estrella Galicia",
-      "oldPrice": "3.96",
-      "newPrice": "4.14"
-    },
-    {
-      "id": "60976",
-      "name": "Cerveza 0,0% sin alcohol Estrella Galicia",
-      "oldPrice": "0.69",
-      "newPrice": "0.72"
-    },
-    {
-      "id": "17724",
-      "name": "Espuma cabello rizos definidos Pantene fijación 5",
-      "oldPrice": "3.80",
-      "newPrice": "5.00"
-    },
-    {
-      "id": "17721",
-      "name": "Laca cabello ultra fuerte Pantene fijación 5",
-      "oldPrice": "3.90",
-      "newPrice": "5.10"
-    },
-    {
-      "id": "18178",
-      "name": "Lote mujer Gold Como Tú",
-      "oldPrice": "11.00",
-      "newPrice": "10.00"
-    },
-    {
-      "id": "18186",
-      "name": "Lote hombre 9.60 Volt",
-      "oldPrice": "8.50",
-      "newPrice": "7.50"
-    },
-    {
-      "id": "18188",
-      "name": "Lote infantil Granja",
-      "oldPrice": "11.00",
-      "newPrice": "9.00"
-    },
-    {
-      "id": "18189",
-      "name": "Lote infantil Game On!",
-      "oldPrice": "11.00",
-      "newPrice": "9.50"
-    },
-    {
-      "id": "18191",
-      "name": "Lote infantil Digitron",
-      "oldPrice": "10.00",
-      "newPrice": "8.00"
+      "id": "3132",
+      "name": "Plátano macho",
+      "oldPrice": "0.78",
+      "newPrice": "0.75"
     },
     {
       "id": "3028",
       "name": "Manzana Golden",
-      "oldPrice": "0.40",
+      "oldPrice": "0.42",
+      "newPrice": "0.40"
+    },
+    {
+      "id": "3119",
+      "name": "Pera Conferencia",
+      "oldPrice": "0.45",
       "newPrice": "0.42"
+    },
+    {
+      "id": "8175",
+      "name": "Manzana roja acidulce",
+      "oldPrice": "0.58",
+      "newPrice": "0.55"
     },
     {
       "id": "3515",
       "name": "Medio melón piel de sapo",
-      "oldPrice": "3.64",
-      "newPrice": "3.76"
+      "oldPrice": "3.76",
+      "newPrice": "3.85"
     },
     {
       "id": "3506",
       "name": "Melón piel de sapo",
-      "oldPrice": "6.40",
-      "newPrice": "6.51"
+      "oldPrice": "6.51",
+      "newPrice": "6.65"
     },
     {
-      "id": "3897",
-      "name": "Lima",
-      "oldPrice": "0.38",
-      "newPrice": "0.34"
+      "id": "3238",
+      "name": "Mandarina",
+      "oldPrice": "0.30",
+      "newPrice": "0.28"
+    },
+    {
+      "id": "3820",
+      "name": "Kiwi verde",
+      "oldPrice": "0.40",
+      "newPrice": "0.44"
     },
     {
       "id": "3830",
       "name": "Aguacate",
-      "oldPrice": "1.12",
-      "newPrice": "1.18"
-    },
-    {
-      "id": "3076",
-      "name": "Piña",
-      "oldPrice": "3.22",
-      "newPrice": "3.15"
+      "oldPrice": "1.18",
+      "newPrice": "1.29"
     },
     {
       "id": "3050",
       "name": "Mango",
-      "oldPrice": "2.01",
-      "newPrice": "1.98"
+      "oldPrice": "1.98",
+      "newPrice": "1.95"
     },
     {
       "id": "3026",
       "name": "Papaya",
-      "oldPrice": "2.99",
-      "newPrice": "3.09"
-    },
-    {
-      "id": "86351",
-      "name": "Vasos decoración Navidad Bosque Verde reutilizables",
-      "oldPrice": "1.80",
-      "newPrice": "1.25"
+      "oldPrice": "3.09",
+      "newPrice": "2.94"
     }
   ]
 }
